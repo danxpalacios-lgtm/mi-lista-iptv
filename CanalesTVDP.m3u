@@ -1,0 +1,344 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-name="TV Brasil" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/EBC_s%C3%ADmbolo_2023.svg/3840px-EBC_s%C3%ADmbolo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TVBrasil.br" group-title="Brasil",TV Brasil 
+https://tvbrasil-stream.ebc.com.br/index.m3u8
+
+#EXTINF:-1 tvg-name="TV Cultura" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Cultura_logo_2013.svg/1280px-Cultura_logo_2013.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TVCultura.br" group-title="Brasil",TV Cultura 
+https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
+
+#EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Nickelodeon_2023_logo.svg/3840px-Nickelodeon_2023_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Nickelodeon.br" group-title="Brasil",Nickelodeon 
+https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
+
+#EXTINF:-1 tvg-name="NickOnline" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1d/Nickelodeon_2023_logo_%28short_name%2C_horizontal%29.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="NickOnline.br" group-title="Brasil",NickOnline 
+https://x1colegal.com/hls/stream.m3u8
+
+#EXTINF:-1 tvg-name="Record" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/1/10/Logotipo_da_Record.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Record.br" group-title="Brasil",Record 
+https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
+
+#EXTINF:-1 tvg-name="Rede Brasil" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/2f/Rbtc_2014.png/revision/latest?cb=20210503184340" tvg-id="RedeBrasil.br" group-title="Brasil",Rede Brasil 
+https://redebrasil.nuvemplay.live/hls/stream.m3u8
+
+#EXTINF:-1 tvg-name="Rede TV!" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/11/RedeTV%21_2019_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="RedeTV.br" group-title="Brasil",Rede TV! 
+http://170.83.16.50/REDE_TV/index.m3u8
+
+#EXTINF:-1 tvg-name="SBT" tvg-logo="https://thumb.wikimedia.org/wikipedia/pt/thumb/4/41/Logotipo_do_SBT.svg/1280px-Logotipo_do_SBT.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="SBT.br" group-title="Brasil",SBT 
+https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Times Brasil CNBC" tvg-logo="https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2025/07/ad5e95fa-proposta_logo_aprovado01.webp" tvg-id="TimesBrasilCNBC.br" group-title="Brasil",Times Brasil CNBC 
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
+
+#EXTINF:-1 tvg-name="TV Globo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="TVGlobo.br" group-title="Brasil",TV Globo 
+http://79.127.238.228:14173
+
+#EXTINF:-1 tvg-name="TV Zoom" tvg-logo="https://yt3.googleusercontent.com/TKx6hJiPMuifp6mBlrzYZ2ROxeRjkVWcNGbYiXr3SV4mD-EjAyAXKqVPnhP3iC4s2Kg6zUKjzg=s900-c-k-c0x00ffffff-no-rj" tvg-id="TVZoom.br" group-title="Brasil",TV Zoom 
+https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
+
+#EXTINF:-1 tvg-name="ge TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Logo_GE_TV.svg/1280px-Logo_GE_TV.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="geTV.br" group-title="Brasil",ge TV 
+https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="History" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/History_Logo.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="History.br" group-title="Brasil",History 
+http://170.83.16.50/HISTORY/index.m3u8
+
+#EXTINF:-1 tvg-name="Cartoon Network Brasil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/Cartoon_network_modified_logo.PNG?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CartoonNetworkBrasil.br" group-title="Brasil",Cartoon Network Brasil 
+https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-name="CNN Brasil" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/CNN_Brasil_2026_logo.svg/1280px-CNN_Brasil_2026_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNNBrasil.br" group-title="Brasil",CNN Brasil 
+https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
+
+#EXTINF:-1 tvg-name="Band Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/BandSports2024.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="BandSports.br" group-title="Brasil",Band Sports 
+http://170.83.16.50/BAND_SPORTS/index.m3u8
+
+#EXTINF:-1 tvg-name="L!ke" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnpJtFzsI4K6kmgTJUAslN2J_ekFVXMf5RJ51QbhnS_Q&s" tvg-id="L!ke.br" group-title="Brasil",L!ke 
+https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
+
+#EXTINF:-1 tvg-name="Canal Once" tvg-logo="https://canalonce.mx/REST/data/images/once-logo-350x150.webp" tvg-id="CanalOnce.mx" group-title="México",Canal Once
+https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Canal Once Internacional" tvg-logo="https://canalonce.mx/REST/data/images/logo_internacional_new.png" tvg-id="CanalOnceInt.mx" group-title="México",Canal Once Internacional
+https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Azteca 7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/61/Logo_de_Azteca_7_2024_%28cropped%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Azteca7.mx" group-title="México",Azteca 7
+http://187.245.231.226:8000/play/a0uz/index.m3u8
+
+#EXTINF:-1 tvg-name="Las Estrellas" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Las_Estrellas_logo_%282016%29.svg/250px-Las_Estrellas_logo_%282016%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail" tvg-id="LasEstrellas.mx" group-title="México",Las Estrellas
+https://channel01-onlymex.akamaized.net/hls/live/2022749/event01/index.m3u8
+
+#EXTINF:-1 tvg-name="Las Estrellas en América" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Las_Estrellas_logo_%282016%29.svg/250px-Las_Estrellas_logo_%282016%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=parser&utm_content=thumbnail" tvg-id="LasEstrellasA.mx" group-title="México",Las Estrellas en América
+http://190.93.224.42/CANAL-LAS-ESTRELLAS/index.m3u8
+
+#EXTINF:-1 tvg-name="Azteca Uno (-1 hora)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Logo_Azteca_Uno_2023.webp/330px-Logo_Azteca_Uno_2023.webp?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="AztecaUno-1.mx" group-title="México",Azteca Uno (-1 hora)
+https://azt-oo.otteravision.com/out/v1/da53d7d388be437e92bf8f464018eb48/index.m3u8
+
+#EXTINF:-1 tvg-name="Canal 5" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Canal_5_Mexico_logo_2014.svg/960px-Canal_5_Mexico_logo_2014.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Canal5.mx" group-title="México",Canal 5
+http://45.5.118.152:8000/play/a03i/index.m3u8
+
+#EXTINF:-1 tvg-name="Imagen TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ea/Logo_Grupo_Imagen_Multimedia.2016.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="ImagenTV.mx" group-title="México",Imagen TV
+https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
+
+#EXTINF:-1 tvg-name="TV Mexiquense" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1f/Mexiquense_Televisi%C3%B3n_2026.svg/revision/latest/scale-to-width-down/200?cb=20260928020204" tvg-id="TVMexiquense.mx" group-title="México",TV Mexiquense
+https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
+
+#EXTINF:-1 tvg-name="ADN 40" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/ADN_40_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="ADN40.mx" group-title="México",ADN 40
+https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+
+#EXTINF:-1 tvg-name="Estrella TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/46/Estrella_TV_2020_Logo.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="EstrellaTV.mx" group-title="México",Estrella TV 
+https://estrellatv-oando.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Canal 6" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Multimedios_Canal_Seis_Logo.svg/250px-Multimedios_Canal_Seis_Logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" tvg-id="Canal6.mx" group-title="México",Canal 6 
+https://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8
+
+#EXTINF:-1 tvg-name="TV UNAM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_Tv_UNAM.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="TVUNAM.mx" group-title="México",TV UNAM 
+https://5e50264bd6766.streamlock.net/tvunam/videotvunam/chunklist_w1747392996_DVR.m3u8
+
+#EXTINF:-1 tvg-name="MX Nuestro Cine" tvg-logo="https://manualdeimagen.canal22.org.mx/img/MXNC-color-vertical.png" tvg-id="MXNuestroCine.mx" group-title="México",MX Nuestro Cine 
+https://5fc584f3f19c9.streamlock.net/canal222/smil:canal222.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-name="ESPN Mexico" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/ESPN_wordmark.svg/3840px-ESPN_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ESPN.mx" group-title="México",ESPN Mexico 
+http://181.78.197.59:8000/play/a07z/index.m3u8
+
+#EXTINF:-1 tvg-name="Claro Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2cDiq2In-uoUlOM1LGo1Ud4cloQs1fXiZYA8IIn1-Nwpo5PgsDw85QJQ&s=10" tvg-id="ClaroSports.lt" group-title="LATAM",Claro Sports 
+https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
+
+#EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Nickelodeon_2023_logo.svg/3840px-Nickelodeon_2023_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Nickelodeon.lt" group-title="LATAM",Nickelodeon 
+http://190.93.224.42/NICK/index.m3u8
+
+#EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/1280px-2018_Animal_Planet_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="AnimalPlanet.lt" group-title="LATAM",Animal Planet 
+https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
+
+#EXTINF:-1 tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/Cartoon_network_modified_logo.PNG?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CartoonNetwork.lt" group-title="LATAM",Cartoon Network 
+https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
+
+#EXTINF:-1 tvg-name="Comedy Central" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/07/Comedy_Central_2018_symbol_reproportioned.svg/revision/latest/scale-to-width-down/250?cb=20251110014624" tvg-id="Comedy Central.lt" group-title="LATAM",Comedy Central 
+https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8
+
+#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/66/Discovery_%282019%2C_Vertical%29.png/revision/latest/scale-to-width-down/250?cb=20190925133557&path-prefix=es" tvg-id="DiscoveryChannel.lt" group-title="LATAM",Discovery Channel 
+https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8
+
+#EXTINF:-1 tvg-name="National Geographic" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/NG_Yellow_Frame.svg/1920px-NG_Yellow_Frame.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="NationalGeographic.lt" group-title="LATAM",National Geographic 
+http://181.78.79.131:8000/play/a0pt
+
+#EXTINF:-1 tvg-name="History" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/History_Logo.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="History.lt" group-title="LATAM",History 
+http://190.93.224.42/HISTORY/index.m3u8
+
+#EXTINF:-1 tvg-name="History 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/History2_logo_%282022%29.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="History2.lt" group-title="LATAM",History 2 
+http://190.93.224.42/HISTORY-2/index.m3u8
+
+#EXTINF:-1 tvg-name="HBO" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/3840px-HBO_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="HBO.lt" group-title="LATAM",HBO
+https://streaming.onnethn.com/HBO/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Telemundo Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/68/Telemundo_logo_2018.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="TelemundoInternacional.lt" group-title="LATAM",Telemundo Internacional 
+https://cdnbarinas.tvzamora.com/telemundo/index.m3u8
+
+#EXTINF:-1 tvg-name="El Trece (Argentina)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/Isotipo_eltrece_2016.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="ElTrece.lt" group-title="LATAM",El Trece 
+https://livetrx01.vodgc.net/eltrecetv/index.m3u8
+
+#EXTINF:-1 tvg-name="Telefe (Argentina)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Telefe_cordoba.png/1280px-Telefe_cordoba.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Telefe.lt" group-title="LATAM",Telefe 
+http://181.224.255.210:8001/play/a0q5
+
+#EXTINF:-1 tvg-name="Canal RCN (Colombia)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ce/Canal_RCN_logo_%282%29.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CanalRCN.lt" group-title="LATAM",Canal RCN 
+http://200.59.191.177:8000/play/a004/index.m3u8
+
+#EXTINF:-1 tvg-name="Caracol (Colombia)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/CaracolTV2025.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Caracol.lt" group-title="LATAM",Caracol 
+http://45.188.229.33:8000/play/a0vh/index.m3u8
+
+#EXTINF:-1 tvg-name="Señal Colombia" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1a/Se%C3%B1al_colombia_simbolo.png/revision/latest/scale-to-width-down/250?cb=20241018013146" tvg-id="SeñalColombia.lt" group-title="LATAM",Señal Colombia 
+https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-name="TUDN" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/TUDN_Logo.svg/3840px-TUDN_Logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TUDN.lt" group-title="LATAM",TUDN (VPN US) 
+https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
+
+#EXTINF:-1 tvg-name="BBC Series (España)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/BBC_logo_white.svg/3840px-BBC_logo_white.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="BBCSeriesEsp.sp" group-title="España",BBC Series (España) 
+https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="24 Horas" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/24h_2026.svg/1280px-24h_2026.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="24Horas.sp" group-title="España",24 Horas 
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/24h/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Antena 3" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Logo_Antena_3_2025_%28Naranja%29.svg/3840px-Logo_Antena_3_2025_%28Naranja%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Antena3.sp" group-title="España",Antena 3 
+http://138.59.177.78:9999/play/a08q/index.m3u8
+
+#EXTINF:-1 tvg-name="Real Madrid TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Real_emblem_6.png/250px-Real_emblem_6.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" tvg-id="RealMadridTV.sp" group-title="España",Real Madrid TV 
+http://90.163.85.113:8093/stream/26/index.m3u8
+
+#EXTINF:-1 tvg-name="Star TVE" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Star_TVE_2026.svg/1280px-Star_TVE_2026.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="StarTVE.sp" group-title="España",Star TVE 
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
+
+#EXTINF:-1 tvg-name="TVE" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/TVE_Internacional_2026.svg/1280px-TVE_Internacional_2026.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TVE.sp" group-title="España",TVE 
+https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
+
+#EXTINF:-1 tvg-name="La 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/La_1_2026.svg/1280px-La_1_2026.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="La2.sp" group-title="España",La 1 
+https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
+
+#EXTINF:-1 tvg-name="La 2" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/La_2_2026.svg/960px-La_2_2026.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="La1.sp" group-title="España",La 2 
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618
+
+#EXTINF:-1 tvg-name="Bon Dia TV" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2018/04/Bon-Dia-TV-en-DIRECTO-Online-en-vivo.png" tvg-id="BonDiaTV.sp" group-title="España",Bon Dia TV 
+https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8
+
+#EXTINF:-1 tvg-name="À Punt" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/82/Logotip_d%27%C3%80_Punt_%282017-%29.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="APunt.sp" group-title="España",À Punt 
+https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/6057955885001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiZWFxNWh4LmVncmVzcy53YzQ3bTEiLCJhY2NvdW50X2lkIjoiNjA1Nzk1NTg4NTAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MDU3OTU1ODg1MDAxIl0sImp0aSI6IjE4NDY3NTY0Nzk0MDgzMDMwNDUifQ.o6wb_VA-TVxl3ERgr7FKLlaTjY7smErmsf73QAydySE/playlist-hls-dvr.m3u8
+
+#EXTINF:-1 tvg-name="Betevé" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Logotip_betev%C3%A9.svg/960px-Logotip_betev%C3%A9.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail&_=20210831114049" tvg-id="Betevé.sp" group-title="España",Betevé 
+https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
+
+#EXTINF:-1 tvg-name="TV3 CAT" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/TV3CAT.svg/1280px-TV3CAT.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TV3 CAT.sp" group-title="España",TV3 CAT 
+https://directes3-tv-int.3catdirectes.cat/live-content/tvi-hls/master.m3u8
+
+#EXTINF:-1 tvg-name="Galicia TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/26/Televisi%C3%B3n_de_Galicia_Logo.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="GaliciaTV.sp" group-title="España",Galicia TV 
+https://crtvg-europa.flumotion.cloud/playlist.m3u8
+
+#EXTINF:-1 tvg-name="NBC" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/NBC_Peacock_%282022%29.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="NBC.us" group-title="USA",NBC 
+http://170.254.17.2:80/NBC/index.m3u8
+
+#EXTINF:-1 tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/Cartoon_network_modified_logo.PNG?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CartoonNetwork.us" group-title="USA",Cartoon Network 
+http://212.5.144.156:8080/cartoon/index.m3u8
+
+#EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/1280px-2018_Animal_Planet_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="AnimalPlanet.us" group-title="USA",Animal Planet 
+http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
+
+#EXTINF:-1 tvg-name="Atlas" tvg-logo="https://whiplash.cc/assets/img/channels/atlas.png" tvg-id="Atlas.us" group-title="USA",Atlas 
+https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
+
+#EXTINF:-1 tvg-name="CNN Originals" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/CNN_Logo_%282014%29.svg/1280px-CNN_Logo_%282014%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNNOriginals.us" group-title="USA",CNN Originals 
+https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Crunchyroll" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/08/Crunchyroll_Logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Crunchyroll.us" group-title="USA",Crunchyroll 
+https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
+
+#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/66/Discovery_%282019%2C_Vertical%29.png/revision/latest/scale-to-width-down/250?cb=20190925133557&path-prefix=es" tvg-id="Discovery Channel.us" group-title="USA",Discovery Channel 
+http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
+
+#EXTINF:-1 tvg-name="E!" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/E%21_Logo_2012.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="E!.us" group-title="USA",E! 
+http://23.237.104.106:8080/USA_E/index.m3u8
+
+#EXTINF:-1 tvg-name="HBO" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/3840px-HBO_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="HBO.us" group-title="USA",HBO 
+https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
+
+#EXTINF:-1 tvg-name="PBS Kids" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/PBS_Kids_logo_%282022%29.svg/1280px-PBS_Kids_logo_%282022%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="PBSKids.us" group-title="USA",PBS Kids 
+https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
+
+#EXTINF:-1 tvg-name="Create" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/43/Create_TV_2006.svg/revision/latest?cb=20240205233457" tvg-id="Create.us" group-title="USA",Create 
+https://create.lls.pbs.org/index.m3u8
+
+#EXTINF:-1 tvg-name="BBC Drama" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/BBC_logo_white.svg/3840px-BBC_logo_white.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="BBCDrama.uk" group-title="UK",BBC Drama 
+https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8
+
+#EXTINF:-1 tvg-name="BBC News" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/BBC_News_2019.svg/3840px-BBC_News_2019.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="BBCNews.uk" group-title="UK",BBC News 
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="BBC One" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/BBC_One_%282002%29.svg/250px-BBC_One_%282002%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" tvg-id="BBCOne.uk" group-title="UK",BBC One 
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="English Club TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/English_Club_TV_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="EnglishClubTV.uk" group-title="UK",English Club TV 
+https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
+
+#EXTINF:-1 tvg-name="FIFA+" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_%282025%29.svg/3840px-FIFA%2B_%282025%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="FIFA+.uk" group-title="UK",FIFA+ 
+https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Horse & Country TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/49/Horseandcountry.PNG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="HorseCountryTV.uk" group-title="UK",Horse & Country TV 
+https://hncfree-samsung-uk.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="PBS America" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/PBS_logo_2019_%28Symbol%29.svg/3840px-PBS_logo_2019_%28Symbol%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="PBSAmerica.uk" group-title="UK",PBS America 
+http://185.19.191.2:8090/PBS/index.m3u8
+
+#EXTINF:-1 tvg-name="Ici Radio-Canada Tele" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ici_Tele_logo.png/500px-Ici_Tele_logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="IciRadio-CanadaTele.ca" group-title="Canada",Ici Radio-Canada Tele 
+https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
+
+#EXTINF:-1 tvg-name="TV5 Quebec Canada" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8dRs92vyXlHi1IXdtr3jX-l3QIr0ML3s_0nlfkSomFtA9UArKL8SDKMg&s=10" tvg-id="TV5QuebecCanada.ca" group-title="Canada",TV5 Quebec Canada 
+http://192.99.186.30/stream/192/index.m3u8
+
+#EXTINF:-1 tvg-name="ICI Montreal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/ICI_Montreal.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="ICIMontreal.ca" group-title="Canada",ICI Montreal 
+https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
+
+#EXTINF:-1 tvg-name="Love Nature" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr93d_j8uRSSfm6W373XRj71fzts1MFFILtUnbfvYZA8WuShUHh2J-6rY&s=10" tvg-id="LoveNature.ca" group-title="Canada",Love Nature 
+https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
+
+#EXTINF:-1 tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bd/CJON-TV.PNG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="NTV.ca" group-title="Canada",NTV 
+https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
+
+#EXTINF:-1 tvg-name="6ter" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_6ter_2016.svg/1280px-Logo_6ter_2016.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="6ter.fr" group-title="France",6ter 
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="L'Equipe" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Logo-lequipe.svg/3840px-Logo-lequipe.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="L'Equipe.fr" group-title="France",L'Equipe 
+https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
+
+#EXTINF:-1 tvg-name="Animaux" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/5/5a/Logo_Animaux_TV_2011.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Animaux.fr" group-title="France",Animaux 
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="France 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/33/France_2_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="France2.fr" group-title="France",France 2 
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="France 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8a/France_3_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="France3.fr" group-title="France",France 3 
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_3/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="France 4" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/France_4_logo.png/120px-France_4_logo.png?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" tvg-id="France4.fr" group-title="France",France 4 
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="France 5" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/France_5_logo.png/330px-France_5_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="France5.fr" group-title="France",France 5 
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="France 24" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/France_24_logo_%282013%29.svg/1280px-France_24_logo_%282013%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="France24.fr" group-title="France",France 24 
+https://freem3u.xyz/api/live/play.m3u8?vid=10007
+
+#EXTINF:-1 tvg-name="Rai 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/1280px-Rai_1_-_Logo_2016.svg.png?utm_source=ast.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Rai1.it" group-title="Italia",Rai 1 
+http://team-tv.co:81/rai1/index.m3u8
+
+#EXTINF:-1 tvg-name="Rai 2" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Rai_2_-_Logo_2016.svg/3840px-Rai_2_-_Logo_2016.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Rai2.it" group-title="Italia",Rai 2 
+https://d3k8wzt41aflvx.cloudfront.net/RAI2/Live.m3u8
+
+#EXTINF:-1 tvg-name="Rai 3" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/47/Rai_3_-_Logo_2016.svg/1280px-Rai_3_-_Logo_2016.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Rai3.it" group-title="Italia",Rai 3 
+http://team-tv.co:81/rai3/index.m3u8
+
+#EXTINF:-1 tvg-name="Italia 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Italia_1_logo.svg/1280px-Italia_1_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Italia1.it" group-title="Italia",Italia 1 
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="7 Gold" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/7gold_tv_logo.svg/960px-7gold_tv_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="7Gold.it" group-title="Italia",7 Gold 
+https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Canale 5" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Canale_5_-_2018_logo.svg/1280px-Canale_5_-_2018_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Canale5.it" group-title="Italia",Canale 5 
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="RT News" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/3840px-Russia-today-logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="RTNews.wd" group-title="World",RT News 
+https://wisewatchoott.wiseplayout.com/RT/master.m3u8
+
+#EXTINF:-1 tvg-name="RT Documentary" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/3840px-Russia-today-logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="RTDocumentary.wd" group-title="World",RT Documentary 
+https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
+
+#EXTINF:-1 tvg-name="RT Noticias" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/3840px-Russia-today-logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="RTNoticias.wd" group-title="World",RT Noticias 
+https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
+
+#EXTINF:-1 tvg-name="DW Español (Alemania)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/DW_%28TV%29_Logo_2012.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="DWEspañol.wd" group-title="World",DW Español 
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
+
+#EXTINF:-1 tvg-name="DW English (Alemania)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/DW_%28TV%29_Logo_2012.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="DWEnglish.wd" group-title="World",DW English 
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
+
+#EXTINF:-1 tvg-name="Al Jazeera (Qatar)" tvg-logo="https://play-lh.googleusercontent.com/0tcuWYRRPAJw6ZX-IFssspA0eThGbmGLcRnytpj5Ik37wwb7nD4oa7HPvFz4BAoCc-HQmy63sHfGpxFq2zSVtw" tvg-id="AlJazeera.wd" group-title="World",Al Jazeera 
+https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
+
+#EXTINF:-1 tvg-name="NHK World Japan" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/NHK_World.svg/330px-NHK_World.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" tvg-id="NHKWorldJapan.wd" group-title="World",NHK World Japan 
+https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
+
+#EXTINF:-1 tvg-name="Arirang TV (Korea)" tvg-logo="https://media.licdn.com/dms/image/v2/C510BAQHuQxeMo-wVMg/company-logo_200_200/company-logo_200_200/0/1630620677521/arirang_tv_logo?e=2147483647&v=beta&t=OmxDnwSFw9fLFD4F0K1doCVT8-tXgMo6N7s8Ap4lvao" tvg-id="ArirangTV.wd" group-title="World",Arirang TV 
+https://amdlive-ch01-g-ctnd-com.akamaized.net/arirang_1gch/smil:arirang_1gch.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-name="CNA (Singapore)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/CNA_new_logo.svg/960px-CNA_new_logo.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNA.wd" group-title="World",CNA 
+https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="CGTN Español (China)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/CGTN_English.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="CGTNEspañol.wd" group-title="World",CGTN Español 
+https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
+
+#EXTINF:-1 tvg-name="CGTN Documentary (China)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/CGTN_English.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="CGTNDocumentary.wd" group-title="World",CGTN Documentary 
+https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+
+#EXTINF:-1 tvg-name="INWILD (The Netherlands)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/802f2b1e2a58b15f4979305276da4f68.png" tvg-id="INWILD.wd" group-title="World",INWILD 
+https://amg00861-amg00861c7-stirr-us-8227.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="WildEarth (South Africa)" tvg-logo="https://image.roku.com/developer_channels/prod/0c510c1be4dbaabf0cbd9f4e5aec158bbfef9caa435ac93c937ab00cb2bf2f0c.png" tvg-id="WildEarth.wd" group-title="World",WildEarth 
+https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8
+
+
+#EXTINF:-1 tvg-name="ABC TV (Australia)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/3/3c/ABCTV_2014-blue.svg/revision/latest/scale-to-width-down/200?cb=20181101134903" tvg-id="ABCTV.wd" group-title="World",ABC TV 
+https://c.mjh.nz/abc-nsw.m3u8
+
+#EXTINF:-1 tvg-name="RTP Mundo (Portugal)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/23/RTP_Mundo_2026_Alt3.svg/revision/latest/scale-to-width-down/250?cb=20260330160355" tvg-id="RTPMundo.wd" group-title="World",RTP Mundo 
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rtp_internacional/live.livx/playlist.m3u8
