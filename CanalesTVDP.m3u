@@ -252,6 +252,9 @@ https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
 #EXTINF:-1 tvg-name="Love Nature" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr93d_j8uRSSfm6W373XRj71fzts1MFFILtUnbfvYZA8WuShUHh2J-6rY&s=10" tvg-id="LoveNature.ca" group-title="Canada",Love Nature 
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 
+#EXTINF:-1 tvg-name="Nature Time" tvg-logo="https://naturetimetv.com/wp-content/uploads/2023/05/NatureTime_white_Primary.png" tvg-id="NatureTime.ca" group-title="Canada",Nature Time 
+https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
+
 #EXTINF:-1 tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bd/CJON-TV.PNG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="NTV.ca" group-title="Canada",NTV 
 https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
 
