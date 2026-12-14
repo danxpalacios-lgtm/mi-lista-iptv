@@ -54,13 +54,13 @@ https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 #EXTINF:-1 tvg-name="Band Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/BandSports2024.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="BandSports.br" group-title="Brasil",Band Sports 
 http://170.83.16.50/BAND_SPORTS/index.m3u8
 
-#EXTINF:-1 tvg-name="Play TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6c/PlayTV20062020.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="PlayTV.br" group-title="Brasil",Play TV 
+#EXTINF:-1 tvg-name="Play TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKNXVwWj2Ai2m4jNcGbCcTMIA7TiaMg5s85Ty1YPiXjzSlW847aGfwbYpt&s=10" tvg-id="PlayTV.br" group-title="Brasil",Play TV 
 https://isaocorp.cloudecast.com/playtv/index.m3u8
 
 #EXTINF:-1 tvg-name="L!ke" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnpJtFzsI4K6kmgTJUAslN2J_ekFVXMf5RJ51QbhnS_Q&s" tvg-id="L!ke.br" group-title="Brasil",L!ke 
 https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
 
-#EXTINF:-1 tvg-name="Canal Once" tvg-logo="https://canalonce.mx/REST/data/images/once-logo-350x150.webp" tvg-id="CanalOnce.mx" group-title="México",Canal Once
+#EXTINF:-1 tvg-name="Canal Once" tvg-logo="https://canalonce.mx/REST/data/images/canal_once_logo2025_horizontal_blanco_sm.webp" tvg-id="CanalOnce.mx" group-title="México",Canal Once
 https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Canal Once Internacional" tvg-logo="https://canalonce.mx/REST/data/images/logo_internacional_new.png" tvg-id="CanalOnceInt.mx" group-title="México",Canal Once Internacional
@@ -117,7 +117,7 @@ https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Nickelodeon_2023_logo.svg/3840px-Nickelodeon_2023_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Nickelodeon.lt" group-title="LATAM",Nickelodeon 
 http://190.93.224.42/NICK/index.m3u8
 
-#EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/1280px-2018_Animal_Planet_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="AnimalPlanet.lt" group-title="LATAM",Animal Planet 
+#EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://logolook.net/wp-content/uploads/2023/03/Animal_Planet_Logo_PNG12.png" tvg-id="AnimalPlanet.lt" group-title="LATAM",Animal Planet 
 https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
 
 #EXTINF:-1 tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/Cartoon_network_modified_logo.PNG?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CartoonNetwork.lt" group-title="LATAM",Cartoon Network 
@@ -126,7 +126,7 @@ https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-name="Comedy Central" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/07/Comedy_Central_2018_symbol_reproportioned.svg/revision/latest/scale-to-width-down/250?cb=20251110014624" tvg-id="Comedy Central.lt" group-title="LATAM",Comedy Central 
 https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8
 
-#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/66/Discovery_%282019%2C_Vertical%29.png/revision/latest/scale-to-width-down/250?cb=20190925133557&path-prefix=es" tvg-id="DiscoveryChannel.lt" group-title="LATAM",Discovery Channel 
+#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://i0.wp.com/invermedia.com/wp-content/uploads/2025/01/Discovery-Channel-Blanco-1.png?fit=901%2C915&ssl=1" tvg-id="DiscoveryChannel.lt" group-title="LATAM",Discovery Channel 
 https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8
 
 #EXTINF:-1 tvg-name="National Geographic" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/NG_Yellow_Frame.svg/1920px-NG_Yellow_Frame.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="NationalGeographic.lt" group-title="LATAM",National Geographic 
@@ -138,7 +138,7 @@ http://190.93.224.42/HISTORY/index.m3u8
 #EXTINF:-1 tvg-name="History 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/History2_logo_%282022%29.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="History2.lt" group-title="LATAM",History 2 
 http://190.93.224.42/HISTORY-2/index.m3u8
 
-#EXTINF:-1 tvg-name="H&H" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/Discovery_Home_%26_Health_logo.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="H&H.lt" group-title="LATAM",H&H 
+#EXTINF:-1 tvg-name="h&h" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/Discovery_Home_%26_Health_logo.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="H&H.lt" group-title="LATAM",H&H 
 https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
 
 #EXTINF:-1 tvg-name="HBO" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/3840px-HBO_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="HBO.lt" group-title="LATAM",HBO
@@ -150,10 +150,10 @@ https://cdnbarinas.tvzamora.com/telemundo/index.m3u8
 #EXTINF:-1 tvg-name="El Trece (Argentina)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/Isotipo_eltrece_2016.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="ElTrece.lt" group-title="LATAM",El Trece 
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 
-#EXTINF:-1 tvg-name="Telefe (Argentina)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Telefe_cordoba.png/1280px-Telefe_cordoba.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Telefe.lt" group-title="LATAM",Telefe 
+#EXTINF:-1 tvg-name="Telefe (Argentina)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Telefe_Logo.svg/3840px-Telefe_Logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Telefe.lt" group-title="LATAM",Telefe 
 http://181.224.255.210:8001/play/a0q5
 
-#EXTINF:-1 tvg-name="Canal RCN (Colombia)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/ce/Canal_RCN_logo_%282%29.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CanalRCN.lt" group-title="LATAM",Canal RCN 
+#EXTINF:-1 tvg-name="Canal RCN (Colombia)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c6/LogoNTyLR.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="CanalRCN.lt" group-title="LATAM",Canal RCN 
 http://200.59.191.177:8000/play/a004/index.m3u8
 
 #EXTINF:-1 tvg-name="Caracol (Colombia)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/CaracolTV2025.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Caracol.lt" group-title="LATAM",Caracol 
@@ -228,13 +228,13 @@ https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/a
 #EXTINF:-1 tvg-name="Crunchyroll" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/08/Crunchyroll_Logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Crunchyroll.us" group-title="USA",Crunchyroll 
 https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
 
-#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/6/66/Discovery_%282019%2C_Vertical%29.png/revision/latest/scale-to-width-down/250?cb=20190925133557&path-prefix=es" tvg-id="Discovery Channel.us" group-title="USA",Discovery Channel 
+#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://i0.wp.com/invermedia.com/wp-content/uploads/2025/01/Discovery-Channel-Blanco-1.png?fit=901%2C915&ssl=1" tvg-id="Discovery Channel.us" group-title="USA",Discovery Channel 
 http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
 
 #EXTINF:-1 tvg-name="E!" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/96/E%21_Logo_2012.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="E!.us" group-title="USA",E! 
 http://23.237.104.106:8080/USA_E/index.m3u8
 
-#EXTINF:-1 tvg-name="HBO" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/3840px-HBO_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="HBO.us" group-title="USA",HBO 
+#EXTINF:-1 tvg-name="HBO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Hbo-tp.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="HBO.us" group-title="USA",HBO 
 https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
 
 #EXTINF:-1 tvg-name="PBS Kids" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/PBS_Kids_logo_%282022%29.svg/1280px-PBS_Kids_logo_%282022%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="PBSKids.us" group-title="USA",PBS Kids 
