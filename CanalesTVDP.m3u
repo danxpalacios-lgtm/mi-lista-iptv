@@ -42,8 +42,8 @@ http://170.83.16.50/HISTORY/index.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network Brasil" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/Cartoon_network_modified_logo.PNG?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CartoonNetworkBrasil.br" group-title="Brasil",Cartoon Network Brasil 
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-name="CNN Brasil" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/CNN_Brasil_2026_logo.svg/1280px-CNN_Brasil_2026_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNNBrasil.br" group-title="Brasil",CNN Brasil 
-https://d25usgadhphvwi.cloudfront.net/hls/main.m3u8
+#EXTINF:-1 tvg-name="TV BRICS" tvg-logo="https://play-lh.googleusercontent.com/cMUr9G8SorxXKcqOg3Sse4uzSPGHj2zMNZsw__RBN6L-JYfX927HdW7VDBM6MSkzS5DxYc1CVac9oz8OaXThe9A=w240-h480-rw" tvg-id="TVBRICS.br" group-title="Brasil",TV BRICS 
+https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Band Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/BandSports2024.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="BandSports.br" group-title="Brasil",Band Sports 
 http://170.83.16.50/BAND_SPORTS/index.m3u8
