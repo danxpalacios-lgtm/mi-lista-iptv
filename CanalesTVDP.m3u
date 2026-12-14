@@ -55,7 +55,7 @@ https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 http://170.83.16.50/BAND_SPORTS/index.m3u8
 
 #EXTINF:-1 tvg-name="Play TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6c/PlayTV20062020.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="PlayTV.br" group-title="Brasil",Play TV 
-http://170.83.16.50/BAND_SPORTS/index.m3u8
+https://isaocorp.cloudecast.com/playtv/index.m3u8
 
 #EXTINF:-1 tvg-name="L!ke" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnpJtFzsI4K6kmgTJUAslN2J_ekFVXMf5RJ51QbhnS_Q&s" tvg-id="L!ke.br" group-title="Brasil",L!ke 
 https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
@@ -140,12 +140,6 @@ http://190.93.224.42/HISTORY-2/index.m3u8
 
 #EXTINF:-1 tvg-name="H&H" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/Discovery_Home_%26_Health_logo.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="H&H.lt" group-title="LATAM",H&H 
 https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
-
-#EXTINF:-1 tvg-name="TLC" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/TLC_Logo.svg/1280px-TLC_Logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TLC.lt" group-title="LATAM",TLC 
-https://cdnbarinas.tvzamora.com/tlc/index.m3u8
-
-#EXTINF:-1 tvg-name="ID" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/1280px-InvestigationDiscoveryLogo2020.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ID.lt" group-title="LATAM",ID 
-http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/41.m3u8
 
 #EXTINF:-1 tvg-name="HBO" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/3840px-HBO_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="HBO.lt" group-title="LATAM",HBO
 https://streaming.onnethn.com/HBO/playlist.m3u8
@@ -277,7 +271,7 @@ https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 http://192.99.186.30/stream/192/index.m3u8
 
 #EXTINF:-1 tvg-name="Savoir" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/97/Savoir_m%C3%A9dia_logo_3.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="Savoir.ca" group-title="Canada",Savoir 
-http://192.99.186.30/stream/192/index.m3u8
+https://hls.savoir.media/live/stream.m3u8
 
 #EXTINF:-1 tvg-name="ICI Montreal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/ICI_Montreal.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="ICIMontreal.ca" group-title="Canada",ICI Montreal 
 https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
@@ -285,7 +279,7 @@ https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
 #EXTINF:-1 tvg-name="Love Nature" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr93d_j8uRSSfm6W373XRj71fzts1MFFILtUnbfvYZA8WuShUHh2J-6rY&s=10" tvg-id="LoveNature.ca" group-title="Canada",Love Nature 
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 
-#EXTINF:-1 tvg-name="Nature Time" tvg-logo="https://naturetimetv.com/wp-content/uploads/2023/05/NatureTime_white_Primary.png" tvg-id="NatureTime.ca" group-title="Canada",Nature Time 
+#EXTINF:-1 tvg-name="Nature Time" tvg-logo="https://naturetimetv.com/wp-content/uploads/2023/09/NatureTime_Primary-Logo.png" tvg-id="NatureTime.ca" group-title="Canada",Nature Time 
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
 
 #EXTINF:-1 tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bd/CJON-TV.PNG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="NTV.ca" group-title="Canada",NTV 
@@ -313,7 +307,7 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-name="TV5 Monde" tvg-logo="https://play-lh.googleusercontent.com/_ZarzNaphkKNLuouS0VobFnO-c2FYkPWu0_LoNgAbfigd3-TSf6bdadfvMFLz6mxL3jMirbG6LJD51lpubOs" tvg-id="TV5Monde.fr" group-title="France",TV5 Monde 
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8
+https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8
 
 #EXTINF:-1 tvg-name="France 24" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/France_24_logo_%282013%29.svg/1280px-France_24_logo_%282013%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="France24.fr" group-title="France",France 24 
 https://freem3u.xyz/api/live/play.m3u8?vid=10007
@@ -342,11 +336,11 @@ https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist
 #EXTINF:-1 tvg-name="RTP Mundo" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/23/RTP_Mundo_2026_Alt3.svg/revision/latest/scale-to-width-down/250?cb=20260330160355" tvg-id="RTPMundo.pt" group-title="Portugal",RTP Mundo 
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rtp_internacional/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-name="TVI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Log%C3%B3tipo_TVI.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="TVI.pt" group-title="Portugal",TVI 
-https://raw.githubusercontent.com/thomraider12/canaistvpt/main/m3u8s/tvi.m3u8
-
 #EXTINF:-1 tvg-name="TVI Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Log%C3%B3tipo_TVI.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="TVIInternacional.pt" group-title="Portugal",TVI Internacional 
 https://video-auth1.iol.pt/live_tvi_internacional/live_tvi_internacional/edge_servers/tviinternacional-720p/chunks.m3u8?wmsAuthSign=c2VydmVyX3RpbWU9MTIvMTQvMjAyNiA1Ojg6MzEgUE0maGFzaF92YWx1ZT03cmp3anVQV1dGNlNsd3NIazA2ZzNBPT0mdmFsaWRtaW51dGVzPTE0NDAmaWQ9MThkMWViMGEtODU4YS00MjAxLTg4YjctNWYzYmQwMTZkNGI3
+
+#EXTINF:-1 tvg-name="SIC Replay" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/9/98/SICReplay.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="SICReplay.pt" group-title="Portugal",SIC Replay 
+https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/channels/d9070446-8448-455e-8075-773b1ba12562/bec73a74-9427-4443-9829-dc5aba354a07/index.m3u8
 
 #EXTINF:-1 tvg-name="CNN Portugal" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/CNN_Portugal_2026_logo.svg/1280px-CNN_Portugal_2026_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNNPortugal.pt" group-title="Portugal",CNN Portugal 
 https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
@@ -387,7 +381,7 @@ https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8
 #EXTINF:-1 tvg-name="CGTN Documentary (China)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/CGTN_English.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="CGTNDocumentary.wd" group-title="World",CGTN Documentary 
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 
-#EXTINF:-1 tvg-name="INWILD (The Netherlands)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/channel/802f2b1e2a58b15f4979305276da4f68.png" tvg-id="INWILD.wd" group-title="World",INWILD 
+#EXTINF:-1 tvg-name="INWILD (The Netherlands)" tvg-logo="https://cdn.uc.assets.prezly.com/e406a8ad-1ca0-4f60-9053-4485a262e2bf/-/preview/500x1000/-/resize/1200/InWild_portrait-green.png" tvg-id="INWILD.wd" group-title="World",INWILD 
 https://amg00861-amg00861c7-stirr-us-8227.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-name="WildEarth (South Africa)" tvg-logo="https://image.roku.com/developer_channels/prod/0c510c1be4dbaabf0cbd9f4e5aec158bbfef9caa435ac93c937ab00cb2bf2f0c.png" tvg-id="WildEarth.wd" group-title="World",WildEarth 
