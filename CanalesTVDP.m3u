@@ -141,7 +141,7 @@ http://190.93.224.42/HISTORY-2/index.m3u8
 #EXTINF:-1 tvg-name="h&h" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/Discovery_Home_%26_Health_logo.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="H&H.lt" group-title="LATAM",H&H 
 https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
 
-#EXTINF:-1 tvg-name="HBO" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/3840px-HBO_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="HBO.lt" group-title="LATAM",HBO
+#EXTINF:-1 tvg-name="HBO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Hbo-tp.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="HBO.lt" group-title="LATAM",HBO
 https://streaming.onnethn.com/HBO/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Telemundo Internacional" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/68/Telemundo_logo_2018.svg?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="TelemundoInternacional.lt" group-title="LATAM",Telemundo Internacional 
@@ -213,7 +213,7 @@ http://170.254.17.2:80/NBC/index.m3u8
 #EXTINF:-1 tvg-name="Boomerang" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/41/Boomerang_tv_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Boomerang.us" group-title="USA",Boomerang 
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 
-#EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/2018_Animal_Planet_logo.svg/1280px-2018_Animal_Planet_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="AnimalPlanet.us" group-title="USA",Animal Planet 
+#EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://logolook.net/wp-content/uploads/2023/03/Animal_Planet_Logo_PNG12.png" tvg-id="AnimalPlanet.us" group-title="USA",Animal Planet 
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 
 #EXTINF:-1 tvg-name="Real Wild" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kvskxGeA_ALsJ2s6M2kwgjaDaUdAAT2VPMHlvB2w7oxf8=s900-c-k-c0x00ffffff-no-rj" tvg-id="RealWild.us" group-title="USA",Real Wild 
@@ -279,7 +279,7 @@ https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
 #EXTINF:-1 tvg-name="Love Nature" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr93d_j8uRSSfm6W373XRj71fzts1MFFILtUnbfvYZA8WuShUHh2J-6rY&s=10" tvg-id="LoveNature.ca" group-title="Canada",Love Nature 
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 
-#EXTINF:-1 tvg-name="Nature Time" tvg-logo="https://naturetimetv.com/wp-content/uploads/2023/09/NatureTime_Primary-Logo.png" tvg-id="NatureTime.ca" group-title="Canada",Nature Time 
+#EXTINF:-1 tvg-name="Nature Time" tvg-logo="https://naturetimetv.com/wp-content/uploads/2023/05/NatureTime_white_Primary.png" tvg-id="NatureTime.ca" group-title="Canada",Nature Time 
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
 
 #EXTINF:-1 tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bd/CJON-TV.PNG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="NTV.ca" group-title="Canada",NTV 
