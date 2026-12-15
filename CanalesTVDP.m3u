@@ -222,9 +222,6 @@ http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 #EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://logolook.net/wp-content/uploads/2023/03/Animal_Planet_Logo_PNG12.png" tvg-id="AnimalPlanet.us" group-title="USA",Animal Planet 
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 
-#EXTINF:-1 tvg-name="Real Wild" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kvskxGeA_ALsJ2s6M2kwgjaDaUdAAT2VPMHlvB2w7oxf8=s900-c-k-c0x00ffffff-no-rj" tvg-id="RealWild.us" group-title="USA",Real Wild 
-http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
-
 #EXTINF:-1 tvg-name="Atlas" tvg-logo="https://whiplash.cc/assets/img/channels/atlas.png" tvg-id="Atlas.us" group-title="USA",Atlas 
 https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
 
@@ -267,6 +264,9 @@ https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdX
 #EXTINF:-1 tvg-name="Horse & Country TV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/4/49/Horseandcountry.PNG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="HorseCountryTV.uk" group-title="UK",Horse & Country TV 
 https://hncfree-samsung-uk.amagi.tv/playlist.m3u8
 
+#EXTINF:-1 tvg-name="Real Wild" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kvskxGeA_ALsJ2s6M2kwgjaDaUdAAT2VPMHlvB2w7oxf8=s900-c-k-c0x00ffffff-no-rj" tvg-id="RealWild.uk" group-title="UK",Real Wild 
+https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realwildnz-samsungnz/playlist.m3u8
+
 #EXTINF:-1 tvg-name="PBS America" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/PBS_logo_2019_%28Symbol%29.svg/3840px-PBS_logo_2019_%28Symbol%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="PBSAmerica.uk" group-title="UK",PBS America 
 http://185.19.191.2:8090/PBS/index.m3u8
 
@@ -287,6 +287,9 @@ https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 
 #EXTINF:-1 tvg-name="Nature Time" tvg-logo="https://naturetimetv.com/wp-content/uploads/2023/05/NatureTime_white_Primary.png" tvg-id="NatureTime.ca" group-title="Canada",Nature Time 
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Wild TV" tvg-logo="https://sales.wildtv.ca/hs-fs/hubfs/WildTV%20Media%20Centre%20Packages/WildTV-White-XXL.png?width=302&height=104&name=WildTV-White-XXL.png" tvg-id="WildTV.ca" group-title="Canada",Wild TV 
+https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 
 #EXTINF:-1 tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bd/CJON-TV.PNG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="NTV.ca" group-title="Canada",NTV 
 https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
