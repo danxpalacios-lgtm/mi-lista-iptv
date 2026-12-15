@@ -69,6 +69,9 @@ https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal Once Internacional" tvg-logo="https://canalonce.mx/REST/data/images/logo_internacional_new.png" tvg-id="CanalOnceInt.mx" group-title="México",Canal Once Internacional
 https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 
+#EXTINF:-1 tvg-name="México Travel Channel" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiXASZ_7-hg38pACInxtlzI71bwH37gGWf1NNcBJl7lA&s=10" tvg-id="MexicoTravelChannel.mx" group-title="México",México Travel Channel
+https://5ca9af4645e15.streamlock.net/mexicotravel/videomexicotravel/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Azteca 7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/61/Logo_de_Azteca_7_2024_%28cropped%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Azteca7.mx" group-title="México",Azteca 7
 http://187.245.231.226:8000/play/a0uz/index.m3u8
 
