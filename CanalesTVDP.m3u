@@ -30,19 +30,19 @@ https://redebrasil.nuvemplay.live/hls/stream.m3u8
 #EXTINF:-1 tvg-name="Rede TV!" tvg-logo="https://redetvto.com.br/wp-content/uploads/2026/11/logo-redetv.png" tvg-id="RedeTV.br" group-title="Brasil",Rede TV! 
 http://170.83.16.50/REDE_TV/index.m3u8
 
-#EXTINF:-1 tvg-name="SBT" tvg-logo="https://thumb.wikimedia.org/wikipedia/pt/thumb/4/41/Logotipo_do_SBT.svg/1280px-Logotipo_do_SBT.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="SBT.br" group-title="Brasil",SBT 
+#EXTINF:-1 tvg-name="SBT" tvg-logo="https://thumb.wikimedia.org/wikipedia/pt/thumb/4/41/Logotipo_do_SBT.svg/1280px-Logotipo_do_SBT.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="SBTNacional.br" group-title="Brasil",SBT 
 https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
 
-#EXTINF:-1 tvg-name="TV Globo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="TVGlobo.br" group-title="Brasil",TV Globo 
+#EXTINF:-1 tvg-name="TV Globo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="RedeGlobo.br" group-title="Brasil",TV Globo 
 http://79.127.238.228:14173
 
 #EXTINF:-1 tvg-name="TV Zoom" tvg-logo="https://yt3.googleusercontent.com/TKx6hJiPMuifp6mBlrzYZ2ROxeRjkVWcNGbYiXr3SV4mD-EjAyAXKqVPnhP3iC4s2Kg6zUKjzg=s900-c-k-c0x00ffffff-no-rj" tvg-id="TVZoom.br" group-title="Brasil",TV Zoom 
 https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
 
-#EXTINF:-1 tvg-name="BraziTV" tvg-logo="https://brazitv.com/wp-content/themes/brazitv-theme-v2.1.2/assets/img/brazitv-logo-new.png" tvg-id="BraziTV.br" group-title="Brasil",BraziTV 
+#EXTINF:-1 tvg-name="BraziTV" tvg-logo="https://brazitv.com/wp-content/themes/brazitv-theme-v2.1.2/assets/img/brazitv-logo-new.png" tvg-id="BraziTV.us" group-title="Brasil",BraziTV 
 https://live.cbtvnow.com/hls/stream.m3u8
 
-#EXTINF:-1 tvg-name="XSports" tvg-logo="https://media.licdn.com/dms/image/v2/D4D0BAQHs7I_ZuRKuTA/company-logo_200_200/B4DaHqeBx.HcAI-/0/1794935102961/xsports_brasil_logo?e=2147483647&v=beta&t=hxmyl43V6tneLyduOfJHpft9_VGm9vqNY4edkVnSZVI" tvg-id="XSports.br" group-title="Brasil",XSports 
+#EXTINF:-1 tvg-name="XSports" tvg-logo="https://media.licdn.com/dms/image/v2/D4D0BAQHs7I_ZuRKuTA/company-logo_200_200/B4DaHqeBx.HcAI-/0/1794935102961/xsports_brasil_logo?e=2147483647&v=beta&t=hxmyl43V6tneLyduOfJHpft9_VGm9vqNY4edkVnSZVI" tvg-id="Xsports.br" group-title="Brasil",XSports 
 http://186.219.52.187/zoomoo/index.m3u8
 
 #EXTINF:-1 tvg-name="ge TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Logo_GE_TV.svg/1280px-Logo_GE_TV.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="geTV.br" group-title="Brasil",ge TV 
@@ -54,13 +54,13 @@ http://170.83.16.50/BAND_SPORTS/index.m3u8
 #EXTINF:-1 tvg-name="Play TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKNXVwWj2Ai2m4jNcGbCcTMIA7TiaMg5s85Ty1YPiXjzSlW847aGfwbYpt&s=10" tvg-id="PlayTV.br" group-title="Brasil",Play TV 
 https://isaocorp.cloudecast.com/playtv/index.m3u8
 
-#EXTINF:-1 tvg-name="L!ke" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnpJtFzsI4K6kmgTJUAslN2J_ekFVXMf5RJ51QbhnS_Q&s" tvg-id="Like.br" group-title="Brasil",L!ke 
+#EXTINF:-1 tvg-name="L!ke" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnpJtFzsI4K6kmgTJUAslN2J_ekFVXMf5RJ51QbhnS_Q&s" tvg-id="Lke.br" group-title="Brasil",L!ke 
 https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
 
-#EXTINF:-1 tvg-name="TV BRICS" tvg-logo="https://play-lh.googleusercontent.com/cMUr9G8SorxXKcqOg3Sse4uzSPGHj2zMNZsw__RBN6L-JYfX927HdW7VDBM6MSkzS5DxYc1CVac9oz8OaXThe9A=w240-h480-rw" tvg-id="TVBRICS.br" group-title="Brasil",TV BRICS 
+#EXTINF:-1 tvg-name="TV BRICS" tvg-logo="https://play-lh.googleusercontent.com/cMUr9G8SorxXKcqOg3Sse4uzSPGHj2zMNZsw__RBN6L-JYfX927HdW7VDBM6MSkzS5DxYc1CVac9oz8OaXThe9A=w240-h480-rw" tvg-id="TVBRICSPortuguese.br" group-title="Brasil",TV BRICS 
 https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Times Brasil CNBC" tvg-logo="https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2025/07/ad5e95fa-proposta_logo_aprovado01.webp" tvg-id="TimesBrasilCNBC.br" group-title="Brasil",Times Brasil CNBC 
+#EXTINF:-1 tvg-name="Times Brasil CNBC" tvg-logo="https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2025/07/ad5e95fa-proposta_logo_aprovado01.webp" tvg-id="TimesBrasil.br" group-title="Brasil",Times Brasil CNBC 
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Canal Once" tvg-logo="https://canalonce.mx/REST/data/images/canal_once_logo2025_horizontal_blanco_sm.webp" tvg-id="CanalOnce.mx" group-title="México",Canal Once
