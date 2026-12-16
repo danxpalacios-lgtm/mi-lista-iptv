@@ -348,8 +348,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u
 #EXTINF:-1 tvg-name="TV5 Monde Europe" tvg-logo="https://play-lh.googleusercontent.com/_ZarzNaphkKNLuouS0VobFnO-c2FYkPWu0_LoNgAbfigd3-TSf6bdadfvMFLz6mxL3jMirbG6LJD51lpubOs" tvg-id="TV5MondeEurope.fr" group-title="France",TV5 Monde Europe 
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8
 
-#EXTINF:-1 tvg-name="TV5 Monde Chefs" tvg-logo="https://presse.tv5monde.com/wp-content/uploads/2025/08/6594cbdadfe659fd0b277866831603f7.png" tvg-id="TV5MONDEChefs.fr" group-title="France",TV5 Monde Chefs 
-https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8
+#EXTINF:-1 tvg-name="TV5 Monde Chefs" tvg-logo="https://play-lh.googleusercontent.com/_ZarzNaphkKNLuouS0VobFnO-c2FYkPWu0_LoNgAbfigd3-TSf6bdadfvMFLz6mxL3jMirbG6LJD51lpubOs" tvg-id="TV5MONDEChefs.fr" group-title="France",TV5 Monde Chefs 
+https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
 
 #EXTINF:-1 tvg-name="TV5 Monde Info" tvg-logo="https://play-lh.googleusercontent.com/_ZarzNaphkKNLuouS0VobFnO-c2FYkPWu0_LoNgAbfigd3-TSf6bdadfvMFLz6mxL3jMirbG6LJD51lpubOs" tvg-id="TV5MondeInfo.fr" group-title="France",TV5 Monde Info 
 https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8
@@ -385,7 +385,7 @@ http://team-tv.co:81/raistoria/index.m3u8
 https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
 
 #EXTINF:-1 tvg-name="Rai News 24" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Rai_News_-_Logo_2021.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="RaiNews24.it" group-title="Italia",Rai News 24 
-https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
+https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 
 #EXTINF:-1 tvg-name="Italia 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Italia_1_logo.svg/1280px-Italia_1_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Italia1.it" group-title="Italia",Italia 1 
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
