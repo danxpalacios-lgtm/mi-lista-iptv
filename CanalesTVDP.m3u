@@ -123,7 +123,7 @@ http://181.78.197.59:8000/play/a07z/index.m3u8
 #EXTINF:-1 tvg-name="Claro Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2cDiq2In-uoUlOM1LGo1Ud4cloQs1fXiZYA8IIn1-Nwpo5PgsDw85QJQ&s=10" tvg-id="ClaroSports.lt" group-title="LATAM",Claro Sports 
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 
-#EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/16/Nickelodeon_Splat_Symbol_%282023%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="Nickelodeon.lt" group-title="LATAM",Nickelodeon 
+#EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/16/Nickelodeon_Splat_Symbol_%282023%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="NickelodeonLatinAmerica.us" group-title="LATAM",Nickelodeon 
 http://190.93.224.42/NICK/index.m3u8
 
 #EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://logolook.net/wp-content/uploads/2023/03/Animal_Planet_Logo_PNG12.png" tvg-id="AnimalPlanet.lt" group-title="LATAM",Animal Planet 
