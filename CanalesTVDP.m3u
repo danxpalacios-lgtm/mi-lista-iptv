@@ -129,7 +129,7 @@ http://190.93.224.42/NICK/index.m3u8
 #EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://logolook.net/wp-content/uploads/2023/03/Animal_Planet_Logo_PNG12.png" tvg-id="AnimalPlanet.lt" group-title="LATAM",Animal Planet 
 https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
 
-#EXTINF:-1 tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/Cartoon_network_modified_logo.PNG?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CartoonNetwork.lt" group-title="LATAM",Cartoon Network 
+#EXTINF:-1 tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/Cartoon_network_modified_logo.PNG?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CartoonNetworkLatinAmerica.us" group-title="LATAM",Cartoon Network 
 https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
 
 #EXTINF:-1 tvg-name="Comedy Central" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/07/Comedy_Central_2018_symbol_reproportioned.svg/revision/latest/scale-to-width-down/250?cb=20251110014624" tvg-id="ComedyCentral.lt" group-title="LATAM",Comedy Central 
