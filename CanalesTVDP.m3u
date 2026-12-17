@@ -228,9 +228,6 @@ https://streaming.onnethn.com/HBO/playlist.m3u8
 #EXTINF:-1 tvg-name="Universal Channel" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/1280px-Universal_TV_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="UniversalTVLatinAmerica.us" group-title="LATAM",Universal Channel 
 https://cdnbarinas.tvzamora.com/universalchannel/index.m3u8
 
-#EXTINF:-1 tvg-name="Universal Channel" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/1280px-Universal_TV_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="UniversalTVLatinAmerica.us" group-title="LATAM",Universal Channel 
-https://cdnbarinas.tvzamora.com/universalchannel/index.m3u8
-
 #EXTINF:-1 tvg-name="Telemundo Internacional" tvg-logo="https://www.pngmart.com/files/23/Telemundo-Logo-PNG-HD.png" tvg-id="TelemundoInternacional.us" group-title="LATAM",Telemundo Internacional 
 https://cdnbarinas.tvzamora.com/telemundo/index.m3u8
 
