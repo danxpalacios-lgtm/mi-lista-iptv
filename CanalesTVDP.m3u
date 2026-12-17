@@ -12,10 +12,10 @@ https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTINF:-1 tvg-name="History" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/History_Logo.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="History.br" group-title="Brasil",History 
 http://170.83.16.50/HISTORY/index.m3u8
 
-#EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/16/Nickelodeon_Splat_Symbol_%282023%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="Nickelodeon.br" group-title="Brasil",Nickelodeon 
+#EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://github.com/danxpalacios-lgtm/mi-lista-iptv/blob/main/Logos/Nickelodeon.png" tvg-id="Nickelodeon.br" group-title="Brasil",Nickelodeon 
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 
-#EXTINF:-1 tvg-name="NickOnline" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/16/Nickelodeon_Splat_Symbol_%282023%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="NickOnline.br" group-title="Brasil",NickOnline 
+#EXTINF:-1 tvg-name="NickOnline" tvg-logo="https://github.com/danxpalacios-lgtm/mi-lista-iptv/blob/main/Logos/Nickelodeon.png" tvg-id="NickOnline.br" group-title="Brasil",NickOnline 
 https://x1colegal.com/hls/stream.m3u8
 
 #EXTINF:-1 tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/Cartoon_network_modified_logo.PNG?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CartoonNetwork.br" group-title="Brasil",Cartoon Network 
