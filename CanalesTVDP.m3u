@@ -42,6 +42,9 @@ https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
 #EXTINF:-1 tvg-name="BraziTV" tvg-logo="https://brazitv.com/wp-content/themes/brazitv-theme-v2.1.2/assets/img/brazitv-logo-new.png" tvg-id="BraziTV.us" group-title="Brasil",BraziTV 
 https://live.cbtvnow.com/hls/stream.m3u8
 
+#EXTINF:-1 tvg-name="Tele Cine" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyzxiVzZkneo3KSH9twsgsVQIEDoH3EUPSKaTWoOIebA&s=10" tvg-id="TelecinePremium.br" group-title="Brasil",Tele Cine 
+http://45.185.15.154:9080/stream/28/index.m3u8
+
 #EXTINF:-1 tvg-name="XSports" tvg-logo="https://media.licdn.com/dms/image/v2/D4D0BAQHs7I_ZuRKuTA/company-logo_200_200/B4DaHqeBx.HcAI-/0/1794935102961/xsports_brasil_logo?e=2147483647&v=beta&t=hxmyl43V6tneLyduOfJHpft9_VGm9vqNY4edkVnSZVI" tvg-id="Xsports.br" group-title="Brasil",XSports 
 http://186.219.52.187/zoomoo/index.m3u8
 
