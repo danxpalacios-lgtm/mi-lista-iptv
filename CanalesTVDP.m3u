@@ -195,7 +195,7 @@ http://190.93.224.42/NICK/index.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/Cartoon_network_modified_logo.PNG?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CartoonNetworkLatinAmerica.us" group-title="LATAM",Cartoon Network 
 https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
 
-#EXTINF:-1 tvg-name="Disney Channel" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2019_Disney_Channel_logo.svg/1280px-2019_Disney_Channel_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="DisneyChannel.us" group-title="Brasil",Disney Channel 
+#EXTINF:-1 tvg-name="Disney Channel" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2019_Disney_Channel_logo.svg/1280px-2019_Disney_Channel_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="DisneyChannel.us" group-title="LATAM",Disney Channel 
 https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8
 
 #EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://logolook.net/wp-content/uploads/2023/03/Animal_Planet_Logo_PNG12.png" tvg-id="AnimalPlanetLatinAmerica.us" group-title="LATAM",Animal Planet 
