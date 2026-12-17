@@ -63,7 +63,7 @@ https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 #EXTINF:-1 tvg-name="Times Brasil CNBC" tvg-logo="https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2025/07/ad5e95fa-proposta_logo_aprovado01.webp" tvg-id="TimesBrasil.br" group-title="Brasil",Times Brasil CNBC 
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
 
-#EXTINF:-1 tvg-name="CNN Brasil" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/CNN_Brasil_2026_logo.svg/1280px-CNN_Brasil_2026_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNNBrasil.br" group-title="Brasil",CNN Brasil 
+#EXTINF:-1 tvg-name="CNN Brasil" tvg-logo="https://github.com/danxpalacios-lgtm/mi-lista-iptv/blob/main/Logos/CNNBrasil.png" tvg-id="CNNBrasil.br" group-title="Brasil",CNN Brasil 
 https://cdn-aovivo-atualplay.nxtv.com.br/CNN_BRASIL/index.m3u8
 
 #EXTINF:-1 tvg-name="Canal Once" tvg-logo="https://logosandtypes.com/wp-content/uploads/2020/07/channel-o.svg" tvg-id="CanalOnce.mx" group-title="México",Canal Once
