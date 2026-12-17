@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://iptv-epg.org/files/epg-br.xml,https://iptv-epg.org/files/epg-mx.xml"
+#EXTM3U url-tvg="https://iptv-epg.org/files/epg-br.xml"
 
 #EXTINF:-1 tvg-name="TV Brasil" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/EBC_s%C3%ADmbolo_2023.svg/3840px-EBC_s%C3%ADmbolo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TVBrasil.br" group-title="Brasil",TV Brasil 
 https://tvbrasil-stream.ebc.com.br/index.m3u8
