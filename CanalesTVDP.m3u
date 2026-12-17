@@ -12,10 +12,10 @@ https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 #EXTINF:-1 tvg-name="History" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/History_Logo.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="History.br" group-title="Brasil",History 
 http://170.83.16.50/HISTORY/index.m3u8
 
-#EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://github.com/danxpalacios-lgtm/mi-lista-iptv/blob/main/Logos/Nickelodeon.png" tvg-id="Nickelodeon.br" group-title="Brasil",Nickelodeon 
+#EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/16/Nickelodeon_Splat_Symbol_%282023%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="Nickelodeon.br" group-title="Brasil",Nickelodeon 
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 
-#EXTINF:-1 tvg-name="NickOnline" tvg-logo="https://github.com/danxpalacios-lgtm/mi-lista-iptv/blob/main/Logos/Nickelodeon.png" tvg-id="NickOnline.br" group-title="Brasil",NickOnline 
+#EXTINF:-1 tvg-name="NickOnline" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/16/Nickelodeon_Splat_Symbol_%282023%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="NickOnline.br" group-title="Brasil",NickOnline 
 https://x1colegal.com/hls/stream.m3u8
 
 #EXTINF:-1 tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/Cartoon_network_modified_logo.PNG?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CartoonNetwork.br" group-title="Brasil",Cartoon Network 
@@ -63,10 +63,10 @@ https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 #EXTINF:-1 tvg-name="Times Brasil CNBC" tvg-logo="https://storage.googleapis.com/bucket.timesbrasil.com.br/sites/2025/07/ad5e95fa-proposta_logo_aprovado01.webp" tvg-id="TimesBrasil.br" group-title="Brasil",Times Brasil CNBC 
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
 
-#EXTINF:-1 tvg-name="CNN Brasil" tvg-logo="https://github.com/danxpalacios-lgtm/mi-lista-iptv/blob/main/Logos/CNNBrasil.png" tvg-id="CNNBrasil.br" group-title="Brasil",CNN Brasil 
+#EXTINF:-1 tvg-name="CNN Brasil" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/CNN_Brasil_2026_logo.svg/1280px-CNN_Brasil_2026_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNNBrasil.br" group-title="Brasil",CNN Brasil 
 https://cdn-aovivo-atualplay.nxtv.com.br/CNN_BRASIL/index.m3u8
 
-#EXTINF:-1 tvg-name="Canal Once" tvg-logo="https://logosandtypes.com/wp-content/uploads/2020/07/channel-o.svg" tvg-id="CanalOnce.mx" group-title="México",Canal Once
+#EXTINF:-1 tvg-name="Canal Once" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/86/Once_2019_stacked_gradient.svg/revision/latest/scale-to-width-down/250?cb=20250107021213" tvg-id="CanalOnce.mx" group-title="México",Canal Once
 https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Canal Once Internacional" tvg-logo="https://canalonce.mx/REST/data/images/logo_internacional_new.png" tvg-id="OnceInternacional.mx" group-title="México",Canal Once Internacional
