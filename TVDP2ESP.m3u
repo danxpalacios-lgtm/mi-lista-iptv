@@ -129,11 +129,20 @@ https://streaming.onnethn.com/SONY_HD/index.m3u8
 #EXTINF:-1 tvg-name="Comedy Central" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/07/Comedy_Central_2018_symbol_reproportioned.svg/revision/latest/scale-to-width-down/250?cb=20251110014624" tvg-id="ComedyCentralLatinAmerica.us" group-title="LATAM y España",Comedy Central 
 https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8
 
+#EXTINF:-1 tvg-name="MTV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/68/MTV_2021_%28brand_version%29.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="MTVLatinoAmerica.us" group-title="LATAM y España",MTV 
+https://streaming.onnethn.com/MTV/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Telemundo" tvg-logo="https://www.pngmart.com/files/23/Telemundo-Logo-PNG-HD.png" tvg-id="Telemundo.us" group-title="LATAM y España",Telemundo 
 https://streaming.onnethn.com/TELEMUNDO/index.m3u8
 
 #EXTINF:-1 tvg-name="Telemundo Internacional" tvg-logo="https://www.pngmart.com/files/23/Telemundo-Logo-PNG-HD.png" tvg-id="TelemundoInternacional.us" group-title="LATAM y España",Telemundo Internacional 
 https://cdnbarinas.tvzamora.com/telemundo/index.m3u8
+
+#EXTINF:-1 tvg-name="Unimás" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/44/UniM%C3%A1s_%28Symbol%29.svg/revision/latest/scale-to-width-down/250?cb=20180509071355" tvg-id="Unimas.us" group-title="LATAM y España",MTV 
+https://streaming.onnethn.com/UNIMAS/index.m3u8
+
+#EXTINF:-1 tvg-name="Univision" tvg-logo="https://logosandtypes.com/wp-content/uploads/2020/08/univision.svg" tvg-id="Univision.us" group-title="LATAM y España",Univision 
+https://streaming.onnethn.com/UNIVISION/index.m3u8
 
 #EXTINF:-1 tvg-name="El Trece (Argentina)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8d/Isotipo_eltrece_2016.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="ElTrece.ar" group-title="LATAM y España",El Trece (Argentina) 
 https://livetrx01.vodgc.net/eltrecetv/index.m3u8
