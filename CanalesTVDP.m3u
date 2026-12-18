@@ -21,9 +21,6 @@ http://45.185.15.154:9080/stream/57/index.m3u8
 #EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/16/Nickelodeon_Splat_Symbol_%282023%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="Nickelodeon.br" group-title="Brasil",Nickelodeon 
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 
-#EXTINF:-1 tvg-name="NickOnline" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/16/Nickelodeon_Splat_Symbol_%282023%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="NickOnline.br" group-title="Brasil",NickOnline 
-https://x1colegal.com/hls/stream.m3u8
-
 #EXTINF:-1 tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/Cartoon_network_modified_logo.PNG?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CartoonNetwork.br" group-title="Brasil",Cartoon Network 
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
 
@@ -72,6 +69,15 @@ http://45.185.15.154:9080/stream/18/index.m3u8
 #EXTINF:-1 tvg-name="HBO Family" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Hbo-tp.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="HBOFamily.br" group-title="Brasil",HBO Family 
 http://45.185.15.154:9080/stream/20/index.m3u8
 
+#EXTINF:-1 tvg-name="Warner Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Warner2018LA.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="WarnerChannel.br" group-title="Brasil",Warner Channel 
+https://cdn-1.netplaygo.com.br/WARNER_CHANNEL/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-name="Space" tvg-logo="https://logos-world.net/wp-content/uploads/2023/03/Space-Emblem.png" tvg-id="Space.br" group-title="Brasil",Space 
+https://cdn-1.netplaygo.com.br/SPACE/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-name="TNT" tvg-logo="https://logos-world.net/wp-content/uploads/2023/03/Space-Emblem.png" tvg-id="TNT.br" group-title="Brasil",TNT 
+http://45.185.15.154:9080/cloud/stream/b526b01dff604f2598e73f2a5017fbf1/04/index.m3u8
+
 #EXTINF:-1 tvg-name="AXN" tvg-logo="https://cdn.telaviva.com.br/wp-content/uploads/2016/02/Novo-logo-AXN.png" tvg-id="AXN.br" group-title="Brasil",AXN 
 http://45.185.15.154:9080/stream/38/index.m3u8
 
@@ -101,6 +107,9 @@ http://45.185.15.154:9080/stream/59/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN 2" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/ESPN_E_icon.svg/1280px-ESPN_E_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ESPN2.br" group-title="Brasil",ESPN 2 
 http://45.185.15.154:9080/stream/60/index.m3u8
+
+#EXTINF:-1 tvg-name="ESPN 3" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/ESPN_E_icon.svg/1280px-ESPN_E_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ESPN3.br" group-title="Brasil",ESPN 3 
+https://cdn-1.netplaygo.com.br/ESPN_3/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-name="ESPN 4" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/ESPN_E_icon.svg/1280px-ESPN_E_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ESPN4.br" group-title="Brasil",ESPN 4 
 http://45.185.15.154:9080/stream/40/index.m3u8
