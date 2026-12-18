@@ -222,7 +222,7 @@ https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://i0.wp.com/invermedia.com/wp-content/uploads/2025/01/Discovery-Channel-Blanco-1.png?fit=901%2C915&ssl=1" tvg-id="DiscoveryChannelLatinAmerica.us" group-title="LATAM",Discovery Channel 
 https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8
 
-#EXTINF:-1 tvg-name="Discovery Science" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Science_logo.svg/1280px-Science_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="DiscoveryScienceLatinAmerica.us" group-title="LATAM y España",Discovery Science 
+#EXTINF:-1 tvg-name="Discovery Science" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Science_logo.svg/1280px-Science_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="DiscoveryScienceLatinAmerica.us" group-title="LATAM",Discovery Science 
 https://cdnbarinas.tvzamora.com/dscience/index.m3u8
 
 #EXTINF:-1 tvg-name="National Geographic" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/NG_Yellow_Frame.svg/1920px-NG_Yellow_Frame.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="NationalGeographicLatinAmerica.us" group-title="LATAM",National Geographic 
@@ -242,6 +242,12 @@ https://streaming.onnethn.com/HBO/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Universal Channel" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/1280px-Universal_TV_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="UniversalTVLatinAmerica.us" group-title="LATAM",Universal Channel 
 https://cdnbarinas.tvzamora.com/universalchannel/index.m3u8
+
+#EXTINF:-1 tvg-name="TMC" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TCM_Latam_logo.svg/1280px-TCM_Latam_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TMC.us" group-title="LATAM",TMC 
+https://streaming.onnethn.com/TCM_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Telemundo" tvg-logo="https://www.pngmart.com/files/23/Telemundo-Logo-PNG-HD.png" tvg-id="Telemundo.us" group-title="LATAM",Telemundo 
+https://streaming.onnethn.com/TELEMUNDO/index.m3u8
 
 #EXTINF:-1 tvg-name="Telemundo Internacional" tvg-logo="https://www.pngmart.com/files/23/Telemundo-Logo-PNG-HD.png" tvg-id="TelemundoInternacional.us" group-title="LATAM",Telemundo Internacional 
 https://cdnbarinas.tvzamora.com/telemundo/index.m3u8
