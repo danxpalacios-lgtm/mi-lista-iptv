@@ -414,7 +414,7 @@ https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a44
 #EXTINF:-1 tvg-name="6ter" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_6ter_2016.svg/1280px-Logo_6ter_2016.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="6ter.fr" group-title="France",6ter 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-name="NOVO 19" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/e/e5/Oftv-2024.svg/revision/latest?cb=20240729195403" tvg-id="NOVO19.fr" group-title="France",NOVO 19 
+#EXTINF:-1 tvg-name="NOVO 19" tvg-logo="https://play-lh.googleusercontent.com/GA3bejKYGskGNGzpdaOYK-tkdrKiJzYpqNBtRgO9dG_I5-lXss--dj2WUtoaB7GGs22raQN_Jy1tE4cwI6OP" tvg-id="NOVO19.fr" group-title="France",NOVO 19 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-name="TFX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/TFX_logo.svg/960px-TFX_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TFX.fr" group-title="France",TFX 
