@@ -186,6 +186,9 @@ https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8
 #EXTINF:-1 tvg-name="Golden" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a2/Golden_Blanco_2020.png/revision/latest?cb=20220131141053&path-prefix=es" tvg-id="Golden.mx" group-title="México",Golden 
 https://streaming.onnethn.com/GOLDEN_HD/index.m3u8
 
+#EXTINF:-1 tvg-name="Popcorn Central" tvg-logo="https://popcorncentraltv.com/wp-content/uploads/2025/08/logow-1024x665.png" tvg-id="PopcornCentral.mx" group-title="México",Popcorn Central 
+https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
+
 #EXTINF:-1 tvg-name="TeleHit" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/Telehit_logo_2014.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="TeleHit.mx" group-title="México",TeleHit 
 https://cdnbarinas.tvzamora.com/telehit/index.m3u8
 
