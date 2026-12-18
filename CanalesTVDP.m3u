@@ -289,7 +289,7 @@ https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
 https://rtvelivestream.rtve.es/rtvesec/la1/la1_main.m3u8
 
 #EXTINF:-1 tvg-name="La 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/La_1_2026.svg/1280px-La_1_2026.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="La1.es" group-title="España",La 1 (2) 
-https://rtvelivestream.rtve.es/rtvesec/la1/la1_main_dvr.m3u8
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619
 
 #EXTINF:-1 tvg-name="La 2" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/La_2_2026.svg/960px-La_2_2026.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="La2.es" group-title="España",La 2 
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618
