@@ -18,7 +18,7 @@ https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 #EXTINF:-1 tvg-name="Golden" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a2/Golden_Blanco_2020.png/revision/latest?cb=20220131141053&path-prefix=es" tvg-id="Golden.mx" group-title="México",Golden 
 https://streaming.onnethn.com/GOLDEN_HD/index.m3u8
 
-#EXTINF:-1 tvg-name="TMC" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TCM_Latam_logo.svg/1280px-TCM_Latam_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TMC.us" group-title="LATAM",TMC 
+#EXTINF:-1 tvg-name="TMC" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TCM_Latam_logo.svg/1280px-TCM_Latam_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TMC.us" group-title="LATAM y España",TMC 
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-name="TLNovelas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/62/Tlnovelas_logo_2021.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="TLNovelas.mx" group-title="México",TLNovelas 
@@ -87,6 +87,9 @@ http://190.93.224.42/NICK/index.m3u8
 #EXTINF:-1 tvg-name="Cartoon Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/Cartoon_network_modified_logo.PNG?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CartoonNetworkLatinAmerica.us" group-title="LATAM y España",Cartoon Network 
 https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
 
+#EXTINF:-1 tvg-name="Tooncast" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Tooncast_logo.svg/3840px-Tooncast_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Tooncast.mx" group-title="LATAM y España",Tooncast 
+https://streaming.onnethn.com/TOONCAST/index.m3u8
+
 #EXTINF:-1 tvg-name="Disney Channel" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2019_Disney_Channel_logo.svg/1280px-2019_Disney_Channel_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="DisneyChannel.us" group-title="LATAM y España",Disney Channel 
 https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8
 
@@ -126,7 +129,7 @@ https://streaming.onnethn.com/SONY_HD/index.m3u8
 #EXTINF:-1 tvg-name="Comedy Central" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/07/Comedy_Central_2018_symbol_reproportioned.svg/revision/latest/scale-to-width-down/250?cb=20251110014624" tvg-id="ComedyCentralLatinAmerica.us" group-title="LATAM y España",Comedy Central 
 https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8
 
-#EXTINF:-1 tvg-name="Telemundo" tvg-logo="https://www.pngmart.com/files/23/Telemundo-Logo-PNG-HD.png" tvg-id="Telemundo.us" group-title="LATAM",Telemundo 
+#EXTINF:-1 tvg-name="Telemundo" tvg-logo="https://www.pngmart.com/files/23/Telemundo-Logo-PNG-HD.png" tvg-id="Telemundo.us" group-title="LATAM y España",Telemundo 
 https://streaming.onnethn.com/TELEMUNDO/index.m3u8
 
 #EXTINF:-1 tvg-name="Telemundo Internacional" tvg-logo="https://www.pngmart.com/files/23/Telemundo-Logo-PNG-HD.png" tvg-id="TelemundoInternacional.us" group-title="LATAM y España",Telemundo Internacional 
@@ -143,6 +146,9 @@ http://200.59.191.177:8000/play/a004/index.m3u8
 
 #EXTINF:-1 tvg-name="Caracol (Colombia)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/CaracolTV2025.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CaracolTV.co" group-title="LATAM y España",Caracol (Colombia) 
 http://45.188.229.33:8000/play/a0vh/index.m3u8
+
+#EXTINF:-1 tvg-name="Caracol Internacional (Colombia)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/CaracolTV2025.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CaracolInternacional.co" group-title="LATAM y España",Caracol Internacional 
+https://streaming.onnethn.com/CARACOL_INTERNACIONAL/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Señal Colombia" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1a/Se%C3%B1al_colombia_simbolo.png/revision/latest/scale-to-width-down/250?cb=20241018013146" tvg-id="SenalColombia.co" group-title="LATAM y España",Señal Colombia (España) 
 https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
