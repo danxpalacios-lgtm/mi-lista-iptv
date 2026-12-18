@@ -339,6 +339,9 @@ https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist
 #EXTINF:-1 tvg-name="BBC One" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/BBC_One_%282002%29.svg/250px-BBC_One_%282002%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" tvg-id="BBCOne.uk" group-title="UK",BBC One 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-name="BBC Two" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a9/BBC_Two_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="BBCTwo.uk" group-title="UK",BBC Two 
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-name="English Club TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/English_Club_TV_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="EnglishClubTV.uk" group-title="UK",English Club TV 
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 
