@@ -22,7 +22,7 @@ https://streaming.onnethn.com/GOLDEN_HD/index.m3u8
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-name="TLNovelas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/62/Tlnovelas_logo_2021.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="TLNovelas.mx" group-title="México",TLNovelas 
-http://181.78.211.244:8005/play/a09n
+https://streaming.onnethn.com/TELENOVELAS/index.m3u8
 
 #EXTINF:-1 tvg-name="Az Corazón" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/TV_Azteca_Coraz%C3%B3n_logo.svg/3840px-TV_Azteca_Coraz%C3%B3n_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="AzCorazon.mx" group-title="México",Az Corazón
 http://200.115.120.1:8000/play/ca020/index.m3u8
