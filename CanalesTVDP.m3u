@@ -90,10 +90,10 @@ http://45.185.15.154:9080/stream/46/index.m3u8
 #EXTINF:-1 tvg-name="SporTV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-9kobUPtR9wHDzPQse9swP6Vey1sJ2yihMoIxu1lWXldeYxMWwlNqeAk&s=10" tvg-id="SporTV.br" group-title="Brasil",SporTV 
 http://45.185.15.154:9080/stream/15/index.m3u8
 
-#EXTINF:-1 tvg-name="SporTV2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-9kobUPtR9wHDzPQse9swP6Vey1sJ2yihMoIxu1lWXldeYxMWwlNqeAk&s=10" tvg-id="SporTV2.br" group-title="Brasil",SporTV2 
+#EXTINF:-1 tvg-name="SporTV 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-9kobUPtR9wHDzPQse9swP6Vey1sJ2yihMoIxu1lWXldeYxMWwlNqeAk&s=10" tvg-id="SporTV2.br" group-title="Brasil",SporTV2 
 http://45.185.15.154:9080/stream/14/index.m3u8
 
-#EXTINF:-1 tvg-name="SporTV3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-9kobUPtR9wHDzPQse9swP6Vey1sJ2yihMoIxu1lWXldeYxMWwlNqeAk&s=10" tvg-id="SporTV3.br" group-title="Brasil",SporTV3 
+#EXTINF:-1 tvg-name="SporTV 3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-9kobUPtR9wHDzPQse9swP6Vey1sJ2yihMoIxu1lWXldeYxMWwlNqeAk&s=10" tvg-id="SporTV3.br" group-title="Brasil",SporTV3 
 http://45.185.15.154:9080/stream/31/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/ESPN_E_icon.svg/1280px-ESPN_E_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ESPN.br" group-title="Brasil",ESPN 
@@ -186,6 +186,9 @@ https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8
 #EXTINF:-1 tvg-name="TeleHit" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/Telehit_logo_2014.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="TeleHit.mx" group-title="México",TeleHit 
 https://cdnbarinas.tvzamora.com/telehit/index.m3u8
 
+#EXTINF:-1 tvg-name="Bandamax" tvg-logo="https://prensa.televisa.com/wp-content/uploads/2022/03/bandamax.png" tvg-id="Bandamax.mx" group-title="México",Bandamax 
+http://181.78.106.127:5000/play/ca064/index.m3u8
+
 #EXTINF:-1 tvg-name="Claro Sports" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2cDiq2In-uoUlOM1LGo1Ud4cloQs1fXiZYA8IIn1-Nwpo5PgsDw85QJQ&s=10" tvg-id="ClaroSports.mx" group-title="LATAM",Claro Sports 
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 
@@ -252,7 +255,7 @@ https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
 #EXTINF:-1 tvg-name="TUDN" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/TUDN_Logo.svg/3840px-TUDN_Logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TUDN.us" group-title="LATAM",TUDN (VPN US) 
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
 
-#EXTINF:-1 tvg-name="BBC Series (España)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/BBC_logo_white.svg/3840px-BBC_logo_white.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="BBCSeriesEsp.es" group-title="España",BBC Series (España) 
+#EXTINF:-1 tvg-name="BBC Series" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/BBC_logo_white.svg/3840px-BBC_logo_white.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="BBCSeriesEsp.es" group-title="España",BBC Series 
 https://amg00793-amg00793c40-rakuten-es-5444.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-name="24 Horas" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/24h_2026.svg/1280px-24h_2026.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="24Horas.es" group-title="España",24 Horas 
