@@ -175,7 +175,7 @@ https://5fc584f3f19c9.streamlock.net/canal22/videocanal22/playlist.m3u8
 https://5fc584f3f19c9.streamlock.net/canal222/smil:canal222.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-name="TLNovelas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/62/Tlnovelas_logo_2021.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="TLNovelas.mx" group-title="México",TLNovelas 
-http://181.78.211.244:8005/play/a09n
+https://streaming.onnethn.com/TELENOVELAS/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/ESPN_E_icon.svg/1280px-ESPN_E_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ESPN.mx" group-title="México",ESPN 
 http://181.78.197.59:8000/play/a07z/index.m3u8
