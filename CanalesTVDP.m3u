@@ -360,6 +360,9 @@ http://170.254.17.2:80/NBC/index.m3u8
 #EXTINF:-1 tvg-name="Boomerang" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/41/Boomerang_tv_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Boomerang.us" group-title="USA",Boomerang 
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 
+#EXTINF:-1 tvg-name="Cooking Channel" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nMDA4o-ew3JDUSPoREUaZLEgouivnMlNwjbTjlWw1xvuqz=s900-c-k-c0x00ffffff-no-rj" tvg-id="CookingChannel.us" group-title="USA",Cooking Channel 
+http://23.237.104.106:8080/USA_COOKING/index.m3u8
+
 #EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://logolook.net/wp-content/uploads/2023/03/Animal_Planet_Logo_PNG12.png" tvg-id="AnimalPlanet.us" group-title="USA",Animal Planet 
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 
