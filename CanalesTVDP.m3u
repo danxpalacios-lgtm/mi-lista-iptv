@@ -480,6 +480,9 @@ https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a
 #EXTINF:-1 tvg-name="Animaux" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/5/5a/Logo_Animaux_TV_2011.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Animaux.fr" group-title="France",Animaux 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-name="Nature Time" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/76c1f7bf76617738201aa7ad7ca01972.webp" tvg-id="NatureTime.fr" group-title="France",Nature Time 
+https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Ushuaïa TV" tvg-logo="https://helloplanet.tv/wp-content/uploads/2020/11/1575629383612-Ushuaia_tv_logo1-590x590.png" tvg-id="UshuaiaTV.fr" group-title="France",Ushuaïa TV 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8
 
@@ -563,6 +566,9 @@ https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
 
 #EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://i0.wp.com/invermedia.com/wp-content/uploads/2025/01/Discovery-Channel-Blanco-1.png?fit=901%2C915&ssl=1" tvg-id="DiscoveryChannel.it" group-title="Italia",Discovery Channel 
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
+
+#EXTINF:-1 tvg-name="Food Network" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Food-network_color.svg/1280px-Food-network_color.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="FoodNetwork.it" group-title="Italia",Food Network 
+https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
 
 #EXTINF:-1 tvg-name="Euronews Italian" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Euronews_Logo_2025.svg/3840px-Euronews_Logo_2025.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="EuronewsItalian.fr" group-title="Italia",Euronews Italian 
 https://acb6ca89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0l0YWxpYW5vX0hMUw/playlist.m3u8
