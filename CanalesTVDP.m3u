@@ -6,6 +6,9 @@ https://tvbrasil-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-name="TV Brasil Internacional" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/EBC_s%C3%ADmbolo_2023.svg/3840px-EBC_s%C3%ADmbolo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TVBrasilInternacional.br" group-title="Brasil",TV Brasil Internacional 
 https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8
 
+#EXTINF:-1 tvg-name="Canal Educação" tvg-logo="https://yt3.googleusercontent.com/jVJTbDPecw-hi3LpdOa9HHF3EBIERE2nFDYrttLJJ4ukoIQfqK964GvxYXD_R8owRlK7KgubTi0=s900-c-k-c0x00ffffff-no-rj" tvg-id="CanalEducacao.br" group-title="Brasil",Canal Educação 
+https://canaleducacao-stream.ebc.com.br/index.m3u8
+
 #EXTINF:-1 tvg-name="TV Cultura" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/82/Cultura_logo_2013.svg/1280px-Cultura_logo_2013.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TVCultura.br" group-title="Brasil",TV Cultura 
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 
@@ -383,6 +386,9 @@ http://23.237.104.106:8080/USA_E/index.m3u8
 
 #EXTINF:-1 tvg-name="HBO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Hbo-tp.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="HBO.us" group-title="USA",HBO 
 https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
+
+#EXTINF:-1 tvg-name="PBS World" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/PBS_logo_2019_%28Symbol%29.svg/3840px-PBS_logo_2019_%28Symbol%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="PBSWorld.us" group-title="USA",PBS World 
+https://world.lls.pbs.org/index.m3u8
 
 #EXTINF:-1 tvg-name="PBS Kids" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/PBS_Kids_logo_%282022%29.svg/1280px-PBS_Kids_logo_%282022%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="PBSKids.us" group-title="USA",PBS Kids 
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
