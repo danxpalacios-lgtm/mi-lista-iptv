@@ -18,6 +18,12 @@ http://45.185.15.154:9080/stream/52/index.m3u8
 #EXTINF:-1 tvg-name="ID" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/1280px-InvestigationDiscoveryLogo2020.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ID.br" group-title="Brasil",ID 
 http://45.185.15.154:9080/stream/57/index.m3u8
 
+#EXTINF:-1 tvg-name="Tastemade Viagem" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_lFt6F5MR8ql1sz5jxnqojVBG-dz6YlrTAgot32W17BGGw=s900-c-k-c0x00ffffff-no-rj" tvg-id="TastemadeViagem.br" group-title="Brasil",Tastemade Viagem 
+https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/5d9c1ecd70034b688282e25cad84a384/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Nature Time" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/76c1f7bf76617738201aa7ad7ca01972.webp" tvg-id="NatureTime.br" group-title="Brasil",Nature Time 
+https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/684a4d4563824ac2ab2a93c4ddd9d4ed/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/16/Nickelodeon_Splat_Symbol_%282023%29.svg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="Nickelodeon.br" group-title="Brasil",Nickelodeon 
 https://stmv2.srvif.com/nicktoons/nicktoons/playlist.m3u8
 
@@ -36,8 +42,11 @@ http://170.83.16.50/REDE_TV/index.m3u8
 #EXTINF:-1 tvg-name="SBT" tvg-logo="https://thumb.wikimedia.org/wikipedia/pt/thumb/4/41/Logotipo_do_SBT.svg/1280px-Logotipo_do_SBT.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="SBTNacional.br" group-title="Brasil",SBT 
 https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
 
-#EXTINF:-1 tvg-name="TV Globo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="RedeGlobo.br" group-title="Brasil",TV Globo 
+#EXTINF:-1 tvg-name="TV Globo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="RedeGlobo.br" group-title="Brasil",TV Globo (1) 
 http://79.127.238.228:14173
+
+#EXTINF:-1 tvg-name="TV Globo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="RedeGlobo.br" group-title="Brasil",TV Globo (2) 
+http://45.185.15.154:9080/cloud/stream/b526b01dff604f2598e73f2a5017fbf1/13/index.m3u8
 
 #EXTINF:-1 tvg-name="TV Zoom" tvg-logo="https://yt3.googleusercontent.com/TKx6hJiPMuifp6mBlrzYZ2ROxeRjkVWcNGbYiXr3SV4mD-EjAyAXKqVPnhP3iC4s2Kg6zUKjzg=s900-c-k-c0x00ffffff-no-rj" tvg-id="TVZoom.br" group-title="Brasil",TV Zoom 
 https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
@@ -128,6 +137,9 @@ https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd749
 
 #EXTINF:-1 tvg-name="CNN Brasil" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/CNN_Brasil_2026_logo.svg/1280px-CNN_Brasil_2026_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNNBrasil.br" group-title="Brasil",CNN Brasil 
 https://cdn-aovivo-atualplay.nxtv.com.br/CNN_BRASIL/index.m3u8
+
+#EXTINF:-1 tvg-name="CNN Brasil Money" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/CNN_Brasil_2026_logo.svg/1280px-CNN_Brasil_2026_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNNBrasilMoney.br" group-title="Brasil",CNN Brasil Money 
+https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/050d362b39c14375a498bf75e6631d85/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Canal Once" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/86/Once_2019_stacked_gradient.svg/revision/latest/scale-to-width-down/250?cb=20250107021213" tvg-id="CanalOnce.mx" group-title="México",Canal Once
 https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8
