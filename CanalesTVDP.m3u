@@ -84,7 +84,7 @@ https://cdn-1.netplaygo.com.br/WARNER_CHANNEL/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Space" tvg-logo="https://logos-world.net/wp-content/uploads/2023/03/Space-Emblem.png" tvg-id="Space.br" group-title="Brasil",Space 
 https://cdn-1.netplaygo.com.br/SPACE/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-name="TNT" tvg-logo="https://logos-world.net/wp-content/uploads/2023/03/Space-Emblem.png" tvg-id="TNT.br" group-title="Brasil",TNT 
+#EXTINF:-1 tvg-name="TNT" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/TNT_TV_logo.svg/3840px-TNT_TV_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TNT.br" group-title="Brasil",TNT 
 http://45.185.15.154:9080/cloud/stream/b526b01dff604f2598e73f2a5017fbf1/04/index.m3u8
 
 #EXTINF:-1 tvg-name="AXN" tvg-logo="https://cdn.telaviva.com.br/wp-content/uploads/2016/02/Novo-logo-AXN.png" tvg-id="AXN.br" group-title="Brasil",AXN 
