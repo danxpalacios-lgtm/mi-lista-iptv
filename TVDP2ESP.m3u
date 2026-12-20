@@ -27,6 +27,18 @@ https://streaming.onnethn.com/TELENOVELAS/index.m3u8
 #EXTINF:-1 tvg-name="Az Corazón" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/TV_Azteca_Coraz%C3%B3n_logo.svg/3840px-TV_Azteca_Coraz%C3%B3n_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="AzCorazon.mx" group-title="México",Az Corazón
 http://200.115.120.1:8000/play/ca020/index.m3u8
 
+#EXTINF:-1 tvg-name="Kanal D Drama" tvg-logo="https://kanalddrama.com/images/logo.png" tvg-id="KanalDDrama.mx" group-title="LATAM y España",Kanal D Drama 
+http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
+
+#EXTINF:-1 tvg-name="TNT Novelas" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Logo_TNT_Novelas.png/330px-Logo_TNT_Novelas.png?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" tvg-id="TNTNovelas.us" group-title="LATAM y España",TNT Novelas 
+http://190.93.224.42/TNT-NOVELAS/index.m3u8
+
+#EXTINF:-1 tvg-name="Pasiones" tvg-logo="https://static.wikia.nocookie.net/logo-timeline/images/e/e7/Pasiones_White.svg/revision/latest/scale-to-width-down/250?cb=20260805222927" tvg-id="PasionesLatinAmerica.us" group-title="LATAM y España",Pasiones 
+http://190.93.224.42/PASIONES/index.m3u8
+
+#EXTINF:-1 tvg-name="Todo Novelas" tvg-logo="https://yt3.googleusercontent.com/f4ClnogtOTfPmuEMCIMGHDRU8OXZK7J7V448aoGa7ZoLI1WLYqZazZ9pyJoYRwwBfZXMUkHAY3o=s900-c-k-c0x00ffffff-no-rj" tvg-id="TodoNovelas.es" group-title="LATAM y España",Todo Novelas 
+https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
+
 #EXTINF:-1 tvg-name="Azteca 7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/61/Logo_de_Azteca_7_2024_%28cropped%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Azteca7.mx" group-title="México",Azteca 7
 http://187.245.231.226:8000/play/a0uz/index.m3u8
 
@@ -116,6 +128,15 @@ http://190.93.224.42/HISTORY-2/index.m3u8
 
 #EXTINF:-1 tvg-name="h&h" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/Discovery_Home_%26_Health_logo.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="DiscoveryHomeHealthLatinAmerica.mx" group-title="LATAM y España",h&h 
 https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
+
+#EXTINF:-1 tvg-name=TLC" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/TLC_logo_%282023%29.svg/3840px-TLC_logo_%282023%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TLCLatinAmerica.us" group-title="LATAM y España",TLC 
+https://streaming.onnethn.com/TLC/playlist.m3u8
+
+#EXTINF:-1 tvg-name="A&E" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Logo_AE_Germany.svg/1280px-Logo_AE_Germany.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="A&ELatinAmerica.us" group-title="LATAM y España",A&E 
+http://190.93.224.42/AYE/index.m3u8
+
+#EXTINF:-1 tvg-name="FX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/FX_Logo_2023.svg/3840px-FX_Logo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="FXLatinAmerica.us" group-title="LATAM y España",FX 
+http://190.93.224.42/FX/index.m3u8
 
 #EXTINF:-1 tvg-name="HBO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Hbo-tp.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="HBOLatinAmerica.us" group-title="LATAM y España",HBO
 https://streaming.onnethn.com/HBO/playlist.m3u8
