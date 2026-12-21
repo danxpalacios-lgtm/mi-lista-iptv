@@ -18,6 +18,9 @@ http://170.83.16.50/FUTURA/index.m3u8
 #EXTINF:-1 tvg-name="History" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/f/f5/History_Logo.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="History.br" group-title="Brasil",History 
 http://45.185.15.154:9080/stream/35/index.m3u8
 
+#EXTINF:-1 tvg-name="History 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/History2_logo_%282022%29.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="History2.br" group-title="Brasil",History 2 
+https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8
+
 #EXTINF:-1 tvg-name="h&h" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/Discovery_Home_%26_Health_logo.svg?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="DiscoveryHomeHealth.br" group-title="Brasil",h&h 
 http://45.185.15.154:9080/stream/52/index.m3u8
 
@@ -306,7 +309,7 @@ http://190.93.224.42/FX/index.m3u8
 #EXTINF:-1 tvg-name="HBO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Hbo-tp.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="HBOLatinAmerica.us" group-title="LATAM",HBO
 https://streaming.onnethn.com/HBO/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Studio Universal" tvg-logo="n=index&utm_content=thumbnail" tvg-id="StudioUniversalLatinAmerica.us" group-title="LATAM",Studio Universal 
+#EXTINF:-1 tvg-name="Studio Universal" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/003.png" group-title="LATAM",Studio Universal 
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
 
 #EXTINF:-1 tvg-name="Universal Channel" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/1280px-Universal_TV_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="UniversalTVLatinAmerica.us" group-title="LATAM",Universal Channel 
