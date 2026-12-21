@@ -102,7 +102,7 @@ http://45.185.15.154:9080/stream/30/index.m3u8
 #EXTINF:-1 tvg-name="HBO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Hbo-tp.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="HBO.br" group-title="Brasil",HBO 
 http://45.185.15.154:9080/stream/17/index.m3u8
 
-#EXTINF:-1 tvg-name="HBO 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Hbo-tp.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="HBO2.br" group-title="Brasil",HBO2 
+#EXTINF:-1 tvg-name="HBO 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Hbo-tp.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="HBO2.br" group-title="Brasil",HBO 2 
 http://45.185.15.154:9080/stream/18/index.m3u8
 
 #EXTINF:-1 tvg-name="HBO Family" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Hbo-tp.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="HBOFamily.br" group-title="Brasil",HBO Family 
