@@ -108,7 +108,7 @@ http://45.185.15.154:9080/stream/18/index.m3u8
 #EXTINF:-1 tvg-name="HBO Family" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Hbo-tp.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="HBOFamily.br" group-title="Brasil",HBO Family 
 http://45.185.15.154:9080/stream/20/index.m3u8
 
-#EXTINF:-1 tvg-name="Warner Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/Warner2018LA.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="WarnerChannel.br" group-title="Brasil",Warner Channel 
+#EXTINF:-1 tvg-name="Warner Channel" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Warner_Bros_logo.svg/3840px-Warner_Bros_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="WarnerChannel.br" group-title="Brasil",Warner Channel 
 https://cdn-1.netplaygo.com.br/WARNER_CHANNEL/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-name="Space" tvg-logo="https://logos-world.net/wp-content/uploads/2023/03/Space-Emblem.png" tvg-id="Space.br" group-title="Brasil",Space 
