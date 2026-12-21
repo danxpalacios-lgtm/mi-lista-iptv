@@ -306,6 +306,9 @@ http://190.93.224.42/FX/index.m3u8
 #EXTINF:-1 tvg-name="HBO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Hbo-tp.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="HBOLatinAmerica.us" group-title="LATAM",HBO
 https://streaming.onnethn.com/HBO/playlist.m3u8
 
+#EXTINF:-1 tvg-name="Studio Universal" tvg-logo="n=index&utm_content=thumbnail" tvg-id="StudioUniversalLatinAmerica.us" group-title="LATAM",Studio Universal 
+http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
+
 #EXTINF:-1 tvg-name="Universal Channel" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/1280px-Universal_TV_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="UniversalTVLatinAmerica.us" group-title="LATAM",Universal Channel 
 https://cdnbarinas.tvzamora.com/universalchannel/index.m3u8
 
