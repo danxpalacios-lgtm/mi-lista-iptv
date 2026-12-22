@@ -132,13 +132,13 @@ https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u
 #EXTINF:-1 tvg-name="Band Sports" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/037.png" tvg-id="BandSports.br" group-title="Brasil",Band Sports 
 http://45.185.15.154:9080/stream/46/index.m3u8
 
-#EXTINF:-1 tvg-name="SporTV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-9kobUPtR9wHDzPQse9swP6Vey1sJ2yihMoIxu1lWXldeYxMWwlNqeAk&s=10" tvg-id="SporTV.br" group-title="Brasil",SporTV 
+#EXTINF:-1 tvg-name="SporTV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/039.png" tvg-id="SporTV.br" group-title="Brasil",SporTV 
 http://45.185.15.154:9080/stream/15/index.m3u8
 
-#EXTINF:-1 tvg-name="SporTV 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-9kobUPtR9wHDzPQse9swP6Vey1sJ2yihMoIxu1lWXldeYxMWwlNqeAk&s=10" tvg-id="SporTV2.br" group-title="Brasil",SporTV2 
+#EXTINF:-1 tvg-name="SporTV 2" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/039.png" tvg-id="SporTV2.br" group-title="Brasil",SporTV2 
 http://45.185.15.154:9080/stream/14/index.m3u8
 
-#EXTINF:-1 tvg-name="SporTV 3" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ-9kobUPtR9wHDzPQse9swP6Vey1sJ2yihMoIxu1lWXldeYxMWwlNqeAk&s=10" tvg-id="SporTV3.br" group-title="Brasil",SporTV3 
+#EXTINF:-1 tvg-name="SporTV 3" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/039.png" tvg-id="SporTV3.br" group-title="Brasil",SporTV3 
 http://45.185.15.154:9080/stream/31/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/ESPN_E_icon.svg/1280px-ESPN_E_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ESPN.br" group-title="Brasil",ESPN 
@@ -153,10 +153,10 @@ https://cdn-1.netplaygo.com.br/ESPN_3/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="ESPN 4" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/ESPN_E_icon.svg/1280px-ESPN_E_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ESPN4.br" group-title="Brasil",ESPN 4 
 http://45.185.15.154:9080/stream/40/index.m3u8
 
-#EXTINF:-1 tvg-name="Play TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTKNXVwWj2Ai2m4jNcGbCcTMIA7TiaMg5s85Ty1YPiXjzSlW847aGfwbYpt&s=10" tvg-id="PlayTV.br" group-title="Brasil",Play TV 
+#EXTINF:-1 tvg-name="Play TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/040.png" tvg-id="PlayTV.br" group-title="Brasil",Play TV 
 https://isaocorp.cloudecast.com/playtv/index.m3u8
 
-#EXTINF:-1 tvg-name="L!ke" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQnpJtFzsI4K6kmgTJUAslN2J_ekFVXMf5RJ51QbhnS_Q&s" tvg-id="Lke.br" group-title="Brasil",L!ke 
+#EXTINF:-1 tvg-name="L!ke" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/041.png" tvg-id="Lke.br" group-title="Brasil",L!ke 
 https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
 
 #EXTINF:-1 tvg-name="TV BRICS" tvg-logo="https://play-lh.googleusercontent.com/cMUr9G8SorxXKcqOg3Sse4uzSPGHj2zMNZsw__RBN6L-JYfX927HdW7VDBM6MSkzS5DxYc1CVac9oz8OaXThe9A=w240-h480-rw" tvg-id="TVBRICSPortuguese.br" group-title="Brasil",TV BRICS 
@@ -171,10 +171,10 @@ https://cdn-aovivo-atualplay.nxtv.com.br/CNN_BRASIL/index.m3u8
 #EXTINF:-1 tvg-name="CNN Brasil Money" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/CNN_Brasil_2026_logo.svg/1280px-CNN_Brasil_2026_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNNBrasilMoney.br" group-title="Brasil",CNN Brasil Money 
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/050d362b39c14375a498bf75e6631d85/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Canal Once" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/86/Once_2019_stacked_gradient.svg/revision/latest/scale-to-width-down/250?cb=20250107021213" tvg-id="CanalOnce.mx" group-title="México",Canal Once
+#EXTINF:-1 tvg-name="Canal Once" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/042.png" tvg-id="CanalOnce.mx" group-title="México",Canal Once
 https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Canal Once Internacional" tvg-logo="https://canalonce.mx/REST/data/images/logo_internacional_new.png" tvg-id="OnceInternacional.mx" group-title="México",Canal Once Internacional
+#EXTINF:-1 tvg-name="Canal Once Internacional" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/042.png" tvg-id="OnceInternacional.mx" group-title="México",Canal Once Internacional
 https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 
 #EXTINF:-1 tvg-name="México Travel Channel" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiXASZ_7-hg38pACInxtlzI71bwH37gGWf1NNcBJl7lA&s=10" tvg-id="MexicoTravelChannel.mx" group-title="México",México Travel Channel
@@ -201,28 +201,28 @@ http://45.5.118.152:8000/play/a03i/index.m3u8
 #EXTINF:-1 tvg-name="Imagen TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/009.png" tvg-id="ImagenTV.mx" group-title="México",Imagen TV
 https://igd-it-runtime.otteravision.com/igd/it/it.m3u8
 
-#EXTINF:-1 tvg-name="TV Mexiquense" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1f/Mexiquense_Televisi%C3%B3n_2026.svg/revision/latest/scale-to-width-down/200?cb=20260928020204" tvg-id="MexiquenseTV.mx" group-title="México",TV Mexiquense 
+#EXTINF:-1 tvg-name="TV Mexiquense" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/045.png" tvg-id="MexiquenseTV.mx" group-title="México",TV Mexiquense 
 https://5e50264bd6766.streamlock.net/mexiquense/videomexiquense/playlist.m3u8
 
-#EXTINF:-1 tvg-name="TV Mexiquense Noticias" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1f/Mexiquense_Televisi%C3%B3n_2026.svg/revision/latest/scale-to-width-down/200?cb=20260928020204" tvg-id="TVMexiquenseNoticias.mx" group-title="México",TV Mexiquense Noticias 
+#EXTINF:-1 tvg-name="TV Mexiquense Noticias" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/045.png" tvg-id="TVMexiquenseNoticias.mx" group-title="México",TV Mexiquense Noticias 
 https://5e50264bd6766.streamlock.net/mexiquense2/videomexiquense2/playlist.m3u8
 
-#EXTINF:-1 tvg-name="ADN 40" tvg-logo="https://upload.wikimedia.org/wikipedia/en/a/ae/ADN_40_logo.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="ADN40.mx" group-title="México",ADN 40
+#EXTINF:-1 tvg-name="ADN 40" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/046.png" tvg-id="ADN40.mx" group-title="México",ADN 40
 https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
 
-#EXTINF:-1 tvg-name="Estrella TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/22/Estrella_TV_Logo_2020.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="EstrellaTV.us" group-title="México",Estrella TV 
+#EXTINF:-1 tvg-name="Estrella TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/047.png" tvg-id="EstrellaTV.us" group-title="México",Estrella TV 
 https://estrellatv-oando.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Canal 6" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Multimedios_Canal_Seis_Logo.svg/250px-Multimedios_Canal_Seis_Logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" tvg-id="Canal6.mx" group-title="México",Canal 6 
 https://mdstrm.com/live-stream-playlist/57b4dbf5dbbfc8f16bb63ce1.m3u8
 
-#EXTINF:-1 tvg-name="TV UNAM" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6b/Logo_Tv_UNAM.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="TVUNAM.mx" group-title="México",TV UNAM 
+#EXTINF:-1 tvg-name="TV UNAM" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/048.png" tvg-id="TVUNAM.mx" group-title="México",TV UNAM 
 https://5e50264bd6766.streamlock.net/tvunam/videotvunam/chunklist_w1747392996_DVR.m3u8
 
 #EXTINF:-1 tvg-name="Canal 22" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Logo_XEIMT-TV.svg/960px-Logo_XEIMT-TV.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Canal22Nacional.mx" group-title="México",Canal 22 
 https://5fc584f3f19c9.streamlock.net/canal22/videocanal22/playlist.m3u8
 
-#EXTINF:-1 tvg-name="MX Nuestro Cine" tvg-logo="https://manualdeimagen.canal22.org.mx/img/MXNC-color-vertical.png" tvg-id="MXNuestroCine.mx" group-title="México",MX Nuestro Cine 
+#EXTINF:-1 tvg-name="MX Nuestro Cine" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/049.png" tvg-id="MXNuestroCine.mx" group-title="México",MX Nuestro Cine 
 https://5fc584f3f19c9.streamlock.net/canal222/smil:canal222.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-name="TLNovelas" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/62/Tlnovelas_logo_2021.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="TLNovelas.mx" group-title="México",TLNovelas 
@@ -231,19 +231,19 @@ https://streaming.onnethn.com/TELENOVELAS/index.m3u8
 #EXTINF:-1 tvg-name="ESPN" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/ESPN_E_icon.svg/1280px-ESPN_E_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ESPN.mx" group-title="México",ESPN 
 http://181.78.197.59:8000/play/a07z/index.m3u8
 
-#EXTINF:-1 tvg-name="@prende+" tvg-logo="https://nemdigitalstorage.blob.core.windows.net/nem-main/portadas/aprendemx_8ybvUaw.jpg" tvg-id="aprende.mx" group-title="México",@prende+ 
+#EXTINF:-1 tvg-name="@prende+" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/050.png" tvg-id="aprende.mx" group-title="México",@prende+ 
 https://stream.aprende.gob.mx/live/hls/index.m3u8
 
 #EXTINF:-1 tvg-name="Milenio" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/03/MILENIO_Logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Milenio.mx" group-title="México",Milenio 
 https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8
 
-#EXTINF:-1 tvg-name="Golden" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/a/a2/Golden_Blanco_2020.png/revision/latest?cb=20220131141053&path-prefix=es" tvg-id="Golden.mx" group-title="México",Golden 
+#EXTINF:-1 tvg-name="Golden" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/051.png" tvg-id="Golden.mx" group-title="México",Golden 
 https://streaming.onnethn.com/GOLDEN_HD/index.m3u8
 
-#EXTINF:-1 tvg-name="Popcorn Central" tvg-logo="https://popcorncentraltv.com/wp-content/uploads/2025/08/logow-1024x665.png" tvg-id="PopcornCentral.mx" group-title="México",Popcorn Central 
+#EXTINF:-1 tvg-name="Popcorn Central" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/052.png" tvg-id="PopcornCentral.mx" group-title="México",Popcorn Central 
 https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 
-#EXTINF:-1 tvg-name="TeleHit" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a3/Telehit_logo_2014.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="TeleHit.mx" group-title="México",TeleHit 
+#EXTINF:-1 tvg-name="TeleHit" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/053.png" tvg-id="TeleHit.mx" group-title="México",TeleHit 
 https://cdnbarinas.tvzamora.com/telehit/index.m3u8
 
 #EXTINF:-1 tvg-name="Bandamax" tvg-logo="https://prensa.televisa.com/wp-content/uploads/2022/03/bandamax.png" tvg-id="Bandamax.mx" group-title="México",Bandamax 
@@ -264,22 +264,22 @@ https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-name="Tooncast" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/029.png" tvg-id="Tooncast.mx" group-title="LATAM",Tooncast 
 https://streaming.onnethn.com/TOONCAST/index.m3u8
 
-#EXTINF:-1 tvg-name="Disney Channel" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/2019_Disney_Channel_logo.svg/1280px-2019_Disney_Channel_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="DisneyChannel.us" group-title="LATAM",Disney Channel 
+#EXTINF:-1 tvg-name="Disney Channel" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/054.png" tvg-id="DisneyChannel.us" group-title="LATAM",Disney Channel 
 https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8
 
-#EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://logolook.net/wp-content/uploads/2023/03/Animal_Planet_Logo_PNG12.png" tvg-id="AnimalPlanetLatinAmerica.us" group-title="LATAM",Animal Planet 
+#EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/055.png" tvg-id="AnimalPlanetLatinAmerica.us" group-title="LATAM",Animal Planet 
 https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
 
-#EXTINF:-1 tvg-name="Love Nature" tvg-logo="https://yt3.googleusercontent.com/eor9NNa78VKygnrST8ElXGFf2kcYq3Y7BXnJX2eYo6pG6RmEzlhOGmCa_iTOXcP-VSGKPidQ6cQ=s900-c-k-c0x00ffffff-no-rj" tvg-id="LoveNatureenEspanol.us" group-title="LATAM",Love Nature 
+#EXTINF:-1 tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/056.png" tvg-id="LoveNatureenEspanol.us" group-title="LATAM",Love Nature 
 https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
 
 #EXTINF:-1 tvg-name="Comedy Central" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/07/Comedy_Central_2018_symbol_reproportioned.svg/revision/latest/scale-to-width-down/250?cb=20251110014624" tvg-id="ComedyCentralLatinAmerica.us" group-title="LATAM",Comedy Central 
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 
-#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://i0.wp.com/invermedia.com/wp-content/uploads/2025/01/Discovery-Channel-Blanco-1.png?fit=901%2C915&ssl=1" tvg-id="DiscoveryChannelLatinAmerica.us" group-title="LATAM",Discovery Channel 
+#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/057.png" tvg-id="DiscoveryChannelLatinAmerica.us" group-title="LATAM",Discovery Channel 
 https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8
 
-#EXTINF:-1 tvg-name="Discovery Science" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Science_logo.svg/1280px-Science_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="DiscoveryScienceLatinAmerica.us" group-title="LATAM",Discovery Science 
+#EXTINF:-1 tvg-name="Discovery Science" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/058.png" tvg-id="DiscoveryScienceLatinAmerica.us" group-title="LATAM",Discovery Science 
 https://cdnbarinas.tvzamora.com/dscience/index.m3u8
 
 #EXTINF:-1 tvg-name="National Geographic" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/NG_Yellow_Frame.svg/1920px-NG_Yellow_Frame.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="NationalGeographicLatinAmerica.us" group-title="LATAM",National Geographic 
@@ -519,16 +519,16 @@ https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a44
 #EXTINF:-1 tvg-name="6ter" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_6ter_2016.svg/1280px-Logo_6ter_2016.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="6ter.fr" group-title="France",6ter 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-name="NOVO 19" tvg-logo="https://play-lh.googleusercontent.com/GA3bejKYGskGNGzpdaOYK-tkdrKiJzYpqNBtRgO9dG_I5-lXss--dj2WUtoaB7GGs22raQN_Jy1tE4cwI6OP" tvg-id="NOVO19.fr" group-title="France",NOVO 19 
+#EXTINF:-1 tvg-name="NOVO 19" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/059.png" tvg-id="NOVO19.fr" group-title="France",NOVO 19 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/novo_19/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-name="TFX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/TFX_logo.svg/960px-TFX_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TFX.fr" group-title="France",TFX 
+#EXTINF:-1 tvg-name="TFX" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/060.png" tvg-id="TFX.fr" group-title="France",TFX 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-name="W9" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/W9_2018.svg/3840px-W9_2018.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="W9.fr" group-title="France",W9 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-name="L'Equipe" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Logo-lequipe.svg/3840px-Logo-lequipe.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="LEquipe.fr" group-title="France",L'Equipe 
+#EXTINF:-1 tvg-name="L'Equipe" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/061.png" tvg-id="LEquipe.fr" group-title="France",L'Equipe 
 https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
 
 #EXTINF:-1 tvg-name="Animaux" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/5/5a/Logo_Animaux_TV_2011.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Animaux.fr" group-title="France",Animaux 
@@ -624,7 +624,7 @@ https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
 #EXTINF:-1 tvg-name="Giallo" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Giallo_-_Logo_2014.svg/1280px-Giallo_-_Logo_2014.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Giallo.it" group-title="Italia",Giallo 
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
 
-#EXTINF:-1 tvg-name="Nove" tvg-logo="https://d2v9mhsiek5lbq.cloudfront.net/eyJidWNrZXQiOiJsb21hLW1lZGlhLWl0Iiwia2V5IjoiZGlzY292ZXJ5aXQtaW1hZ2UtOTNiNjc1YTYtMGU0MC00N2Y1LTk3MGQtZDIyODViMzdjYzc4LnBuZyIsImVkaXRzIjp7InJlc2l6ZSI6eyJmaXQiOiJjb3ZlciIsIndpZHRoIjoyNTB9LCJwbmciOnsicXVhbGl0eSI6NTUsInByb2dyZXNzaXZlIjp0cnVlfX19" tvg-id="Nove.it" group-title="Italia",Nove 
+#EXTINF:-1 tvg-name="Nove" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/062.png" tvg-id="Nove.it" group-title="Italia",Nove 
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
 
 #EXTINF:-1 tvg-name="DMAX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/DMAX_%282013%29.svg/1280px-DMAX_%282013%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="DMAX.it" group-title="Italia",DMAX 
@@ -699,7 +699,7 @@ https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8
 #EXTINF:-1 tvg-name="CGTN Documentary (China)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/CGTN_English.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="CGTNDocumentary.cn" group-title="World",CGTN Documentary 
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 
-#EXTINF:-1 tvg-name="INWILD (The Netherlands)" tvg-logo="https://cdn.uc.assets.prezly.com/e406a8ad-1ca0-4f60-9053-4485a262e2bf/-/preview/500x1000/-/resize/1200/InWild_portrait-green.png" tvg-id="INWILD.nl" group-title="World",INWILD 
+#EXTINF:-1 tvg-name="INWILD (The Netherlands)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/063.png" tvg-id="INWILD.nl" group-title="World",INWILD 
 https://amg00861-amg00861c7-stirr-us-8227.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-name="WildEarth (South Africa)" tvg-logo="https://image.roku.com/developer_channels/prod/0c510c1be4dbaabf0cbd9f4e5aec158bbfef9caa435ac93c937ab00cb2bf2f0c.png" tvg-id="WildEarth.za" group-title="World",WildEarth 
