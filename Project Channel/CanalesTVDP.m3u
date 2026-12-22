@@ -6,7 +6,7 @@ https://tvbrasil-stream.ebc.com.br/index.m3u8
 #EXTINF:-1 tvg-name="TV Brasil Internacional" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/EBC_s%C3%ADmbolo_2023.svg/3840px-EBC_s%C3%ADmbolo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TVBrasilInternacional.br" group-title="Brasil",TV Brasil Internacional 
 https://tvbrasilinternacional-stream.ebc.com.br/index.m3u8
 
-#EXTINF:-1 tvg-name="Canal Educação" tvg-logo="https://yt3.googleusercontent.com/jVJTbDPecw-hi3LpdOa9HHF3EBIERE2nFDYrttLJJ4ukoIQfqK964GvxYXD_R8owRlK7KgubTi0=s900-c-k-c0x00ffffff-no-rj" tvg-id="CanalEducacao.br" group-title="Brasil",Canal Educação 
+#EXTINF:-1 tvg-name="Canal Educação" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/044.png" tvg-id="CanalEducacao.br" group-title="Brasil",Canal Educação 
 https://canaleducacao-stream.ebc.com.br/index.m3u8
 
 #EXTINF:-1 tvg-name="TV Cultura" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/028.png" tvg-id="TVCultura.br" group-title="Brasil",TV Cultura 
