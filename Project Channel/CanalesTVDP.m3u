@@ -300,13 +300,13 @@ https://streaming.onnethn.com/TLC/playlist.m3u8
 #EXTINF:-1 tvg-name="A&E" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Logo_AE_Germany.svg/1280px-Logo_AE_Germany.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="A&ELatinAmerica.us" group-title="LATAM",A&E 
 http://190.93.224.42/AYE/index.m3u8
 
-#EXTINF:-1 tvg-name="Lifetime" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRntPq1uFkHy65vMRu5-aFwQ0dsPTau7zkrwuw0ffbfPQ&s=10" tvg-id="LifetimeLatinAmerica.us" group-title="LATAM",Lifetime 
+#EXTINF:-1 tvg-name="Lifetime" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/067.png" tvg-id="LifetimeLatinAmerica.us" group-title="LATAM",Lifetime 
 https://cdnbarinas.tvzamora.com/lifetime/index.m3u8
 
 #EXTINF:-1 tvg-name="FX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/FX_Logo_2023.svg/3840px-FX_Logo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="FXLatinAmerica.us" group-title="LATAM",FX 
 http://190.93.224.42/FX/index.m3u8
 
-#EXTINF:-1 tvg-name="HBO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Hbo-tp.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="HBOLatinAmerica.us" group-title="LATAM",HBO
+#EXTINF:-1 tvg-name="HBO" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/077.png" tvg-id="HBOLatinAmerica.us" group-title="LATAM",HBO
 https://streaming.onnethn.com/HBO/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Studio Universal" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/003.png" group-title="LATAM",Studio Universal 
@@ -384,10 +384,10 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619
 #EXTINF:-1 tvg-name="La 2" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/La_2_2026.svg/960px-La_2_2026.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="La2.es" group-title="España",La 2 
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618
 
-#EXTINF:-1 tvg-name="Euronews Spanish" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Euronews_Logo_2025.svg/3840px-Euronews_Logo_2025.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="EuronewsSpanish.fr" group-title="España",Euronews Spanish 
+#EXTINF:-1 tvg-name="Euronews Spanish" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/073.png" tvg-id="EuronewsSpanish.fr" group-title="España",Euronews Spanish 
 https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
 
-#EXTINF:-1 tvg-name="Bon Dia TV" tvg-logo="https://directostv.teleame.com/wp-content/uploads/2018/04/Bon-Dia-TV-en-DIRECTO-Online-en-vivo.png" tvg-id="BonDiaTV.es" group-title="España",Bon Dia TV 
+#EXTINF:-1 tvg-name="Bon Dia TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/074.png" tvg-id="BonDiaTV.es" group-title="España",Bon Dia TV 
 https://directes-tv-int.3catdirectes.cat/live-content/bondia-hls/master.m3u8
 
 #EXTINF:-1 tvg-name="À Punt" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/013.png" tvg-id="APunt.es" group-title="España",À Punt 
@@ -396,7 +396,7 @@ https://fastly.live.brightcove.com/1846756479408303045/eu-central-1/605795588500
 #EXTINF:-1 tvg-name="Betevé" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/038.png" tvg-id="Beteve.es" group-title="España",Betevé 
 https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfibi2fe/protocol/https/format/applehttp/a.m3u8?referrer=aHR0cHM6Ly9iZXRldmUuY2F0
 
-#EXTINF:-1 tvg-name="TV3 CAT" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Logotip_de_3Cat.svg/1280px-Logotip_de_3Cat.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TV3CAT.es" group-title="España",TV3 CAT 
+#EXTINF:-1 tvg-name="TV3 CAT" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/075.png" tvg-id="TV3CAT.es" group-title="España",TV3 CAT 
 https://directes3-tv-int.3catdirectes.cat/live-content/tvi-hls/master.m3u8
 
 #EXTINF:-1 tvg-name="Galicia TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/014.png" tvg-id="GaliciaTVEuropa.es" group-title="España",Galicia TV 
@@ -408,16 +408,16 @@ http://170.254.17.2:80/NBC/index.m3u8
 #EXTINF:-1 tvg-name="Boomerang" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/41/Boomerang_tv_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Boomerang.us" group-title="USA",Boomerang 
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 
-#EXTINF:-1 tvg-name="Cooking Channel" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_nMDA4o-ew3JDUSPoREUaZLEgouivnMlNwjbTjlWw1xvuqz=s900-c-k-c0x00ffffff-no-rj" tvg-id="CookingChannel.us" group-title="USA",Cooking Channel 
+#EXTINF:-1 tvg-name="Cooking Channel" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/076.png" tvg-id="CookingChannel.us" group-title="USA",Cooking Channel 
 http://23.237.104.106:8080/USA_COOKING/index.m3u8
 
 #EXTINF:-1 tvg-name="National Geographic" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/NG_Yellow_Frame.svg/1920px-NG_Yellow_Frame.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="NationalGeographic.us" group-title="USA",National Geographic 
 https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8
 
-#EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://logolook.net/wp-content/uploads/2023/03/Animal_Planet_Logo_PNG12.png" tvg-id="AnimalPlanet.us" group-title="USA",Animal Planet 
+#EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/055.png" tvg-id="AnimalPlanet.us" group-title="USA",Animal Planet 
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 
-#EXTINF:-1 tvg-name="Atlas" tvg-logo="https://whiplash.cc/assets/img/channels/atlas.png" tvg-id="Atlas.us" group-title="USA",Atlas 
+#EXTINF:-1 tvg-name="Atlas" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/078.png" tvg-id="Atlas.us" group-title="USA",Atlas 
 https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
 
 #EXTINF:-1 tvg-name="CNN Originals" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/CNN_Logo_%282014%29.svg/1280px-CNN_Logo_%282014%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNNOriginals.us" group-title="USA",CNN Originals 
@@ -426,7 +426,7 @@ https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/a
 #EXTINF:-1 tvg-name="Crunchyroll" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/08/Crunchyroll_Logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Crunchyroll.us" group-title="USA",Crunchyroll 
 https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
 
-#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://i0.wp.com/invermedia.com/wp-content/uploads/2025/01/Discovery-Channel-Blanco-1.png?fit=901%2C915&ssl=1" tvg-id="DiscoveryChannel.us" group-title="USA",Discovery Channel 
+#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/057.png" tvg-id="DiscoveryChannel.us" group-title="USA",Discovery Channel 
 http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
 
 #EXTINF:-1 tvg-name="E!" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/016.png" tvg-id="E.us" group-title="USA",E! 
@@ -435,7 +435,7 @@ http://23.237.104.106:8080/USA_E/index.m3u8
 #EXTINF:-1 tvg-name="Laff" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1e/LAFF_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Laff.us" group-title="USA",Laff 
 https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8
 
-#EXTINF:-1 tvg-name="HBO" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/7/7d/Hbo-tp.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="HBO.us" group-title="USA",HBO 
+#EXTINF:-1 tvg-name="HBO" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/077.png" tvg-id="HBO.us" group-title="USA",HBO 
 https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
 
 #EXTINF:-1 tvg-name="PBS World" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/PBS_logo_2019_%28Symbol%29.svg/3840px-PBS_logo_2019_%28Symbol%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="PBSWorld.us" group-title="USA",PBS World 
@@ -450,37 +450,37 @@ https://create.lls.pbs.org/index.m3u8
 #EXTINF:-1 tvg-name="BBC Drama" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/BBC_logo_white.svg/3840px-BBC_logo_white.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="BBCDrama.uk" group-title="UK",BBC Drama 
 https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8
 
-#EXTINF:-1 tvg-name="BBC News" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/BBC_News_2019.svg/3840px-BBC_News_2019.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="BBCNews.uk" group-title="UK",BBC News 
+#EXTINF:-1 tvg-name="BBC News" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/079.png" tvg-id="BBCNews.uk" group-title="UK",BBC News 
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_news/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-name="BBC One" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/BBC_One_%282002%29.svg/250px-BBC_One_%282002%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" tvg-id="BBCOne.uk" group-title="UK",BBC One 
+#EXTINF:-1 tvg-name="BBC One" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/080.png" tvg-id="BBCOne.uk" group-title="UK",BBC One 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-name="BBC Two" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a9/BBC_Two_logo.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="BBCTwo.uk" group-title="UK",BBC Two 
+#EXTINF:-1 tvg-name="BBC Two" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/081.png" tvg-id="BBCTwo.uk" group-title="UK",BBC Two 
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-name="BBC Earth" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/7/7b/BBC_Earth_circle.png/revision/latest/scale-to-width-down/250?cb=20241015194250" tvg-id="BBCEarth.uk" group-title="UK",BBC Earth 
+#EXTINF:-1 tvg-name="BBC Earth" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/082.png" tvg-id="BBCEarth.uk" group-title="UK",BBC Earth 
 https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
 
 #EXTINF:-1 tvg-name="English Club TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/English_Club_TV_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="EnglishClubTV.uk" group-title="UK",English Club TV 
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
 
-#EXTINF:-1 tvg-name="FIFA+" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/FIFA%2B_%282025%29.svg/3840px-FIFA%2B_%282025%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="FIFAPlus.uk" group-title="UK",FIFA+ 
+#EXTINF:-1 tvg-name="FIFA+" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/083.png" tvg-id="FIFAPlus.uk" group-title="UK",FIFA+ 
 https://a62dad94.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLWV1X0ZJRkFQbHVzRW5nbGlzaF9ITFM/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Real Wild" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_kvskxGeA_ALsJ2s6M2kwgjaDaUdAAT2VPMHlvB2w7oxf8=s900-c-k-c0x00ffffff-no-rj" tvg-id="RealWild.uk" group-title="UK",Real Wild 
+#EXTINF:-1 tvg-name="Real Wild" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/084.png" tvg-id="RealWild.uk" group-title="UK",Real Wild 
 https://cdn-apse1-prod.tsv2.amagi.tv/linear/amg00426-littledotstudio-realwildnz-samsungnz/playlist.m3u8
 
 #EXTINF:-1 tvg-name="PBS America" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/PBS_logo_2019_%28Symbol%29.svg/3840px-PBS_logo_2019_%28Symbol%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="PBSAmerica.uk" group-title="UK",PBS America 
 http://185.19.191.2:8090/PBS/index.m3u8
 
-#EXTINF:-1 tvg-name="Euronews English" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Euronews_Logo_2025.svg/3840px-Euronews_Logo_2025.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="EuronewsEnglish.fr" group-title="UK",Euronews English 
+#EXTINF:-1 tvg-name="Euronews English" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/073.png" tvg-id="EuronewsEnglish.fr" group-title="UK",Euronews English 
 https://a-cdn.klowdtv.com/live3/euronews_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Ici Radio-Canada Tele" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/018.png" tvg-id="IciRadioCanadaTele.ca" group-title="Canada",Ici Radio-Canada Tele 
 https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 
-#EXTINF:-1 tvg-name="TV5 Quebec Canada" tvg-logo="https://ctvm.info/wp-content/uploads/2025/11/tv5-qu-bec-canada-logo.jpg" tvg-id="TV5QuebecCanada.ca" group-title="Canada",TV5 Quebec Canada 
+#EXTINF:-1 tvg-name="TV5 Quebec Canada" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/085.png" tvg-id="TV5QuebecCanada.ca" group-title="Canada",TV5 Quebec Canada 
 http://192.99.186.30/stream/192/index.m3u8
 
 #EXTINF:-1 tvg-name="Savoir" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/97/Savoir_m%C3%A9dia_logo_3.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="Savoirmedia.ca" group-title="Canada",Savoir 
@@ -489,13 +489,13 @@ https://hls.savoir.media/live/stream.m3u8
 #EXTINF:-1 tvg-name="ICI Montreal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/ICI_Montreal.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="ICIMontreal.ca" group-title="Canada",ICI Montreal 
 https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
 
-#EXTINF:-1 tvg-name="Love Nature" tvg-logo="https://yt3.googleusercontent.com/eor9NNa78VKygnrST8ElXGFf2kcYq3Y7BXnJX2eYo6pG6RmEzlhOGmCa_iTOXcP-VSGKPidQ6cQ=s900-c-k-c0x00ffffff-no-rj" tvg-id="LoveNature.ca" group-title="Canada",Love Nature 
+#EXTINF:-1 tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/056.png" tvg-id="LoveNature.ca" group-title="Canada",Love Nature 
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
 
-#EXTINF:-1 tvg-name="Nature Time" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/76c1f7bf76617738201aa7ad7ca01972.webp" tvg-id="NatureTime.ca" group-title="Canada",Nature Time 
+#EXTINF:-1 tvg-name="Nature Time" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/068.png" tvg-id="NatureTime.ca" group-title="Canada",Nature Time 
 https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Wild TV" tvg-logo="https://sales.wildtv.ca/hs-fs/hubfs/WildTV%20Media%20Centre%20Packages/WildTV-White-XXL.png?width=302&height=104&name=WildTV-White-XXL.png" tvg-id="WildTV.ca" group-title="Canada",Wild TV 
+#EXTINF:-1 tvg-name="Wild TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/086.png" tvg-id="WildTV.ca" group-title="Canada",Wild TV 
 https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 
 #EXTINF:-1 tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bd/CJON-TV.PNG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="NTV.ca" group-title="Canada",NTV 
@@ -528,16 +528,16 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="L'Equipe" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/061.png" tvg-id="LEquipe.fr" group-title="France",L'Equipe 
 https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
 
-#EXTINF:-1 tvg-name="Animaux" tvg-logo="https://upload.wikimedia.org/wikipedia/tr/5/5a/Logo_Animaux_TV_2011.png?utm_source=tr.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Animaux.fr" group-title="France",Animaux 
+#EXTINF:-1 tvg-name="Animaux" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/087.png" tvg-id="Animaux.fr" group-title="France",Animaux 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/animaux/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Nature Time" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-l/76c1f7bf76617738201aa7ad7ca01972.webp" tvg-id="NatureTime.fr" group-title="France",Nature Time 
+#EXTINF:-1 tvg-name="Nature Time" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/068.png" tvg-id="NatureTime.fr" group-title="France",Nature Time 
 https://bamusa-naturetime-emea-fra-rakuten.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Ushuaïa TV" tvg-logo="https://helloplanet.tv/wp-content/uploads/2020/11/1575629383612-Ushuaia_tv_logo1-590x590.png" tvg-id="UshuaiaTV.fr" group-title="France",Ushuaïa TV 
+#EXTINF:-1 tvg-name="Ushuaïa TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/088.png" tvg-id="UshuaiaTV.fr" group-title="France",Ushuaïa TV 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Science & Vie" tvg-logo="https://yt3.googleusercontent.com/ytc/AIdro_mVGZ56cTHoTrYJAdyfZeS0ziPti2xJtrhJhxIvyOLok5E=s900-c-k-c0x00ffffff-no-rj" tvg-id="ScienceVieTV.fr" group-title="France",Science & Vie 
+#EXTINF:-1 tvg-name="Science & Vie" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/089.png" tvg-id="ScienceVieTV.fr" group-title="France",Science & Vie 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-name="France 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/33/France_2_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="France2.fr" group-title="France",France 2 
@@ -552,22 +552,22 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u
 #EXTINF:-1 tvg-name="France 5" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/France_5_logo.png/330px-France_5_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="France5.fr" group-title="France",France 5 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Histoire TV" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTkXyLP1b34KPv4_6hpR3F2zqzVsZrebFShFPyTMo_D4ErVN7K71rpsh9k&s=10" tvg-id="HistoireTV.fr" group-title="France",Histoire TV 
+#EXTINF:-1 tvg-name="Histoire TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/090.png" tvg-id="HistoireTV.fr" group-title="France",Histoire TV 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-name="TV5 Monde Europe" tvg-logo="https://play-lh.googleusercontent.com/_ZarzNaphkKNLuouS0VobFnO-c2FYkPWu0_LoNgAbfigd3-TSf6bdadfvMFLz6mxL3jMirbG6LJD51lpubOs" tvg-id="TV5MondeEurope.fr" group-title="France",TV5 Monde Europe 
+#EXTINF:-1 tvg-name="TV5 Monde Europe" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/091.png" tvg-id="TV5MondeEurope.fr" group-title="France",TV5 Monde Europe 
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8
 
-#EXTINF:-1 tvg-name="TV5 Monde Chefs" tvg-logo="https://play-lh.googleusercontent.com/_ZarzNaphkKNLuouS0VobFnO-c2FYkPWu0_LoNgAbfigd3-TSf6bdadfvMFLz6mxL3jMirbG6LJD51lpubOs" tvg-id="TV5MONDEChefs.fr" group-title="France",TV5 Monde Chefs 
+#EXTINF:-1 tvg-name="TV5 Monde Chefs" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/091.png" tvg-id="TV5MONDEChefs.fr" group-title="France",TV5 Monde Chefs 
 https://tvf-tv5ch.otteravision.com/tvf/tv5ch/tv5ch.m3u8
 
-#EXTINF:-1 tvg-name="TV5 Monde Info" tvg-logo="https://play-lh.googleusercontent.com/_ZarzNaphkKNLuouS0VobFnO-c2FYkPWu0_LoNgAbfigd3-TSf6bdadfvMFLz6mxL3jMirbG6LJD51lpubOs" tvg-id="TV5MondeInfo.fr" group-title="France",TV5 Monde Info 
+#EXTINF:-1 tvg-name="TV5 Monde Info" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/091.png" tvg-id="TV5MondeInfo.fr" group-title="France",TV5 Monde Info 
 https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8
 
-#EXTINF:-1 tvg-name="France 24" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/France_24_logo_%282013%29.svg/1280px-France_24_logo_%282013%29.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="France24.fr" group-title="France",France 24 
+#EXTINF:-1 tvg-name="France 24" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/092.png" tvg-id="France24.fr" group-title="France",France 24 
 https://freem3u.xyz/api/live/play.m3u8?vid=10007
 
-#EXTINF:-1 tvg-name="Euronews French" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Euronews_Logo_2025.svg/3840px-Euronews_Logo_2025.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="EuronewsFrench.fr" group-title="France",Euronews French 
+#EXTINF:-1 tvg-name="Euronews French" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/073.png" tvg-id="EuronewsFrench.fr" group-title="France",Euronews French 
 https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
 
 #EXTINF:-1 tvg-name="SciFi" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/023.png" tvg-id="SciFi.fr" group-title="France",SciFi 
@@ -612,34 +612,34 @@ https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist
 #EXTINF:-1 tvg-name="7 Gold" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/7gold_tv_logo.svg/960px-7gold_tv_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="7Gold.it" group-title="Italia",7 Gold 
 https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Canale 5" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Canale_5_-_2018_logo.svg/1280px-Canale_5_-_2018_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Canale5.it" group-title="Italia",Canale 5 
+#EXTINF:-1 tvg-name="Canale 5" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/093.png" tvg-id="Canale5.it" group-title="Italia",Canale 5 
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Italiana" tvg-logo="https://www.rai.it/dl/img/2026/07/03/1600x900_1783080527072_Progetto%20senza%20titolo%2039.jpg" tvg-id="Italiana.it" group-title="Italia",Italiana 
+#EXTINF:-1 tvg-name="Italiana" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/094.png" tvg-id="Italiana.it" group-title="Italia",Italiana 
 https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
 
-#EXTINF:-1 tvg-name="Giallo" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Giallo_-_Logo_2014.svg/1280px-Giallo_-_Logo_2014.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Giallo.it" group-title="Italia",Giallo 
+#EXTINF:-1 tvg-name="Giallo" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/095.png" tvg-id="Giallo.it" group-title="Italia",Giallo 
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
 
 #EXTINF:-1 tvg-name="Nove" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/062.png" tvg-id="Nove.it" group-title="Italia",Nove 
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
 
-#EXTINF:-1 tvg-name="DMAX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/DMAX_%282013%29.svg/1280px-DMAX_%282013%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="DMAX.it" group-title="Italia",DMAX 
+#EXTINF:-1 tvg-name="DMAX" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/096.png" tvg-id="DMAX.it" group-title="Italia",DMAX 
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
 
-#EXTINF:-1 tvg-name="Real Time" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Real_Time_logo.svg/3840px-Real_Time_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="RealTime.it" group-title="Italia",Real Time 
+#EXTINF:-1 tvg-name="Real Time" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/097.png" tvg-id="RealTime.it" group-title="Italia",Real Time 
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
 
-#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://i0.wp.com/invermedia.com/wp-content/uploads/2025/01/Discovery-Channel-Blanco-1.png?fit=901%2C915&ssl=1" tvg-id="DiscoveryChannel.it" group-title="Italia",Discovery Channel 
+#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/057.png" tvg-id="DiscoveryChannel.it" group-title="Italia",Discovery Channel 
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DISCOVERYCHANNEL/CMAF/index.m3u8
 
 #EXTINF:-1 tvg-name="Food Network" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Food-network_color.svg/1280px-Food-network_color.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="FoodNetwork.it" group-title="Italia",Food Network 
 https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/FOODNETWORK/CMAF/index.m3u8
 
-#EXTINF:-1 tvg-name="Euronews Italian" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Euronews_Logo_2025.svg/3840px-Euronews_Logo_2025.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="EuronewsItalian.fr" group-title="Italia",Euronews Italian 
+#EXTINF:-1 tvg-name="Euronews Italian" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/073.png" tvg-id="EuronewsItalian.fr" group-title="Italia",Euronews Italian 
 https://acb6ca89.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0l0YWxpYW5vX0hMUw/playlist.m3u8
 
-#EXTINF:-1 tvg-name="RTP Mundo" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/2/23/RTP_Mundo_2026_Alt3.svg/revision/latest/scale-to-width-down/250?cb=20260330160355" tvg-id="RTPMundo.pt" group-title="Portugal",RTP Mundo 
+#EXTINF:-1 tvg-name="RTP Mundo" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/098.png" tvg-id="RTPMundo.pt" group-title="Portugal",RTP Mundo 
 https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rtp_internacional/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-name="TVI" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/24/Log%C3%B3tipo_TVI.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="TVI.pt" group-title="Portugal",TVI 
@@ -654,16 +654,16 @@ https://production-fast-sic.content.okast.tv/fa2e8c4385712f9a7dce4ff2dcebac2e/ch
 #EXTINF:-1 tvg-name="CNN Portugal" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/CNN_Portugal_2026_logo.svg/1280px-CNN_Portugal_2026_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNNPortugal.pt" group-title="Portugal",CNN Portugal 
 https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
 
-#EXTINF:-1 tvg-name="Euronews Portuguese" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Euronews_Logo_2025.svg/3840px-Euronews_Logo_2025.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="EuronewsPortuguese.fr" group-title="Portugal",Euronews Portuguese 
+#EXTINF:-1 tvg-name="Euronews Portuguese" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/073.png" tvg-id="EuronewsPortuguese.fr" group-title="Portugal",Euronews Portuguese 
 https://6e52fb8b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c1BvcnR1Z3Vlc19ITFM/playlist.m3u8
 
-#EXTINF:-1 tvg-name="RT News" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/3840px-Russia-today-logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="RT.ru" group-title="World",RT News 
+#EXTINF:-1 tvg-name="RT News" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/099.png" tvg-id="RT.ru" group-title="World",RT News 
 https://wisewatchoott.wiseplayout.com/RT/master.m3u8
 
 #EXTINF:-1 tvg-name="RT Documentary" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/6e/%D0%9B%D0%BE%D0%B3%D0%BE%D1%82%D0%B8%D0%BF_%D1%82%D0%B5%D0%BB%D0%B5%D0%BA%D0%B0%D0%BD%D0%B0%D0%BB%D0%B0_RT_Doc.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="RTDocumentary.ru" group-title="World",RT Documentary 
 https://rt-rtd.rttv.com/live/rtdoc/playlist.m3u8
 
-#EXTINF:-1 tvg-name="RT Noticias" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/3840px-Russia-today-logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="RTenEspanol.ru" group-title="World",RT Noticias 
+#EXTINF:-1 tvg-name="RT Noticias" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/099.png" tvg-id="RTenEspanol.ru" group-title="World",RT Noticias 
 https://rt-esp.rttv.com/live/rtesp/playlist.m3u8
 
 #EXTINF:-1 tvg-name="DW Español (Alemania)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/DW_%28TV%29_Logo_2012.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="DWSpanish.wd" group-title="World",DW Español 
@@ -672,10 +672,10 @@ https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
 #EXTINF:-1 tvg-name="DW English (Alemania)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/8e/DW_%28TV%29_Logo_2012.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="DWEnglish.wd" group-title="World",DW English 
 https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 
-#EXTINF:-1 tvg-name="Africanews" tvg-logo="https://play-lh.googleusercontent.com/Hm4TsbrCct_zeOtfRYb1IhBVTnaPf7Yrei6wPmxQtHzewJacToXKSjzii92XcAi3FGBaKvMt5ptIcCCyKd9z=s0-br30" tvg-id="AfricanewsEnglish.fr" group-title="World",Africanews English 
+#EXTINF:-1 tvg-name="Africanews" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/100.png" tvg-id="AfricanewsEnglish.fr" group-title="World",Africanews English 
 https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
 
-#EXTINF:-1 tvg-name="Al Jazeera (Qatar)" tvg-logo="https://play-lh.googleusercontent.com/0tcuWYRRPAJw6ZX-IFssspA0eThGbmGLcRnytpj5Ik37wwb7nD4oa7HPvFz4BAoCc-HQmy63sHfGpxFq2zSVtw" tvg-id="AlJazeera.qa" group-title="World",Al Jazeera 
+#EXTINF:-1 tvg-name="Al Jazeera (Qatar)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/101.png" tvg-id="AlJazeera.qa" group-title="World",Al Jazeera 
 https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
 
 #EXTINF:-1 tvg-name="NHK World Japan" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/NHK_World.svg/330px-NHK_World.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" tvg-id="NHKWorldJapan.jp" group-title="World",NHK World Japan 
@@ -699,6 +699,6 @@ https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-name="INWILD (The Netherlands)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/063.png" tvg-id="INWILD.nl" group-title="World",INWILD 
 https://amg00861-amg00861c7-stirr-us-8227.playouts.now.amagi.tv/playlist.m3u8
 
-#EXTINF:-1 tvg-name="WildEarth (South Africa)" tvg-logo="https://image.roku.com/developer_channels/prod/0c510c1be4dbaabf0cbd9f4e5aec158bbfef9caa435ac93c937ab00cb2bf2f0c.png" tvg-id="WildEarth.za" group-title="World",WildEarth 
+#EXTINF:-1 tvg-name="WildEarth (South Africa)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/102.png" tvg-id="WildEarth.za" group-title="World",WildEarth 
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg01290-wildearth-oando/playlist.m3u8
 
