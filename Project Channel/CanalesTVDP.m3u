@@ -177,7 +177,7 @@ https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8
 #EXTINF:-1 tvg-name="Canal Once Internacional" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/042.png" tvg-id="OnceInternacional.mx" group-title="México",Canal Once Internacional
 https://vivo.canaloncelive.tv/securepkgr3/oncemexico/playlist.m3u8
 
-#EXTINF:-1 tvg-name="México Travel Channel" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQiXASZ_7-hg38pACInxtlzI71bwH37gGWf1NNcBJl7lA&s=10" tvg-id="MexicoTravelChannel.mx" group-title="México",México Travel Channel
+#EXTINF:-1 tvg-name="México Travel Channel" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/069.png" tvg-id="MexicoTravelChannel.mx" group-title="México",México Travel Channel
 https://5ca9af4645e15.streamlock.net/mexicotravel/videomexicotravel/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Azteca 7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/6/61/Logo_de_Azteca_7_2024_%28cropped%29.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Azteca7.mx" group-title="México",Azteca 7
@@ -234,7 +234,7 @@ http://181.78.197.59:8000/play/a07z/index.m3u8
 #EXTINF:-1 tvg-name="@prende+" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/050.png" tvg-id="aprende.mx" group-title="México",@prende+ 
 https://stream.aprende.gob.mx/live/hls/index.m3u8
 
-#EXTINF:-1 tvg-name="Milenio" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/03/MILENIO_Logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Milenio.mx" group-title="México",Milenio 
+#EXTINF:-1 tvg-name="Milenio" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/070.png" tvg-id="Milenio.mx" group-title="México",Milenio 
 https://mdstrm.com/live-stream-playlist/610178c7db32a4112d994650.m3u8
 
 #EXTINF:-1 tvg-name="Golden" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/051.png" tvg-id="Golden.mx" group-title="México",Golden 
@@ -246,13 +246,13 @@ https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 #EXTINF:-1 tvg-name="TeleHit" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/053.png" tvg-id="TeleHit.mx" group-title="México",TeleHit 
 https://cdnbarinas.tvzamora.com/telehit/index.m3u8
 
-#EXTINF:-1 tvg-name="Bandamax" tvg-logo="https://prensa.televisa.com/wp-content/uploads/2022/03/bandamax.png" tvg-id="Bandamax.mx" group-title="México",Bandamax 
+#EXTINF:-1 tvg-name="Bandamax" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/071.png" tvg-id="Bandamax.mx" group-title="México",Bandamax 
 https://streaming.onnethn.com/Bandamax/index.m3u8
 
-#EXTINF:-1 tvg-name="Claro Sports Fast" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2cDiq2In-uoUlOM1LGo1Ud4cloQs1fXiZYA8IIn1-Nwpo5PgsDw85QJQ&s=10" tvg-id="ClaroSportsFast.mx" group-title="LATAM",Claro Sports Fast 
+#EXTINF:-1 tvg-name="Claro Sports Fast" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/072.png" tvg-id="ClaroSportsFast.mx" group-title="LATAM",Claro Sports Fast 
 https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 
-#EXTINF:-1 tvg-name="Claro Sports 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2cDiq2In-uoUlOM1LGo1Ud4cloQs1fXiZYA8IIn1-Nwpo5PgsDw85QJQ&s=10" tvg-id="ClaroSports2.mx" group-title="LATAM",Claro Sports 2 
+#EXTINF:-1 tvg-name="Claro Sports 2" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/072.png" tvg-id="ClaroSports2.mx" group-title="LATAM",Claro Sports 2 
 http://45.171.64.30:6060/play/a00w/index.m3u8
 
 #EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/007.png" tvg-id="NickelodeonLatinAmerica.us" group-title="LATAM",Nickelodeon 
