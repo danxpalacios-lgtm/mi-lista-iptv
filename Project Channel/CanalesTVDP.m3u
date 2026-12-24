@@ -346,7 +346,7 @@ http://181.224.255.210:8001/play/a0q5
 http://200.59.191.177:8000/play/a004/index.m3u8
 
 #EXTINF:-1 tvg-name="Caracol (Colombia)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/CaracolTV2025.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CaracolTV.co" group-title="LATAM",Caracol 
-http://45.188.229.33:8000/play/a0vh/index.m3u8
+http://181.78.79.131:8000/play/a0uo
 
 #EXTINF:-1 tvg-name="Caracol Internacional (Colombia)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/CaracolTV2025.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CaracolInternacional.co" group-title="LATAM",Caracol Internacional 
 https://streaming.onnethn.com/CARACOL_INTERNACIONAL/playlist.m3u8
