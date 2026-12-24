@@ -244,7 +244,7 @@ https://streaming.onnethn.com/GOLDEN_HD/index.m3u8
 https://oly-ftvpc.otteravision.com/oly/ftvpc/ftvpc.m3u8
 
 #EXTINF:-1 tvg-name="TeleHit" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/053.png" tvg-id="TeleHit.mx" group-title="México",TeleHit 
-https://cdnbarinas.tvzamora.com/telehit/index.m3u8
+http://186.148.196.100:8000/play/a01s
 
 #EXTINF:-1 tvg-name="Bandamax" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/071.png" tvg-id="Bandamax.mx" group-title="México",Bandamax 
 https://streaming.onnethn.com/Bandamax/index.m3u8
@@ -264,11 +264,14 @@ https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-name="Tooncast" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/029.png" tvg-id="Tooncast.mx" group-title="LATAM",Tooncast 
 https://streaming.onnethn.com/TOONCAST/index.m3u8
 
+#EXTINF:-1 tvg-name="BitMe" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/103.png" tvg-id="BitMe.mx" group-title="LATAM",BitMe 
+http://186.148.196.100:8000/play/a00h
+
 #EXTINF:-1 tvg-name="Disney Channel" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/054.png" tvg-id="DisneyChannel.us" group-title="LATAM",Disney Channel 
-https://cdnbarinas.tvzamora.com/disneychannel/index.m3u8
+http://45.166.93.156:9999/play/a0f3/index.m3u8
 
 #EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/055.png" tvg-id="AnimalPlanetLatinAmerica.us" group-title="LATAM",Animal Planet 
-https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
+https://streaming.onnethn.com/ANIMAL_PLANET_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/056.png" tvg-id="LoveNatureenEspanol.us" group-title="LATAM",Love Nature 
 https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
@@ -277,10 +280,10 @@ https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 
 #EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/057.png" tvg-id="DiscoveryChannelLatinAmerica.us" group-title="LATAM",Discovery Channel 
-https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8
+http://45.171.64.30:6060/play/a032/index.m3u8
 
 #EXTINF:-1 tvg-name="Discovery Science" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/058.png" tvg-id="DiscoveryScienceLatinAmerica.us" group-title="LATAM",Discovery Science 
-https://cdnbarinas.tvzamora.com/dscience/index.m3u8
+http://45.171.64.30:6060/play/a007/index.m3u8
 
 #EXTINF:-1 tvg-name="National Geographic" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/NG_Yellow_Frame.svg/1920px-NG_Yellow_Frame.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="NationalGeographicLatinAmerica.us" group-title="LATAM",National Geographic 
 http://181.78.79.131:8000/play/a0pt
@@ -292,7 +295,7 @@ http://190.93.224.42/HISTORY/index.m3u8
 http://190.93.224.42/HISTORY-2/index.m3u8
 
 #EXTINF:-1 tvg-name="h&h" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/006.png" tvg-id="DiscoveryHomeHealthLatinAmerica.mx" group-title="LATAM",h&h 
-https://cdnbarinas.tvzamora.com/homehealth/index.m3u8
+http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 
 #EXTINF:-1 tvg-name=TLC" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/TLC_logo_%282023%29.svg/3840px-TLC_logo_%282023%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TLCLatinAmerica.us" group-title="LATAM",TLC 
 https://streaming.onnethn.com/TLC/playlist.m3u8
@@ -301,7 +304,7 @@ https://streaming.onnethn.com/TLC/playlist.m3u8
 http://190.93.224.42/AYE/index.m3u8
 
 #EXTINF:-1 tvg-name="Lifetime" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/067.png" tvg-id="LifetimeLatinAmerica.us" group-title="LATAM",Lifetime 
-https://cdnbarinas.tvzamora.com/lifetime/index.m3u8
+https://streaming.onnethn.com/LIFETIME/index.m3u8
 
 #EXTINF:-1 tvg-name="FX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/FX_Logo_2023.svg/3840px-FX_Logo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="FXLatinAmerica.us" group-title="LATAM",FX 
 http://190.93.224.42/FX/index.m3u8
@@ -313,7 +316,7 @@ https://streaming.onnethn.com/HBO/playlist.m3u8
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
 
 #EXTINF:-1 tvg-name="Universal TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Universal_TV_logo.svg/1280px-Universal_TV_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="UniversalTVLatinAmerica.us" group-title="LATAM",Universal TV 
-https://cdnbarinas.tvzamora.com/universalchannel/index.m3u8
+https://streaming.onnethn.com/UNIVERSAL_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-name="TMC" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TCM_Latam_logo.svg/1280px-TCM_Latam_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TMC.us" group-title="LATAM",TMC 
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
@@ -325,7 +328,7 @@ https://streaming.onnethn.com/MTV/playlist.m3u8
 https://streaming.onnethn.com/TELEMUNDO/index.m3u8
 
 #EXTINF:-1 tvg-name="Telemundo Internacional" tvg-logo="https://www.pngmart.com/files/23/Telemundo-Logo-PNG-HD.png" tvg-id="TelemundoInternacional.us" group-title="LATAM",Telemundo Internacional 
-https://cdnbarinas.tvzamora.com/telemundo/index.m3u8
+http://190.93.224.42/TELEMUNDO/index.m3u8
 
 #EXTINF:-1 tvg-name="Unimás" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/44/UniM%C3%A1s_%28Symbol%29.svg/revision/latest/scale-to-width-down/250?cb=20180509071355" tvg-id="Unimas.us" group-title="LATAM",Unimás 
 https://streaming.onnethn.com/UNIMAS/index.m3u8
