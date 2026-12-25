@@ -42,6 +42,9 @@ http://79.127.238.228:14433/m3u8
 #EXTINF:-1 tvg-name="Lifetime" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/067.png" tvg-id="LifetimeLatinAmericaBrazil.us" group-title="Brasil",Lifetime 
 http://170.83.16.50/LIFETIME/index.m3u8
 
+#EXTINF:-1 tvg-name="Turbo" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/109.png" tvg-id="Turbo.br" group-title="Brasil",Turbo 
+http://45.185.15.154:9080/stream/53/index.m3u8
+
 #EXTINF:-1 tvg-name="Nature Time" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/068.png" tvg-id="NatureTime.br" group-title="Brasil",Nature Time 
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/684a4d4563824ac2ab2a93c4ddd9d4ed/playlist.m3u8
 
@@ -108,14 +111,35 @@ http://45.185.15.154:9080/stream/18/index.m3u8
 #EXTINF:-1 tvg-name="HBO Family" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/077.png" tvg-id="HBOFamily.br" group-title="Brasil",HBO Family 
 http://45.185.15.154:9080/stream/20/index.m3u8
 
+#EXTINF:-1 tvg-name="HBO+" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/077.png" tvg-id="HBOplus.br" group-title="Brasil",HBO+ 
+http://45.185.15.154:9080/stream/19/index.m3u8
+
+#EXTINF:-1 tvg-name="HBO Signature" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/077.png" tvg-id="HBOSignature.br" group-title="Brasil",HBO Signature 
+http://45.185.15.154:9080/stream/21/index.m3u8
+
+#EXTINF:-1 tvg-name="HBO POP" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/077.png" tvg-id="HBOPOP.br" group-title="Brasil",HBO POP 
+http://45.185.15.154:9080/stream/22/index.m3u8
+
+#EXTINF:-1 tvg-name="HBO Mundi" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/077.png" tvg-id="HBOMundi.br" group-title="Brasil",HBO Mundi 
+http://45.185.15.154:9080/stream/25/index.m3u8
+
+#EXTINF:-1 tvg-name="HBO Xtreme" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/077.png" tvg-id="HBOXtreme.br" group-title="Brasil",HBO Xtreme 
+http://45.185.15.154:9080/stream/26/index.m3u8
+
+#EXTINF:-1 tvg-name="Cinemax" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/106.png" tvg-id="Cinemax.br" group-title="Brasil",Cinemax 
+http://45.185.15.154:9080/stream/24/index.m3u8
+
 #EXTINF:-1 tvg-name="Warner Channel" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Warner_Bros_logo.svg/3840px-Warner_Bros_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="WarnerChannel.br" group-title="Brasil",Warner Channel 
 https://cdn-1.netplaygo.com.br/WARNER_CHANNEL/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-name="Space" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/032.png" tvg-id="Space.br" group-title="Brasil",Space 
-https://cdn-1.netplaygo.com.br/SPACE/tracks-v1a1/mono.m3u8
+http://45.185.15.154:9080/stream/5/index.m3u8
 
 #EXTINF:-1 tvg-name="TNT" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/033.png" tvg-id="TNT.br" group-title="Brasil",TNT 
-http://45.185.15.154:9080/cloud/stream/b526b01dff604f2598e73f2a5017fbf1/04/index.m3u8
+http://45.185.15.154:9080/stream/4/index.m3u8
+
+#EXTINF:-1 tvg-name="TNT Series" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/033.png" tvg-id="TNTSeries.br" group-title="Brasil",TNT Series 
+http://45.185.15.154:9080/stream/3/index.m3u8
 
 #EXTINF:-1 tvg-name="AXN" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/034.png" tvg-id="AXN.br" group-title="Brasil",AXN 
 http://45.185.15.154:9080/stream/38/index.m3u8
@@ -153,6 +177,9 @@ https://cdn-1.netplaygo.com.br/ESPN_3/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="ESPN 4" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/ESPN_E_icon.svg/1280px-ESPN_E_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ESPN4.br" group-title="Brasil",ESPN 4 
 http://45.185.15.154:9080/stream/40/index.m3u8
 
+#EXTINF:-1 tvg-name="Combate" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/107.png" tvg-id="Combate.br" group-title="Brasil",Combate 
+http://45.185.15.154:9080/stream/34/index.m3u8
+
 #EXTINF:-1 tvg-name="Play TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/040.png" tvg-id="PlayTV.br" group-title="Brasil",Play TV 
 https://isaocorp.cloudecast.com/playtv/index.m3u8
 
@@ -161,6 +188,9 @@ https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
 
 #EXTINF:-1 tvg-name="TV BRICS" tvg-logo="https://play-lh.googleusercontent.com/cMUr9G8SorxXKcqOg3Sse4uzSPGHj2zMNZsw__RBN6L-JYfX927HdW7VDBM6MSkzS5DxYc1CVac9oz8OaXThe9A=w240-h480-rw" tvg-id="TVBRICSPortuguese.br" group-title="Brasil",TV BRICS 
 https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Band News" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/108.png" tvg-id="BandNews.br" group-title="Brasil",Band News 
+http://45.185.15.154:9080/stream/47/index.m3u8
 
 #EXTINF:-1 tvg-name="Times Brasil CNBC" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/066.png" tvg-id="TimesBrasil.br" group-title="Brasil",Times Brasil CNBC 
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
