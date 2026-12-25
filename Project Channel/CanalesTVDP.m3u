@@ -276,7 +276,7 @@ https://streaming.onnethn.com/ANIMAL_PLANET_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/056.png" tvg-id="LoveNatureenEspanol.us" group-title="LATAM",Love Nature 
 https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
 
-#EXTINF:-1 tvg-name="Comedy Central" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/0/07/Comedy_Central_2018_symbol_reproportioned.svg/revision/latest/scale-to-width-down/250?cb=20251110014624" tvg-id="ComedyCentralLatinAmerica.us" group-title="LATAM",Comedy Central 
+#EXTINF:-1 tvg-name="Comedy Central" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/104.png" tvg-id="ComedyCentralLatinAmerica.us" group-title="LATAM",Comedy Central 
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 
 #EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/057.png" tvg-id="DiscoveryChannelLatinAmerica.us" group-title="LATAM",Discovery Channel 
@@ -348,7 +348,7 @@ http://181.78.79.131:8000/play/a0uo
 #EXTINF:-1 tvg-name="Caracol Internacional (Colombia)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ec/CaracolTV2025.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="CaracolInternacional.co" group-title="LATAM",Caracol Internacional 
 https://streaming.onnethn.com/CARACOL_INTERNACIONAL/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Señal Colombia" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/1/1a/Se%C3%B1al_colombia_simbolo.png/revision/latest/scale-to-width-down/250?cb=20241018013146" tvg-id="SenalColombia.co" group-title="LATAM",Señal Colombia 
+#EXTINF:-1 tvg-name="Señal Colombia" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/105.png" tvg-id="SenalColombia.co" group-title="LATAM",Señal Colombia 
 https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-name="teleSUR (Venezuela)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/TeleSUR_logo_%28textless%29.svg/1920px-TeleSUR_logo_%28textless%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Telesur.ve" group-title="LATAM",teleSUR 
