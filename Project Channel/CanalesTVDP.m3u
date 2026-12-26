@@ -25,7 +25,7 @@ https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8
 http://45.185.15.154:9080/stream/52/index.m3u8
 
 #EXTINF:-1 tvg-name="ID" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/1280px-InvestigationDiscoveryLogo2020.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ID.br" group-title="Brasil",ID 
-http://45.185.15.154:9080/stream/57/index.m3u8
+https://cdn-1.netplaygo.com.br/DISCOVERY_ID/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-name="Tastemade Viagem" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/064.png" tvg-id="TastemadeViagem.br" group-title="Brasil",Tastemade Viagem 
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/5d9c1ecd70034b688282e25cad84a384/playlist.m3u8
