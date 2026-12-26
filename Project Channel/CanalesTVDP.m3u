@@ -51,6 +51,9 @@ http://138.204.86.4:8080/TRAVEL_BOX_HD/index.m3u8
 #EXTINF:-1 tvg-name="Food Network" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Food-network_color.svg/1280px-Food-network_color.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="FoodNetworkLatinAmericaBrazil.us" group-title="Brasil",Food Network 
 https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8
 
+#EXTINF:-1 tvg-name="Receitas" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/133.png" tvg-id="Receitas.br" group-title="Brasil",Receitas 
+https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/Receitas_Fast_BR/Receitas_Fast.m3u8
+
 #EXTINF:-1 tvg-name="A&E" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Logo_AE_Germany.svg/1280px-Logo_AE_Germany.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="AELatinAmericaBrazil.us" group-title="Brasil",A&E 
 https://cdn-1.netplaygo.com.br/AeE_BRASIL/tracks-v1a1/mono.m3u8
 
@@ -199,7 +202,7 @@ https://cdn-6.nxplay.com.br/TCM/index.m3u8
 http://45.176.228.245:80/AMC/index.m3u8
 
 #EXTINF:-1 tvg-name="usa network" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/123.png" tvg-id="usanetwork.br" group-title="Brasil",usa network 
-http://dns.explouddev.com:80/992005733/61992005733/716
+http://dns.explouddev.com:80/992005733/61992005733/717
 
 #EXTINF:-1 tvg-name="Universal TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/003.png" tvg-id="UniversalTV.br" group-title="Brasil",Universal TV 
 http://dns.explouddev.com:80/992005733/61992005733/743
@@ -242,6 +245,9 @@ http://186.219.52.187/zoomoo/index.m3u8
 
 #EXTINF:-1 tvg-name="N Sports" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/112.png" tvg-id="N sports.br" group-title="Brasil",N Sports 
 https://cdn-1.netplaygo.com.br/NSPORTS/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-name="Canal GOAT" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/132.png" tvg-id="CanalGOAT.br" group-title="Brasil",Canal GOAT 
+https://cng-cngt-samsungtvplus-br.otteravision.com/cng/cngt/cngt.m3u8
 
 #EXTINF:-1 tvg-name="Cazé TV Fast" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/110.png" tvg-id="CazéTV.br" group-title="Brasil",Cazé TV 
 https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
