@@ -840,7 +840,7 @@ https://tv-trtworld.medya.trt.com.tr/master.m3u8
 #EXTINF:-1 tvg-name="NHK World Japan" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/NHK_World.svg/330px-NHK_World.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" tvg-id="NHKWorldJapan.jp" group-title="World",NHK World Japan 
 https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
 
-#EXTINF:-1 tvg-name="Arirang TV (Korea)" tvg-logo="https://static.wikia.nocookie.net/logos/images/c/c0/Arirang_TV_%28Symbol%29.png/revision/latest?cb=20230512042226&path-prefix=vi" tvg-id="ArirangTV.kr" group-title="World",Arirang TV 
+#EXTINF:-1 tvg-name="Arirang TV (Korea)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/134.png" tvg-id="ArirangTV.kr" group-title="World",Arirang TV 
 https://amdlive-ch01-g-ctnd-com.akamaized.net/arirang_1gch/smil:arirang_1gch.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-name="CNA (Singapore)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Channel_NewsAsia_logo_%28shape_only%29.svg/1280px-Channel_NewsAsia_logo_%28shape_only%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNA.sg" group-title="World",CNA 
