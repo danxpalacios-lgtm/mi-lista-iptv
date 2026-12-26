@@ -73,7 +73,7 @@ https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/684a4d456382
 https://cdn-1.netplaygo.com.br/ANIMAL_PLANET/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/057.png" tvg-id="DiscoveryChannel.br" group-title="Brasil",Discovery Channel 
-https://cdn-1.netplaygo.com.br/ANIMAL_PLANET/tracks-v1a1/mono.m3u8
+https://cdn-1.netplaygo.com.br/DISCOVERY_CHANNEL/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-name="Discovery Science" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/118.png" tvg-id="DiscoveryScience.br" group-title="Brasil",Discovery Science 
 https://cdn-1.netplaygo.com.br/DISCOVERY_SCIENCE/tracks-v1a1/mono.m3u8
