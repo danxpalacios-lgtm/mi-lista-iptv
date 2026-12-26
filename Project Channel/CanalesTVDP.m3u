@@ -247,7 +247,7 @@ http://186.219.52.187/zoomoo/index.m3u8
 https://cdn-1.netplaygo.com.br/NSPORTS/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-name="Cazé TV Fast" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/110.png" tvg-id="CazéTV.br" group-title="Brasil",Cazé TV 
-http://186.219.52.187/zoomoo/index.m3u8
+https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-name="ge TV Fast" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Logo_GE_TV.svg/1280px-Logo_GE_TV.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="geTV.br" group-title="Brasil",ge TV 
 https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
