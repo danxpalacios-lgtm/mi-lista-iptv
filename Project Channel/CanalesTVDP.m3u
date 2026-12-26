@@ -193,7 +193,7 @@ https://cdn-1.netplaygo.com.br/SONY_MOVIES/tracks-v1a1/mono.m3u8
 http://dns.explouddev.com:80/992005733/61992005733/692
 
 #EXTINF:-1 tvg-name="TCM" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TCM_Latam_logo.svg/1280px-TCM_Latam_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TCM.br" group-title="Brasil",TCM 
-https://cdn-1.netplaygo.com.br/TCM/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/TCM/index.m3u8
 
 #EXTINF:-1 tvg-name="AMC" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/119.png" tvg-id="AMC.br" group-title="Brasil",AMC 
 http://45.176.228.245:80/AMC/index.m3u8
