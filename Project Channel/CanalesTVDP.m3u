@@ -462,11 +462,23 @@ http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 #EXTINF:-1 tvg-name=TLC" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/TLC_logo_%282023%29.svg/3840px-TLC_logo_%282023%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TLCLatinAmerica.us" group-title="LATAM",TLC 
 https://streaming.onnethn.com/TLC/playlist.m3u8
 
+#EXTINF:-1 tvg-name="Lifetime" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/067.png" tvg-id="LifetimeLatinAmerica.us" group-title="LATAM",Lifetime 
+https://streaming.onnethn.com/LIFETIME/index.m3u8
+
 #EXTINF:-1 tvg-name="A&E" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Logo_AE_Germany.svg/1280px-Logo_AE_Germany.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="A&ELatinAmerica.us" group-title="LATAM",A&E 
 http://190.93.224.42/AYE/index.m3u8
 
-#EXTINF:-1 tvg-name="Lifetime" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/067.png" tvg-id="LifetimeLatinAmerica.us" group-title="LATAM",Lifetime 
-https://streaming.onnethn.com/LIFETIME/index.m3u8
+#EXTINF:-1 tvg-name="AMC" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/119.png" tvg-id="AMCLatinAmerica.us" group-title="LATAM",AMC 
+https://streaming.onnethn.com/AMC/playlist.m3u8
+
+#EXTINF:-1 tvg-name="AXN" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/034.png" tvg-id="AXNLatinAmerica.us" group-title="LATAM",AXN 
+http://190.93.224.42/AXN/index.m3u8
+
+#EXTINF:-1 tvg-name="E!" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/016.png" tvg-id="ELatinAmerica.us" group-title="LATAM",E! 
+https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Sony Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/Sony_Channel_Logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="SonyChannelLatinAmerica.us" group-title="LATAM",Sony Channel 
+http://190.93.224.42/SONY-CHANNEL/index.m3u8
 
 #EXTINF:-1 tvg-name="FX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/FX_Logo_2023.svg/3840px-FX_Logo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="FXLatinAmerica.us" group-title="LATAM",FX 
 http://190.93.224.42/FX/index.m3u8
@@ -474,11 +486,23 @@ http://190.93.224.42/FX/index.m3u8
 #EXTINF:-1 tvg-name="HBO" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/077.png" tvg-id="HBOLatinAmerica.us" group-title="LATAM",HBO
 https://streaming.onnethn.com/HBO/playlist.m3u8
 
+#EXTINF:-1 tvg-name="HBO 2" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/077.png" tvg-id="HBO2LatinAmerica.us" group-title="LATAM",HBO 2 
+https://streaming.onnethn.com/HBO2/playlist.m3u8
+
+#EXTINF:-1 tvg-name="HBO Family" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/077.png" tvg-id="HBOFamilyLatinAmerica.us" group-title="LATAM",HBO Family 
+http://45.171.64.30:6060/play/a00k/index.m3u8
+
+#EXTINF:-1 tvg-name="HBO Xtreme" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/077.png" tvg-id="HBOXtremeLatinAmerica.us" group-title="LATAM",HBO Xtreme 
+https://streaming.onnethn.com/HBO_XTREME/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Studio Universal" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/003.png" group-title="LATAM",Studio Universal 
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
 
 #EXTINF:-1 tvg-name="Universal TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/003.png" tvg-id="UniversalTVLatinAmerica.us" group-title="LATAM",Universal TV 
 https://streaming.onnethn.com/UNIVERSAL_HD/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Universal Cimema" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/003.png" tvg-id="UniversalCimemalLatinAmerica.us" group-title="LATAM",Universal Cimema 
+http://45.167.1.138:8000/play/a06m
 
 #EXTINF:-1 tvg-name="TMC" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TCM_Latam_logo.svg/1280px-TCM_Latam_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TMC.us" group-title="LATAM",TMC 
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
