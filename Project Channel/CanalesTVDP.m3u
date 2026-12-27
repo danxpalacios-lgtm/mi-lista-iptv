@@ -462,6 +462,9 @@ http://190.93.224.42/HISTORY-2/index.m3u8
 #EXTINF:-1 tvg-name="h&h" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/006.png" tvg-id="DiscoveryHomeHealthLatinAmerica.mx" group-title="LATAM",h&h 
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/39.m3u8
 
+#EXTINF:-1 tvg-name="ID" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/InvestigationDiscoveryLogo2020.svg/1280px-InvestigationDiscoveryLogo2020.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="DiscoveryIDLatinAmerica.us" group-title="LATAM",ID 
+https://streaming.onnethn.com/ID/index.m3u8
+
 #EXTINF:-1 tvg-name=TLC" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/TLC_logo_%282023%29.svg/3840px-TLC_logo_%282023%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TLCLatinAmerica.us" group-title="LATAM",TLC 
 https://streaming.onnethn.com/TLC/playlist.m3u8
 
@@ -600,8 +603,17 @@ https://crtvg-europa.flumotion.cloud/playlist.m3u8
 #EXTINF:-1 tvg-name="NBC" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/015.png" tvg-id="NBC.us" group-title="USA",NBC 
 http://170.254.17.2:80/NBC/index.m3u8
 
+#EXTINF:-1 tvg-name="abc" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/145.png" tvg-id="abc.us" group-title="USA",abc 
+http://23.237.104.27:8080/USA_ABC/index.m3u8
+
+#EXTINF:-1 tvg-name="BBC America" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/142.png" tvg-id="BBCAmerica.us" group-title="USA",BBC America 
+http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
+
 #EXTINF:-1 tvg-name="Boomerang" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/41/Boomerang_tv_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Boomerang.us" group-title="USA",Boomerang 
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+
+#EXTINF:-1 tvg-name="Food Network" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Food-network_color.svg/1280px-Food-network_color.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="FoodNetwork.us" group-title="USA",Food Network 
+http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
 
 #EXTINF:-1 tvg-name="Cooking Channel" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/076.png" tvg-id="CookingChannel.us" group-title="USA",Cooking Channel 
 http://23.237.104.106:8080/USA_COOKING/index.m3u8
@@ -609,11 +621,20 @@ http://23.237.104.106:8080/USA_COOKING/index.m3u8
 #EXTINF:-1 tvg-name="National Geographic" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/NG_Yellow_Frame.svg/1920px-NG_Yellow_Frame.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="NationalGeographic.us" group-title="USA",National Geographic 
 https://tvsen3.aynaott.com/7mm4pwCy/index.m3u8
 
+#EXTINF:-1 tvg-name="Nat Geo Wild" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/NG_Yellow_Frame.svg/1920px-NG_Yellow_Frame.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Nat Geo Wild.us" group-title="USA",Nat Geo Wild 
+http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
+
 #EXTINF:-1 tvg-name="Animal Planet" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/055.png" tvg-id="AnimalPlanet.us" group-title="USA",Animal Planet 
 http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 
+#EXTINF:-1 tvg-name="Love The Planet" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/150.png" tvg-id="LoveThePlanet.us" group-title="USA",Love The Planet 
+https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Atlas" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/078.png" tvg-id="Atlas.us" group-title="USA",Atlas 
 https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
+
+#EXTINF:-1 tvg-name="Documentary+" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/143.png" tvg-id="DocumentaryPlus.us" group-title="USA",Documentary+ 
+https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-859-DOCUMENTARYPLUS-DOCUMENTARYPLUS/mt/documentaryplus/859/hls/master/playlist.m3u8
 
 #EXTINF:-1 tvg-name="CNN Originals" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/CNN_Logo_%282014%29.svg/1280px-CNN_Logo_%282014%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNNOriginals.us" group-title="USA",CNN Originals 
 https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8
@@ -624,14 +645,47 @@ https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
 #EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/057.png" tvg-id="DiscoveryChannel.us" group-title="USA",Discovery Channel 
 http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
 
-#EXTINF:-1 tvg-name="E!" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/016.png" tvg-id="E.us" group-title="USA",E! 
-http://23.237.104.106:8080/USA_E/index.m3u8
+#EXTINF:-1 tvg-name="Discovery Family" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/153.png" tvg-id="Discovery Family.us" group-title="USA",Discovery Family 
+https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8
+
+#EXTINF:-1 tvg-name="Crime + Investigation" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/152.png" tvg-id="CrimeInvestigation.us" group-title="USA",Crime + Investigation 
+http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
+
+#EXTINF:-1 tvg-name="VICE TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/155.png" tvg-id="VICETV.us" group-title="USA",VICE TV 
+http://23.237.104.106:8080/USA_VICETV/index.m3u8
 
 #EXTINF:-1 tvg-name="Laff" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1e/LAFF_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Laff.us" group-title="USA",Laff 
 https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8
 
-#EXTINF:-1 tvg-name="HBO" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/077.png" tvg-id="HBO.us" group-title="USA",HBO 
-https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
+#EXTINF:-1 tvg-name="Comedy Central" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/104.png" tvg-id="ComedyCentral.us" group-title="USA",Comedy Central 
+http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
+
+#EXTINF:-1 tvg-name="DMAX" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/096.png" tvg-id="DMAX.us" group-title="USA",DMAX 
+http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
+
+#EXTINF:-1 tvg-name="E!" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/016.png" tvg-id="E.us" group-title="USA",E! 
+http://23.237.104.106:8080/USA_E/index.m3u8
+
+#EXTINF:-1 tvg-name="Starz" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/154.png" tvg-id="Starz.us" group-title="USA",Starz 
+http://23.237.104.27:8080/USA_STARZ/index.m3u8
+
+#EXTINF:-1 tvg-name="Paramount Network" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/148.png" tvg-id="ParamountNetwork.us" group-title="USA",Paramount Network 
+http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
+
+#EXTINF:-1 tvg-name="Showtime Family Zone" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/149.png" tvg-id="ShowtimeFamilyZone.us" group-title="USA",Showtime Family Zone 
+http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
+
+#EXTINF:-1 tvg-name="FX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/FX_Logo_2023.svg/3840px-FX_Logo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="FX.us" group-title="USA",FX 
+http://23.237.104.27:8080/USA_FX/index.m3u8
+
+#EXTINF:-1 tvg-name="FXX" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/147.png" tvg-id="FXX.us" group-title="USA",FXX 
+http://23.237.104.27:8080/USA_FXX/index.m3u8
+
+#EXTINF:-1 tvg-name="Bounce" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/151.png" tvg-id="Bounce.us" group-title="USA",Bounce 
+http://23.237.104.106:8080/USA_BOUNCE/index.m3u8
+
+#EXTINF:-1 tvg-name="MTV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/010.png" tvg-id="MTV.us" group-title="USA",MTV 
+http://23.237.104.106:8080/USA_MTV/index.m3u8
 
 #EXTINF:-1 tvg-name="PBS World" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/PBS_logo_2019_%28Symbol%29.svg/3840px-PBS_logo_2019_%28Symbol%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="PBSWorld.us" group-title="USA",PBS World 
 https://world.lls.pbs.org/index.m3u8
@@ -641,6 +695,12 @@ https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
 
 #EXTINF:-1 tvg-name="Create" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/017.png" tvg-id="Create.us" group-title="USA",Create 
 https://create.lls.pbs.org/index.m3u8
+
+#EXTINF:-1 tvg-name="Fox Sports" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/146.png" tvg-id="Fox Sports.us" group-title="USA",Fox Sports 
+http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
+
+#EXTINF:-1 tvg-name="ESPN" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/ESPN_E_icon.svg/1280px-ESPN_E_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ESPN.us" group-title="USA",ESPN 
+http://23.237.104.27:8080/USA_ESPN1/index.m3u8
 
 #EXTINF:-1 tvg-name="BBC Drama" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/BBC_logo_white.svg/3840px-BBC_logo_white.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="BBCDrama.uk" group-title="UK",BBC Drama 
 https://linear-938.frequency.stream/mt/vizio/938/hls/master/playlist.m3u8
@@ -656,6 +716,9 @@ https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.
 
 #EXTINF:-1 tvg-name="BBC Earth" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/082.png" tvg-id="BBCEarth.uk" group-title="UK",BBC Earth 
 https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
+
+#EXTINF:-1 tvg-name="HistoryHit" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/158.png" tvg-id="HistoryHit.uk" group-title="UK",HistoryHit 
+https://lds-timeline-rakuten.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-name="English Club TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c9/English_Club_TV_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="EnglishClubTV.uk" group-title="UK",English Club TV 
 https://dash2.antik.sk/live/test_ectv_hd_1200/playlist.m3u8
@@ -902,6 +965,12 @@ https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8
 
 #EXTINF:-1 tvg-name="CGTN Documentary (China)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/CGTN_English.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="CGTNDocumentary.cn" group-title="World",CGTN Documentary 
 https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
+
+#EXTINF:-1 tvg-name="Docubay (India)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/156.png" tvg-id="Docubay.in" group-title="World",Docubay 
+https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8
+
+#EXTINF:-1 tvg-name="DocuBox (The Netherlands)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/157.png" tvg-id="DocuBox.nl" group-title="World",DocuBox 
+https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
 
 #EXTINF:-1 tvg-name="INWILD (The Netherlands)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/063.png" tvg-id="INWILD.nl" group-title="World",INWILD 
 https://amg00861-amg00861c7-stirr-us-8227.playouts.now.amagi.tv/playlist.m3u8
