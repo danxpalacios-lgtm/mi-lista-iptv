@@ -441,6 +441,9 @@ https://streaming.onnethn.com/ANIMAL_PLANET_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/056.png" tvg-id="LoveNatureenEspanol.us" group-title="LATAM",Love Nature 
 https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
 
+#EXTINF:-1 tvg-name="Horizons Wild" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/141.png" tvg-id="HorizonsWildLatinAmerica.us" group-title="LATAM",Horizons Wild 
+http://190.60.41.52:25000/play/a05m/index.m3u8
+
 #EXTINF:-1 tvg-name="Comedy Central" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/104.png" tvg-id="ComedyCentralLatinAmerica.us" group-title="LATAM",Comedy Central 
 http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 
@@ -509,6 +512,9 @@ https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-name="MTV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/010.png" tvg-id="MTVLatinoAmerica.us" group-title="LATAM",MTV 
 https://streaming.onnethn.com/MTV/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Pasiones" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/140.png" tvg-id="Pasiones.us" group-title="LATAM",Pasiones 
+http://190.93.224.42/PASIONES/index.m3u8
 
 #EXTINF:-1 tvg-name="Telemundo" tvg-logo="https://www.pngmart.com/files/23/Telemundo-Logo-PNG-HD.png" tvg-id="Telemundo.us" group-title="LATAM",Telemundo 
 https://streaming.onnethn.com/TELEMUNDO/index.m3u8
