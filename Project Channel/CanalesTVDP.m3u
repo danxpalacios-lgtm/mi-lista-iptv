@@ -651,6 +651,9 @@ http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 #EXTINF:-1 tvg-name="Love The Planet" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/150.png" tvg-id="LoveThePlanet.us" group-title="USA",Love The Planet 
 https://amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk-apopw.amagi.tv/playlist/amg01821-lovetvchannels-lovetheplanetuksamsung-samsunguk/playlist.m3u8
 
+#EXTINF:-1 tvg-name="Love Wine" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/150.png" tvg-id="LoveWine.us" group-title="USA",Love Wine 
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01821-lovetvchannels-lovewineusuk-lgau/playlist.m3u8?wowzasessionid=@iprtlk
+
 #EXTINF:-1 tvg-name="Atlas" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/078.png" tvg-id="Atlas.us" group-title="USA",Atlas 
 https://cdn.whiplash.cc/whiplash-atlas/index.m3u8
 
