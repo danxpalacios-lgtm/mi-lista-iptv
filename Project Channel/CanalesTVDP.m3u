@@ -756,30 +756,6 @@ http://185.19.191.2:8090/PBS/index.m3u8
 #EXTINF:-1 tvg-name="Euronews English" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/073.png" tvg-id="EuronewsEnglish.fr" group-title="UK",Euronews English 
 https://a-cdn.klowdtv.com/live3/euronews_720p/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Ici Radio-Canada Tele" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/018.png" tvg-id="IciRadioCanadaTele.ca" group-title="Canada",Ici Radio-Canada Tele 
-https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
-
-#EXTINF:-1 tvg-name="TV5 Quebec Canada" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/085.png" tvg-id="TV5QuebecCanada.ca" group-title="Canada",TV5 Quebec Canada 
-http://192.99.186.30/stream/192/index.m3u8
-
-#EXTINF:-1 tvg-name="Savoir" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/97/Savoir_m%C3%A9dia_logo_3.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="Savoirmedia.ca" group-title="Canada",Savoir 
-https://hls.savoir.media/live/stream.m3u8
-
-#EXTINF:-1 tvg-name="ICI Montreal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/ICI_Montreal.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="ICIMontreal.ca" group-title="Canada",ICI Montreal 
-https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
-
-#EXTINF:-1 tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/056.png" tvg-id="LoveNature.ca" group-title="Canada",Love Nature 
-https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
-
-#EXTINF:-1 tvg-name="Nature Time" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/068.png" tvg-id="NatureTime.ca" group-title="Canada",Nature Time 
-https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
-
-#EXTINF:-1 tvg-name="Wild TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/086.png" tvg-id="WildTV.ca" group-title="Canada",Wild TV 
-https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
-
-#EXTINF:-1 tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bd/CJON-TV.PNG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="NTV.ca" group-title="Canada",NTV 
-https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
-
 #EXTINF:-1 tvg-name="ABC TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/019.png" tvg-id="ABCTV.au" group-title="Australia",ABC TV 
 https://c.mjh.nz/abc-nsw.m3u8
 
@@ -792,6 +768,33 @@ https://c.mjh.nz/abc-tv-plus.m3u8
 #EXTINF:-1 tvg-name="ABC News" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/022.png" tvg-id="ABCNews.au" group-title="Australia",ABC News 
 https://abc-news-dmd-streams-1.akamaized.net/out/v1/701126012d044971b3fa89406a440133/index.m3u8
 
+#EXTINF:-1 tvg-name="ICI Montreal" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/40/ICI_Montreal.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="ICIMontreal.ca" group-title="Canada",ICI Montreal 
+https://amdici.akamaized.net/hls/live/873426/ICI-Live-Stream/master.m3u8
+
+#EXTINF:-1 tvg-name="NTV" tvg-logo="https://upload.wikimedia.org/wikipedia/en/b/bd/CJON-TV.PNG?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="NTV.ca" group-title="Canada",NTV 
+https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Gusto TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/168.png" tvg-id="GustoTV.ca" group-title="Canada",Gusto TV
+https://gusto-xumo.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Love Nature" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/056.png" tvg-id="LoveNature.ca" group-title="Canada",Love Nature 
+https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
+
+#EXTINF:-1 tvg-name="Nature Time" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/068.png" tvg-id="NatureTime.ca" group-title="Canada",Nature Time 
+https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg00090-blueantllc-lovenature-au-samsungau/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Wild TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/086.png" tvg-id="WildTV.ca" group-title="Canada",Wild TV 
+https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
+
+#EXTINF:-1 tvg-name="Ici Radio-Canada Tele" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/018.png" tvg-id="IciRadioCanadaTele.ca" group-title="Canada",Ici Radio-Canada Tele 
+https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
+
+#EXTINF:-1 tvg-name="TV5 Quebec Canada" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/085.png" tvg-id="TV5QuebecCanada.ca" group-title="Canada",TV5 Quebec Canada 
+http://192.99.186.30/stream/192/index.m3u8
+
+#EXTINF:-1 tvg-name="Savoir" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/97/Savoir_m%C3%A9dia_logo_3.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="Savoirmedia.ca" group-title="Canada",Savoir 
+https://hls.savoir.media/live/stream.m3u8
+
 #EXTINF:-1 tvg-name="6ter" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Logo_6ter_2016.svg/1280px-Logo_6ter_2016.svg.png?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="6ter.fr" group-title="France",6ter 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/6ter_fr/live.livx/playlist.m3u8
 
@@ -803,6 +806,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tfx/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-name="W9" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/W9_2018.svg/3840px-W9_2018.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="W9.fr" group-title="France",W9 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="M6" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Logo_M6_%282020%2C_fond_clair%29.svg/1280px-Logo_M6_%282020%2C_fond_clair%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="M6.fr" group-title="France",M6 
+http://99.27.51.147:8080/M6/index.m3u8
 
 #EXTINF:-1 tvg-name="L'Equipe" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/061.png" tvg-id="LEquipe.fr" group-title="France",L'Equipe 
 https://dq37unyetkpcz.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-m04j89j7k5gtp/LEquipe_FR.m3u8
@@ -857,6 +863,9 @@ http://41.205.93.154/BOOMERANG/index.m3u8
 
 #EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/007.png" tvg-id="Nickelodeon.fr" group-title="France",Nickelodeon 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Gulli" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Logo_Gulli_2023.svg/1280px-Logo_Gulli_2023.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Gulli.fr" group-title="France",Gulli 
+http://99.27.51.147:8080/Gulli/index.m3u8
 
 #EXTINF:-1 tvg-name="Rai 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/1280px-Rai_1_-_Logo_2016.svg.png?utm_source=ast.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Rai1.it" group-title="Italia",Rai 1 
 http://team-tv.co:81/rai1/index.m3u8
@@ -962,6 +971,9 @@ https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/master.m3u8
 
 #EXTINF:-1 tvg-name="Africanews" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/100.png" tvg-id="AfricanewsEnglish.fr" group-title="World",Africanews English 
 https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
+
+#EXTINF:-1 tvg-name="Africa 24 English" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/167.png" tvg-id="Africa24English.fr" group-title="World",Africa 24 English 
+https://edge20.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8
 
 #EXTINF:-1 tvg-name="Al Jazeera (Qatar)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/101.png" tvg-id="AlJazeera.qa" group-title="World",Al Jazeera 
 https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
