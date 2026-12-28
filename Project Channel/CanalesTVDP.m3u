@@ -42,6 +42,9 @@ https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/5d9c1ecd700
 #EXTINF:-1 tvg-name="Tastemade" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/064.png" tvg-id="Tastemade.br" group-title="Brasil",Tastemade 
 https://dfr80qz435crc.cloudfront.net/IJKL/Amagi/Tastemade/Tastemade_BR/Tastemade.m3u8
 
+#EXTINF:-1 tvg-name="Travel Food & Drinks" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/163.png" tvg-id="TravelFoodDrinks.br" group-title="Brasil",Travel Food & Drinks
+http://138.204.86.4:8080/TRAVELFOOD/index.m3u8
+
 #EXTINF:-1 tvg-name="Modo Viagem" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/113.png" tvg-id="ModoViagem.br" group-title="Brasil",Modo Viagem 
 http://dns.explouddev.com:80/992005733/61992005733/89182
 
@@ -56,6 +59,9 @@ https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8
 
 #EXTINF:-1 tvg-name="Receitas" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/133.png" tvg-id="Receitas.br" group-title="Brasil",Receitas 
 https://dfr80qz435crc.cloudfront.net/EFGH/Amagi/Globo/Receitas_Fast_BR/Receitas_Fast.m3u8
+
+#EXTINF:-1 tvg-name="Chef TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/162.png" tvg-id="ChefTV.br" group-title="Brasil",Chef TV
+http://138.204.86.4:8080/CHEF_TV/index.m3u8
 
 #EXTINF:-1 tvg-name="Sabor & Arte" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/137.png" tvg-id="SaboreArte.br" group-title="Brasil",Sabor & Arte 
 https://cdn-1.netplaygo.com.br/SABOR_E_ARTE/tracks-v1a1/mono.m3u8
@@ -105,6 +111,9 @@ https://cdn-1.netplaygo.com.br/HALLOANIME/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="DreamWorks Channel" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/031.png" tvg-id="DreamWorksChannelBrazil.us" group-title="Brasil",DreamWorks Channel 
 https://cdn-1.netplaygo.com.br/DREAMWORKS/tracks-v1a1/mono.m3u8
 
+#EXTINF:-1 tvg-name="Adult Swim" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/164.png" tvg-id="AdultSwim.br" group-title="Brasil",Adult Swim 
+http://179.0.44.23:22080/ADULT_SWIM/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Record" tvg-logo="https://upload.wikimedia.org/wikipedia/pt/1/10/Logotipo_da_Record.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Record.br" group-title="Brasil",Record 
 https://cdn.jmvstream.com/w/LVW-10842/LVW10842_513N26MDBL/chunklist.m3u8
 
@@ -120,7 +129,7 @@ http://170.83.16.50/REDE_TV/index.m3u8
 #EXTINF:-1 tvg-name="SBT" tvg-logo="https://thumb.wikimedia.org/wikipedia/pt/thumb/4/41/Logotipo_do_SBT.svg/1280px-Logotipo_do_SBT.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="SBTNacional.br" group-title="Brasil",SBT 
 https://6836041ea1117.streamlock.net/cverde/cverde/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Globo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="RedeGlobo.br" group-title="Brasil",Globo 
+#EXTINF:-1 tvg-name="TV Globo" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/1/1f/TV_Globo_logo_%28April_2025%29.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="RedeGlobo.br" group-title="Brasil",TV Globo 
 https://streamer.sattvacabo.com.br/GLOBO_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq
 
 #EXTINF:-1 tvg-name="BraziTV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/001.png" tvg-id="BraziTV.us" group-title="Brasil",BraziTV 
@@ -192,6 +201,9 @@ https://cdn-1.netplaygo.com.br/TNT_NOVELAS/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Globoplay Novelas" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/139.png" tvg-id="GloboplayNovelas.br" group-title="Brasil",Globoplay Novelas 
 http://79.127.238.228:14455/
 
+#EXTINF:-1 tvg-name="Novelíssima" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/165.png" tvg-id="Novelíssima.br" group-title="Brasil",Novelíssima 
+https://cis-no-tcl-roku-syndication.otteravision.com/cis/no/no.m3u8
+
 #EXTINF:-1 tvg-name="Hallo Dorama" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/127.png" tvg-id="HalloDorama.br" group-title="Brasil",Hallo Dorama 
 https://cdn-1.netplaygo.com.br/HALLODORAMA/tracks-v1a1/mono.m3u8
 
@@ -212,6 +224,9 @@ https://cdn-6.nxplay.com.br/TCM/index.m3u8
 
 #EXTINF:-1 tvg-name="AMC" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/119.png" tvg-id="AMC.br" group-title="Brasil",AMC 
 http://45.176.228.245:80/AMC/index.m3u8
+
+#EXTINF:-1 tvg-name="Pix TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/161.png" tvg-id="PixTV.br" group-title="Brasil",Pix TV
+http://138.204.86.4:8080/PIX_TV/index.m3u8
 
 #EXTINF:-1 tvg-name="usa network" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/123.png" tvg-id="usanetwork.br" group-title="Brasil",usa network 
 http://dns.explouddev.com:80/992005733/61992005733/717
@@ -301,7 +316,7 @@ https://cdn-6.nxplay.com.br/ESPN_5/index.m3u8
 https://cdn-6.nxplay.com.br/ESPN_6/index.m3u8
 
 #EXTINF:-1 tvg-name="Combate" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/107.png" tvg-id="Combate.br" group-title="Brasil",Combate 
-http://dns.explouddev.com:80/992005733/61992005733/238
+http://45.185.15.154:9080/stream/34/index.m3u8
 
 #EXTINF:-1 tvg-name="GP TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/111.png" tvg-id="GPTV.br" group-title="Brasil",GP TV 
 https://cdn-1.netplaygo.com.br/GPTV/tracks-v1a1/mono.m3u8
@@ -311,6 +326,9 @@ https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/7f1acf7c00b
 
 #EXTINF:-1 tvg-name="Fuel TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/120.png" tvg-id="FuelTV.br" group-title="Brasil",Fuel TV 
 https://cdn-1.netplaygo.com.br/FUEL_TV/tracks-v1a1/mono.m3u8
+
+#EXTINF:-1 tvg-name="Woohoo" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/159.png" tvg-id="Woohoo.br" group-title="Brasil",Woohoo 
+http://138.204.86.4:8080/WOOHOO/index.m3u8
 
 #EXTINF:-1 tvg-name="off" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/136.png" tvg-id="Off.br" group-title="Brasil",off 
 http://dns.explouddev.com/992005733/61992005733/252
@@ -335,6 +353,9 @@ https://cdn-aovivo-atualplay.nxtv.com.br/CNN_BRASIL/index.m3u8
 
 #EXTINF:-1 tvg-name="CNN Brasil Money" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/CNN_Brasil_2026_logo.svg/1280px-CNN_Brasil_2026_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNNBrasilMoney.br" group-title="Brasil",CNN Brasil Money 
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/050d362b39c14375a498bf75e6631d85/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Markket" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/160.png" tvg-id="Markket.br" group-title="Brasil",Markket
+http://138.204.86.4:8080/MARKKET/index.m3u8
 
 #EXTINF:-1 tvg-name="Canal Once" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/042.png" tvg-id="CanalOnce.mx" group-title="México",Canal Once
 https://vivo.canaloncelive.tv/secureoncedos/oncedigital/playlist.m3u8
@@ -518,6 +539,9 @@ https://streaming.onnethn.com/MTV/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Pasiones" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/140.png" tvg-id="Pasiones.us" group-title="LATAM",Pasiones 
 http://190.93.224.42/PASIONES/index.m3u8
+
+#EXTINF:-1 tvg-name="Cubavisión Internacional" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/166.png" tvg-id="CubavisionInternacional.cu" group-title="World",Cubavisión Internacional 
+http://90.183.52.46:4000/play/a04a/index.m3u8
 
 #EXTINF:-1 tvg-name="Telemundo" tvg-logo="https://www.pngmart.com/files/23/Telemundo-Logo-PNG-HD.png" tvg-id="Telemundo.us" group-title="LATAM",Telemundo 
 https://streaming.onnethn.com/TELEMUNDO/index.m3u8
