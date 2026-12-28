@@ -205,7 +205,7 @@ https://cdn-1.netplaygo.com.br/SONY_CHANNEL/tracks-v1a1/mono.m3u8
 https://cdn-1.netplaygo.com.br/SONY_MOVIES/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-name="Megapix" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/035.png" tvg-id="ESPN2.br" group-title="Brasil",Megapix 
-http://dns.explouddev.com:80/992005733/61992005733/692
+http://45.185.15.154:9080/stream/61/index.m3u8
 
 #EXTINF:-1 tvg-name="TCM" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TCM_Latam_logo.svg/1280px-TCM_Latam_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TCM.br" group-title="Brasil",TCM 
 https://cdn-6.nxplay.com.br/TCM/index.m3u8
