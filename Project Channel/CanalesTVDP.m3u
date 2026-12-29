@@ -541,7 +541,7 @@ https://streaming.onnethn.com/MTV/playlist.m3u8
 http://190.93.224.42/PASIONES/index.m3u8
 
 #EXTINF:-1 tvg-name="Cubavisión Internacional" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/166.png" tvg-id="CubavisionInternacional.cu" group-title="LATAM",Cubavisión Internacional 
-http://90.183.52.46:4000/play/a04a/index.m3u8
+https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:gppfydfzpSUn9Udy.stream/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Telemundo" tvg-logo="https://www.pngmart.com/files/23/Telemundo-Logo-PNG-HD.png" tvg-id="Telemundo.us" group-title="LATAM",Telemundo 
 https://streaming.onnethn.com/TELEMUNDO/index.m3u8
@@ -635,6 +635,9 @@ http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
 
 #EXTINF:-1 tvg-name="Food Network" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Food-network_color.svg/1280px-Food-network_color.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="FoodNetwork.us" group-title="USA",Food Network 
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
+
+#EXTINF:-1 tvg-name="Tastemade" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/064.png" tvg-id="Tastemade.us" group-title="USA",Tastemade 
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00047-tastemade-tastemadeinternationalenglish24i-ono/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Cooking Channel" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/076.png" tvg-id="CookingChannel.us" group-title="USA",Cooking Channel 
 http://23.237.104.106:8080/USA_COOKING/index.m3u8
@@ -984,6 +987,9 @@ https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
 #EXTINF:-1 tvg-name="TRT World (Turkey)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/131.png" tvg-id="TRTWorld.tr" group-title="World",TRT World 
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 
+#EXTINF:-1 tvg-name="Republic World TV (India)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Republic_TV.svg/3840px-Republic_TV.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="RepublicWorldTV.tr" group-title="World",Republic World TV 
+https://amg01218-amg01218c6-amgplt0915.playout.now3.amagi.tv/ts-ap-s1-n1\playlist/amg01218-amg01218c6-amgplt0915/playlist.m3u8
+
 #EXTINF:-1 tvg-name="NHK World Japan" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/NHK_World.svg/330px-NHK_World.svg.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" tvg-id="NHKWorldJapan.jp" group-title="World",NHK World Japan 
 https://media-tyo.hls.nhkworld.jp/hls/w/live/master.m3u8
 
@@ -995,6 +1001,9 @@ https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u
 
 #EXTINF:-1 tvg-name="CNA Originals (Singapore)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Channel_NewsAsia_logo_%28shape_only%29.svg/1280px-Channel_NewsAsia_logo_%28shape_only%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNAOriginals.sg" group-title="World",CNA Originals 
 https://amg01082-cna-amg01082c1-rlaxx-us-11304.playouts.now.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="CGTN News (China)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/CGTN_English.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="CGTNNews.cn" group-title="World",CGTN News 
+https://english-livebkali.cgtn.com/live/encgtn.m3u8
 
 #EXTINF:-1 tvg-name="CGTN Español (China)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e0/CGTN_English.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original" tvg-id="CGTNSpanish.cn" group-title="World",CGTN Español 
 https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8
