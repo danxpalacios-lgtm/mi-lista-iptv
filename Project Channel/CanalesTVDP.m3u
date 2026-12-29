@@ -987,14 +987,17 @@ https://edge20.vedge.infomaniak.com/livecast/ik:africa24english/manifest.m3u8
 #EXTINF:-1 tvg-name="Al Jazeera (Qatar)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/101.png" tvg-id="AlJazeera.qa" group-title="World",Al Jazeera 
 https://live-hls-web-aje-gcp.thehlive.com/AJE/index.m3u8
 
-#EXTINF:-1 tvg-name="HispanTV (Iran)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/169.png" tvg-id="HispanTV.mx" group-title="World",HispanTV 
+#EXTINF:-1 tvg-name="HispanTV (Iran)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/169.png" tvg-id="HispanTV.ir" group-title="World",HispanTV 
 https://live.presstv.co.uk/hls/hispantv.m3u8
 
-#EXTINF:-1 tvg-name="PressTV (Iran)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/170.png" tvg-id="PressTV.mx" group-title="World",PressTV 
+#EXTINF:-1 tvg-name="PressTV (Iran)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/170.png" tvg-id="PressTV.ir" group-title="World",PressTV 
 https://live.presstv.co.uk/hls/presstv.m3u8
 
 #EXTINF:-1 tvg-name="TRT World (Turkey)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/131.png" tvg-id="TRTWorld.tr" group-title="World",TRT World 
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
+
+#EXTINF:-1 tvg-name="TVP World (Poland)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/173.png" tvg-id="TVPWorld.pl" group-title="World",TVP World 
+https://dash2.antik.sk/live/test_tvp_world/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Republic World TV (India)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Republic_TV.svg/3840px-Republic_TV.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="RepublicWorldTV.tr" group-title="World",Republic World TV 
 https://amg01218-amg01218c6-amgplt0915.playout.now3.amagi.tv/ts-ap-s1-n1\playlist/amg01218-amg01218c6-amgplt0915/playlist.m3u8
@@ -1026,7 +1029,7 @@ https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 #EXTINF:-1 tvg-name="DocuBox (The Netherlands)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/157.png" tvg-id="DocuBox.nl" group-title="World",DocuBox 
 https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
 
-#EXTINF:-1 tvg-name="iFilm (Iran)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/171.png" tvg-id="PressTV.mx" group-title="World",iFilm 
+#EXTINF:-1 tvg-name="iFilm (Iran)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/171.png" tvg-id="iFilmEnglish.ir" group-title="World",iFilm 
 https://live.presstv.co.uk/hls/ifilmen.m3u8
 
 #EXTINF:-1 tvg-name="INWILD (The Netherlands)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/063.png" tvg-id="INWILD.nl" group-title="World",INWILD 
