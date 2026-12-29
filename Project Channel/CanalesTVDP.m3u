@@ -441,6 +441,12 @@ https://jmp2.uk/plu-6320d2755e54db000783fd87.m3u8
 #EXTINF:-1 tvg-name="Claro Sports 2" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/072.png" tvg-id="ClaroSports2.mx" group-title="LATAM",Claro Sports 2 
 http://45.171.64.30:6060/play/a00w/index.m3u8
 
+#EXTINF:-1 tvg-name="FIFA+" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/083.png" tvg-id="FIFAplusLatinAmerica.uk" group-title="LATAM",FIFA+ 
+https://6c849fb3.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctbXhfRklGQVBsdXNTcGFuaXNoLTFfSExT/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Plazi TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/176.png" tvg-id="PlaziTV.us" group-title="LATAM",Plazi TV 
+https://mdstrm.com/live-stream-playlist/629a63ae8df27c082901f78b.m3u8
+
 #EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/007.png" tvg-id="NickelodeonLatinAmerica.us" group-title="LATAM",Nickelodeon 
 http://190.93.224.42/NICK/index.m3u8
 
@@ -501,6 +507,15 @@ https://streaming.onnethn.com/FILM_ARTS/playlist.m3u8
 #EXTINF:-1 tvg-name="AMC" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/119.png" tvg-id="AMCLatinAmerica.us" group-title="LATAM",AMC 
 https://streaming.onnethn.com/AMC/playlist.m3u8
 
+#EXTINF:-1 tvg-name="AMC Series" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/119.png" tvg-id="AMCSeriesLatinAmerica.us" group-title="LATAM",AMC Series 
+http://45.171.64.30:6060/play/a005/index.m3u8
+
+#EXTINF:-1 tvg-name="Europa Europa" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/80/EUROPAEUROPALOGO2016.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="EuropaEuropa.ar" group-title="LATAM",Europa Europa 
+https://streaming.onnethn.com/EUROPA/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Cine Latino" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/174.png" tvg-id="CineLatino.mx" group-title="LATAM",Cine Latino 
+https://streaming.onnethn.com/CINE_LATINO/playlist.m3u8
+
 #EXTINF:-1 tvg-name="AXN" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/034.png" tvg-id="AXNLatinAmerica.us" group-title="LATAM",AXN 
 http://190.93.224.42/AXN/index.m3u8
 
@@ -534,17 +549,20 @@ https://streaming.onnethn.com/UNIVERSAL_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="Universal Cimema" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/003.png" tvg-id="UniversalCimemalLatinAmerica.us" group-title="LATAM",Universal Cimema 
 http://45.167.1.138:8000/play/a06m
 
+#EXTINF:-1 tvg-name="TNT Series" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/033.png" tvg-id="CNNenEspanol.us" group-title="LATAM",TNT Series 
+https://streaming.onnethn.com/TNT_SERIES/index.m3u8
+
 #EXTINF:-1 tvg-name="TMC" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/TCM_Latam_logo.svg/1280px-TCM_Latam_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TMC.us" group-title="LATAM",TMC 
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 
 #EXTINF:-1 tvg-name="MTV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/010.png" tvg-id="MTVLatinoAmerica.us" group-title="LATAM",MTV 
 https://streaming.onnethn.com/MTV/playlist.m3u8
 
+#EXTINF:-1 tvg-name="El Gourmet" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/El_Gourmet_logo.svg/1280px-El_Gourmet_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ElGourmet.ar" group-title="LATAM",El Gourmet
+https://streaming.onnethn.com/EL_GOURMET/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Pasiones" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/140.png" tvg-id="Pasiones.us" group-title="LATAM",Pasiones 
 http://190.93.224.42/PASIONES/index.m3u8
-
-#EXTINF:-1 tvg-name="Cubavisión Internacional" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/166.png" tvg-id="CubavisionInternacional.cu" group-title="LATAM",Cubavisión Internacional 
-http://90.183.52.46:4000/play/a04a/index.m3u8
 
 #EXTINF:-1 tvg-name="Telemundo" tvg-logo="https://www.pngmart.com/files/23/Telemundo-Logo-PNG-HD.png" tvg-id="Telemundo.us" group-title="LATAM",Telemundo 
 https://streaming.onnethn.com/TELEMUNDO/index.m3u8
@@ -578,6 +596,12 @@ https://streaming.rtvc.gov.co/TV_Senal_Colombia_live/smil:live.smil/playlist.m3u
 
 #EXTINF:-1 tvg-name="teleSUR (Venezuela)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/TeleSUR_logo_%28textless%29.svg/1920px-TeleSUR_logo_%28textless%29.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Telesur.ve" group-title="LATAM",teleSUR 
 https://mblesmain01.telesur.ultrabase.net/mbliveMain/hd/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Cubavisión Internacional" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/166.png" tvg-id="CubavisionInternacional.cu" group-title="LATAM",Cubavisión Internacional 
+http://90.183.52.46:4000/play/a04a/index.m3u8
+
+#EXTINF:-1 tvg-name="CNN Español" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/175.png" tvg-id="CNNenEspanol.us" group-title="LATAM",CNN Español 
+https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8
 
 #EXTINF:-1 tvg-name="TUDN" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/TUDN_Logo.svg/3840px-TUDN_Logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TUDN.us" group-title="LATAM",TUDN (VPN US) 
 https://streaming-live-fcdn.api.prd.univisionnow.com/tudn/tudn.isml/hls/tudn.m3u8
@@ -669,6 +693,9 @@ https://ef79b15c8c7c46c7a9de9d33001dbd07.mediatailor.us-west-2.amazonaws.com/v1/
 #EXTINF:-1 tvg-name="CNN Originals" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/CNN_Logo_%282014%29.svg/1280px-CNN_Logo_%282014%29.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNNOriginals.us" group-title="USA",CNN Originals 
 https://amg01918-cnnus-amg01918c2-vizio-us-9192.playouts.now.amagi.tv/playlist/amg01918-cnnus-cnnoriginals-vizious/playlist.m3u8
 
+#EXTINF:-1 tvg-name="Bloomberg Originals" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/186.png" tvg-id="BloombergOriginals.us" group-title="USA",Bloomberg Originals 
+https://bloomberg.com/media-manifest/streams/qt.m3u8
+
 #EXTINF:-1 tvg-name="Crunchyroll" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/08/Crunchyroll_Logo.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="Crunchyroll.us" group-title="USA",Crunchyroll 
 https://jmp2.uk/plu-65652f7fc0fc88000883537a.m3u8
 
@@ -693,6 +720,9 @@ http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
 #EXTINF:-1 tvg-name="DMAX" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/096.png" tvg-id="DMAX.us" group-title="USA",DMAX 
 http://85.237.89.70:9590/uk-s/Dmax/index.m3u8
 
+#EXTINF:-1 tvg-name="AMC Thrillers" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/119.png" tvg-id="AMCThrillers.us" group-title="USA",AMC Thrillers 
+https://amc-rushbyamc-1-us.vizio.wurl.tv/playlist.m3u8
+
 #EXTINF:-1 tvg-name="E!" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/016.png" tvg-id="E.us" group-title="USA",E! 
 http://23.237.104.106:8080/USA_E/index.m3u8
 
@@ -704,6 +734,9 @@ http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 
 #EXTINF:-1 tvg-name="Showtime Family Zone" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/149.png" tvg-id="ShowtimeFamilyZone.us" group-title="USA",Showtime Family Zone 
 http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
+
+#EXTINF:-1 tvg-name="FOX" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/144.png" tvg-id="FOX.us" group-title="USA",FOX 
+https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wnyw-lgus/playlist.m3u8
 
 #EXTINF:-1 tvg-name="FX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/FX_Logo_2023.svg/3840px-FX_Logo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="FX.us" group-title="USA",FX 
 http://23.237.104.27:8080/USA_FX/index.m3u8
@@ -743,6 +776,12 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-name="BBC Two" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/081.png" tvg-id="BBCTwo.uk" group-title="UK",BBC Two 
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="BBC Three" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/188.png" tvg-id="BBCThree.uk" group-title="UK",BBC Three 
+http://85.237.89.70:9590/uk-s/BBC-Three-HD/index.m3u8
+
+#EXTINF:-1 tvg-name="BBC Four" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/187.png" tvg-id="BBCFour.uk" group-title="UK",BBC Four 
+http://85.237.89.70:9590/uk-s/BBC-Four-HD/index.m3u8
 
 #EXTINF:-1 tvg-name="BBC Earth" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/082.png" tvg-id="BBCEarth.uk" group-title="UK",BBC Earth 
 https://amg00793-amg00793c6-vizio-us-2670.playouts.now.amagi.tv/playlist/amg00793-bbcstudios-bbcearthaall-vizious/playlist.m3u8
@@ -795,6 +834,9 @@ https://amg00090-blueantllc-lovenature-au-samsungau-wggcn.amagi.tv/playlist/amg0
 #EXTINF:-1 tvg-name="Wild TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/086.png" tvg-id="WildTV.ca" group-title="Canada",Wild TV 
 https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/476.m3u8
 
+#EXTINF:-1 tvg-name="Planète+" tvg-logo="https://thumb.wikimedia.org/wikipedia/fr/thumb/c/cd/PlanetePlus_2011.svg/1280px-PlanetePlus_2011.svg.png?utm_source=fr.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Planeteplus.ca" group-title="Canada",Planète+ 
+https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=902110
+
 #EXTINF:-1 tvg-name="Ici Radio-Canada Tele" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/018.png" tvg-id="IciRadioCanadaTele.ca" group-title="Canada",Ici Radio-Canada Tele 
 https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
 
@@ -834,6 +876,33 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/ushuaia/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="Science & Vie" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/089.png" tvg-id="ScienceVieTV.fr" group-title="France",Science & Vie 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/science_et_vie/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-name="RMC Découvert" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/184.png" tvg-id="RMCDecouvert.fr" group-title="France",RMC Découvert 
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/rmc_decouverte/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="RMC Life" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/184.png" tvg-id="RMCLife.fr" group-title="France",RMC Life 
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/cherie_25/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Crime District" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/183.png" tvg-id="CrimeDistrict.fr" group-title="France",Crime District 
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/crime_district/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Arte" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/179.png" tvg-id="arte.fr" group-title="France",Arte 
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/arte_fr/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="TMC" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/180.png" tvg-id="TMC.fr" group-title="France",TMC 
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tmc_fr/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="TF1" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/181.png" tvg-id="TF1.fr" group-title="France",TF1 
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="TF1 Series Films" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/181.png" tvg-id="TF1.fr" group-title="France",TF1 Series Films 
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/tf1_series_films/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="T18" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/182.png" tvg-id="T18.fr" group-title="France",T18 
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/t18/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Comedy Central" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/104.png" tvg-id="ComedyCentral.fr" group-title="France",Comedy Central 
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/comedy_central/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-name="France 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/3/33/France_2_logo.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=original" tvg-id="France2.fr" group-title="France",France 2 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_2/live.livx/playlist.m3u8
 
@@ -849,6 +918,9 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_5/live.livx/playlist.m3u
 #EXTINF:-1 tvg-name="Histoire TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/090.png" tvg-id="HistoireTV.fr" group-title="France",Histoire TV 
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/histoire/live.livx/playlist.m3u8
 
+#EXTINF:-1 tvg-name="Toute l'Histoire" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/185.png" tvg-id="ToutelHistoire.fr" group-title="France",Toute l'Histoire 
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/toute_lhistoire/live.livx/playlist.m3u8
+
 #EXTINF:-1 tvg-name="TV5 Monde Europe" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/091.png" tvg-id="TV5MondeEurope.fr" group-title="France",TV5 Monde Europe 
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/TV5/default/index.m3u8
 
@@ -860,6 +932,9 @@ https://ott.tv5monde.com/Content/HLS/Live/channel(info)/variant.m3u8
 
 #EXTINF:-1 tvg-name="France 24" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/092.png" tvg-id="France24.fr" group-title="France",France 24 
 https://freem3u.xyz/api/live/play.m3u8?vid=10007
+
+#EXTINF:-1 tvg-name="BFMTV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Logo_BFMTV_2019.svg/250px-Logo_BFMTV_2019.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="BFMTV.fr" group-title="France",BFMTV 
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bfm_tv/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Euronews French" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/073.png" tvg-id="EuronewsFrench.fr" group-title="France",Euronews French 
 https://2f6c5bf4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmxheHhUVi1ldV9FdXJvbmV3c0ZyYW5jYWlzX0hMUw/playlist.m3u8
@@ -905,6 +980,12 @@ https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 
 #EXTINF:-1 tvg-name="Italia 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Italia_1_logo.svg/1280px-Italia_1_logo.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Italia1.it" group-title="Italia",Italia 1 
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/italia_1/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="La 7" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/LA7_-_Logo_2011.svg/1280px-LA7_-_Logo_2011.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="La7.it" group-title="Italia",La 7 
+https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/la_7/live.livx/playlist.m3u8
+
+#EXTINF:-1 tvg-name="La 7 Cinema" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/LA7_Cinema.svg/1280px-LA7_Cinema.svg.png?utm_source=it.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="La7Cinema.it" group-title="Italia",La 7 Cinema 
+http://102.129.186.182:81/la7d/index.m3u8
 
 #EXTINF:-1 tvg-name="7 Gold" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/7gold_tv_logo.svg/960px-7gold_tv_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="7Gold.it" group-title="Italia",7 Gold 
 https://streamcdnr6-dddfac816632463dac50b21109dc1bb3.msvdn.net/live/S58803518/OOZape6Nxp4H/playlist.m3u8
@@ -993,6 +1074,9 @@ https://live.presstv.co.uk/hls/hispantv.m3u8
 #EXTINF:-1 tvg-name="PressTV (Iran)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/170.png" tvg-id="PressTV.ir" group-title="World",PressTV 
 https://live.presstv.co.uk/hls/presstv.m3u8
 
+#EXTINF:-1 tvg-name="i24News (Israel)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/177.png" tvg-id="i24NEWSEnglishWorld.il" group-title="World",i24News 
+https://i24newsenglish-cdn.encoders.immergo.tv/master.m3u8
+
 #EXTINF:-1 tvg-name="TRT World (Turkey)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/131.png" tvg-id="TRTWorld.tr" group-title="World",TRT World 
 https://tv-trtworld.medya.trt.com.tr/master.m3u8
 
@@ -1028,6 +1112,9 @@ https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da6
 
 #EXTINF:-1 tvg-name="DocuBox (The Netherlands)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/157.png" tvg-id="DocuBox.nl" group-title="World",DocuBox 
 https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Wedotv Big Stories (Suisse)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/178.png" tvg-id="wedotvBigStories.ch" group-title="World",Wedotv Big Stories 
+https://a-cdn.klowdtv.com/live3/bigstories_720p/playlist.m3u8
 
 #EXTINF:-1 tvg-name="iFilm (Iran)" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/171.png" tvg-id="iFilmEnglish.ir" group-title="World",iFilm 
 https://live.presstv.co.uk/hls/ifilmen.m3u8
