@@ -541,7 +541,7 @@ https://streaming.onnethn.com/MTV/playlist.m3u8
 http://190.93.224.42/PASIONES/index.m3u8
 
 #EXTINF:-1 tvg-name="Cubavisión Internacional" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/166.png" tvg-id="CubavisionInternacional.cu" group-title="LATAM",Cubavisión Internacional 
-https://cdn.teveo.cu/live/video/A36pWmuWvZBQskuZ/ngrp:gppfydfzpSUn9Udy.stream/playlist.m3u8
+http://90.183.52.46:4000/play/a04a/index.m3u8
 
 #EXTINF:-1 tvg-name="Telemundo" tvg-logo="https://www.pngmart.com/files/23/Telemundo-Logo-PNG-HD.png" tvg-id="Telemundo.us" group-title="LATAM",Telemundo 
 https://streaming.onnethn.com/TELEMUNDO/index.m3u8
