@@ -648,6 +648,9 @@ https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
 #EXTINF:-1 tvg-name="Squirrel 2" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/172.png" tvg-id="Squirrel2.es" group-title="España",Squirrel 2 
 https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 
+#EXTINF:-1 tvg-name="Bom Cine" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/190.png" tvg-id="Bom Cine.es" group-title="España",Bom Cine 
+https://squirrel.cdn.plenitas.pro/bomcine/hls/master.m3u8
+
 #EXTINF:-1 tvg-name="Euronews Spanish" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/073.png" tvg-id="EuronewsSpanish.fr" group-title="España",Euronews Spanish 
 https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
 
