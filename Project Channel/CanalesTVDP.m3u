@@ -342,6 +342,9 @@ https://cnl-cl.otteravision.com/cnl/cl_h265/cl_h265.m3u8
 #EXTINF:-1 tvg-name="TV BRICS" tvg-logo="https://play-lh.googleusercontent.com/cMUr9G8SorxXKcqOg3Sse4uzSPGHj2zMNZsw__RBN6L-JYfX927HdW7VDBM6MSkzS5DxYc1CVac9oz8OaXThe9A=w240-h480-rw" tvg-id="TVBRICSPortuguese.br" group-title="Brasil",TV BRICS 
 https://porbrics.mediacdn.ru/cdn/brics/portuguese/playlist.m3u8
 
+#EXTINF:-1 tvg-name="Canal gov" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/189.png" tvg-id="Canalgov.br" group-title="Brasil",Canal gov 
+https://canalgov-stream.ebc.com.br/index.m3u8
+
 #EXTINF:-1 tvg-name="Band News" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/108.png" tvg-id="BandNews.br" group-title="Brasil",Band News 
 https://cdn-5.nxplay.com.br/BAND_NEWS/tracks-v1a1/mono.ts.m3u8
 
