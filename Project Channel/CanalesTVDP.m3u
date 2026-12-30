@@ -618,6 +618,12 @@ http://138.59.177.78:9999/play/a08q/index.m3u8
 #EXTINF:-1 tvg-name="Real Madrid TV" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Real_emblem_6.png/250px-Real_emblem_6.png?utm_source=es.wikipedia.org&utm_campaign=parser&utm_content=thumbnail" tvg-id="RealMadridTV.es" group-title="España",Real Madrid TV 
 http://90.163.85.113:8093/stream/26/index.m3u8
 
+#EXTINF:-1 tvg-name="DMAX" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/096.png" tvg-id="DMAX.es" group-title="España",DMAX 
+http://90.163.85.113:8093/stream/51/index.m3u8
+
+#EXTINF:-1 tvg-name="rne" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Logo_RNE.svg/3840px-Logo_RNE.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="rne.es" group-title="España",rne 
+https://ztnr.rtve.es/ztnr/6982891.m3u8
+
 #EXTINF:-1 tvg-name="Star TVE" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Star_TVE_2026.svg/1280px-Star_TVE_2026.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TVEStar.es" group-title="España",Star TVE 
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
 
@@ -629,6 +635,15 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=15619
 
 #EXTINF:-1 tvg-name="La 2" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/La_2_2026.svg/960px-La_2_2026.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="La2.es" group-title="España",La 2 
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618
+
+#EXTINF:-1 tvg-name="Clan" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Clan_2026.svg/1280px-Clan_2026.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Clan.es" group-title="España",Clan 
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15620
+
+#EXTINF:-1 tvg-name="Squirrel" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/189.png" tvg-id="Squirrel.es" group-title="España",Squirrel 
+https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
+
+#EXTINF:-1 tvg-name="Squirrel 2" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/189.png" tvg-id="Squirrel2.es" group-title="España",Squirrel 2 
+https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 
 #EXTINF:-1 tvg-name="Euronews Spanish" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/073.png" tvg-id="EuronewsSpanish.fr" group-title="España",Euronews Spanish 
 https://cdn-euronews.akamaized.net/live/eds/euronews-es/25053/index.m3u8
@@ -644,6 +659,9 @@ https://cdnapisec.kaltura.com/p/2346171/sp/234617100/playManifest/entryId/1_vfib
 
 #EXTINF:-1 tvg-name="TV3 CAT" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/075.png" tvg-id="TV3CAT.es" group-title="España",TV3 CAT 
 https://directes3-tv-int.3catdirectes.cat/live-content/tvi-hls/master.m3u8
+
+#EXTINF:-1 tvg-name="3CAT Info" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/075.png" tvg-id="3CATInfo.es" group-title="España",3CAT Info 
+https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8
 
 #EXTINF:-1 tvg-name="Galicia TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/014.png" tvg-id="GaliciaTVEuropa.es" group-title="España",Galicia TV 
 https://crtvg-europa.flumotion.cloud/playlist.m3u8
