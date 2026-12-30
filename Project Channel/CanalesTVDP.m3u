@@ -271,7 +271,7 @@ http://138.204.86.4:8080/MUSIC_BOX_HD/index.m3u8
 https://cdn-1.netplaygo.com.br/HALLOMUSIC/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-name="XSports" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/036.png" tvg-id="Xsports.br" group-title="Brasil",XSports 
-http://186.219.52.187/zoomoo/index.m3u8
+https://cdn-1.netplaygo.com.br/XSPORTS/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-name="N Sports" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/112.png" tvg-id="N sports.br" group-title="Brasil",N Sports 
 https://cdn-1.netplaygo.com.br/NSPORTS/tracks-v1a1/mono.m3u8
@@ -286,28 +286,28 @@ https://amg01391-amg01391c10-tcl-br-9630.playouts.now.amagi.tv/playlist.m3u8
 https://amg00716-globo-amg00716c1-tcl-br-9495.playouts.now.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Band Sports" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/037.png" tvg-id="BandSports.br" group-title="Brasil",Band Sports 
-http://131.196.103.111:8089/BANDSPORTS/index.m3u8
+http://45.185.15.154:9080/stream/46/index.m3u8
 
 #EXTINF:-1 tvg-name="SporTV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/039.png" tvg-id="SporTV.br" group-title="Brasil",SporTV 
-https://manotv.s.gy/Sp1/index.m3u8
+http://45.185.15.154:9080/stream/15/index.m3u8
 
 #EXTINF:-1 tvg-name="SporTV 2" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/039.png" tvg-id="SporTV2.br" group-title="Brasil",SporTV2 
-https://manotv.s.gy/Sp2/index.m3u8
+http://45.185.15.154:9080/stream/14/index.m3u8
 
 #EXTINF:-1 tvg-name="SporTV 3" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/039.png" tvg-id="SporTV3.br" group-title="Brasil",SporTV3 
-https://manotv.s.gy/Sp3/index.m3u8
+http://45.185.15.154:9080/stream/31/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/ESPN_E_icon.svg/1280px-ESPN_E_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ESPN.br" group-title="Brasil",ESPN 
-http://138.204.86.4:8080/ESPN_HD/index.m3u8
+https://cdn-6.nxplay.com.br/ESPN/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN 2" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/ESPN_E_icon.svg/1280px-ESPN_E_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ESPN2.br" group-title="Brasil",ESPN 2 
-http://138.204.86.4:8080/ESPN2_HD/index.m3u8
+https://cdn-6.nxplay.com.br/ESPN_2/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN 3" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/ESPN_E_icon.svg/1280px-ESPN_E_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ESPN3.br" group-title="Brasil",ESPN 3 
-https://cdn-1.netplaygo.com.br/ESPN_3/tracks-v1a1/mono.m3u8
+https://cdn-6.nxplay.com.br/ESPN_3/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN 4" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/ESPN_E_icon.svg/1280px-ESPN_E_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ESPN4.br" group-title="Brasil",ESPN 4 
-http://138.204.86.4:8080/ESPN4_HD/index.m3u8
+https://cdn-6.nxplay.com.br/ESPN_4/index.m3u8
 
 #EXTINF:-1 tvg-name="ESPN 5" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/ESPN_E_icon.svg/1280px-ESPN_E_icon.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="ESPN5.br" group-title="Brasil",ESPN 5 
 https://cdn-6.nxplay.com.br/ESPN_5/index.m3u8
