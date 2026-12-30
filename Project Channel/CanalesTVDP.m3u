@@ -627,10 +627,13 @@ http://90.163.85.113:8093/stream/51/index.m3u8
 #EXTINF:-1 tvg-name="rne" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Logo_RNE.svg/3840px-Logo_RNE.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="rne.es" group-title="España",rne 
 https://ztnr.rtve.es/ztnr/6982891.m3u8
 
-#EXTINF:-1 tvg-name="Star TVE" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Star_TVE_2026.svg/1280px-Star_TVE_2026.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TVEStar.es" group-title="España",Star TVE 
+#EXTINF:-1 tvg-name="tdp" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/TDP_2026.svg/3840px-TDP_2026.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="tdp.es" group-title="España",tdp 
+https://stream.ads.ottera.tv/playlist.m3u8?network_id=15601
+
+#EXTINF:-1 tvg-name="Star" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Star_TVE_2026.svg/1280px-Star_TVE_2026.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TVEStar.es" group-title="España",Star 
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/star_main_dvr_1080.m3u8
 
-#EXTINF:-1 tvg-name="TVE" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/TVE_Internacional_2026.svg/1280px-TVE_Internacional_2026.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TVEInternacionalAmerica.es" group-title="España",TVE 
+#EXTINF:-1 tvg-name="tve" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/TVE_Internacional_2026.svg/1280px-TVE_Internacional_2026.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="TVEInternacionalAmerica.es" group-title="España",tve 
 https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8
 
 #EXTINF:-1 tvg-name="La 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/La_1_2026.svg/1280px-La_1_2026.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="La1.es" group-title="España",La 1 
