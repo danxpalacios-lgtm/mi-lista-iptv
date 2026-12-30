@@ -352,7 +352,7 @@ https://cdn-5.nxplay.com.br/BAND_NEWS/tracks-v1a1/mono.ts.m3u8
 https://ssai2-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/21fdb6dd7491406bba86497a24390a25/playlist.m3u8
 
 #EXTINF:-1 tvg-name="CNN Brasil" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/CNN_Brasil_2026_logo.svg/1280px-CNN_Brasil_2026_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNNBrasil.br" group-title="Brasil",CNN Brasil 
-https://cdn-aovivo-atualplay.nxtv.com.br/CNN_BRASIL/index.m3u8
+https://cdn-1.netplaygo.com.br/CNN_BRASIL/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-name="CNN Brasil Money" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/CNN_Brasil_2026_logo.svg/1280px-CNN_Brasil_2026_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="CNNBrasilMoney.br" group-title="Brasil",CNN Brasil Money 
 https://ssai-ads.api.leiniao.com/global-adinsertion-api/hls/live/v2/050d362b39c14375a498bf75e6631d85/playlist.m3u8
