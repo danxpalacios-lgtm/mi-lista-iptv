@@ -639,10 +639,10 @@ https://stream.ads.ottera.tv/playlist.m3u8?network_id=15618
 #EXTINF:-1 tvg-name="Clan" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Clan_2026.svg/1280px-Clan_2026.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Clan.es" group-title="España",Clan 
 https://stream.ads.ottera.tv/playlist.m3u8?network_id=15620
 
-#EXTINF:-1 tvg-name="Squirrel" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/189.png" tvg-id="Squirrel.es" group-title="España",Squirrel 
+#EXTINF:-1 tvg-name="Squirrel" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/172.png" tvg-id="Squirrel.es" group-title="España",Squirrel 
 https://squirrel.cdn.plenitas.pro/squirrel-es/hls/master.m3u8
 
-#EXTINF:-1 tvg-name="Squirrel 2" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/189.png" tvg-id="Squirrel2.es" group-title="España",Squirrel 2 
+#EXTINF:-1 tvg-name="Squirrel 2" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/172.png" tvg-id="Squirrel2.es" group-title="España",Squirrel 2 
 https://squirrel.cdn.plenitas.pro/squirreldos/hls/master.m3u8
 
 #EXTINF:-1 tvg-name="Euronews Spanish" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/073.png" tvg-id="EuronewsSpanish.fr" group-title="España",Euronews Spanish 
