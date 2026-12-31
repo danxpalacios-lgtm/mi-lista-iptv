@@ -745,7 +745,7 @@ http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
 https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8
 
 #EXTINF:-1 tvg-name="Crime + Investigation" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/152.png" tvg-id="CrimeInvestigation.us" group-title="USA",Crime + Investigation 
-http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
+http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
 
 #EXTINF:-1 tvg-name="VICE TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/155.png" tvg-id="VICETV.us" group-title="USA",VICE TV 
 http://23.237.104.106:8080/USA_VICETV/index.m3u8
@@ -773,9 +773,6 @@ http://23.237.104.106:8080/USA_PARAMOUNT_NETWORK/index.m3u8
 
 #EXTINF:-1 tvg-name="Showtime Family Zone" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/149.png" tvg-id="ShowtimeFamilyZone.us" group-title="USA",Showtime Family Zone 
 http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
-
-#EXTINF:-1 tvg-name="FOX" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/144.png" tvg-id="FOX.us" group-title="USA",FOX 
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wnyw-lgus/playlist.m3u8
 
 #EXTINF:-1 tvg-name="FX" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/FX_Logo_2023.svg/3840px-FX_Logo_2023.svg.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="FX.us" group-title="USA",FX 
 http://23.237.104.27:8080/USA_FX/index.m3u8
