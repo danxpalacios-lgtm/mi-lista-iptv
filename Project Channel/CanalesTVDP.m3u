@@ -139,7 +139,7 @@ https://live.cbtvnow.com/hls/stream.m3u8
 http://45.185.15.154:9080/stream/28/index.m3u8
 
 #EXTINF:-1 tvg-name="Tele Cine Action" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/065.png" tvg-id="TelecineAction.br" group-title="Brasil",Tele Cine Action 
-http://46.151.196.223:14326
+http://dns.explouddev.com/live/292330036/5179425/615.m3u8
 
 #EXTINF:-1 tvg-name="Tele Cine Cult" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/065.png" tvg-id="TelecineCult.br" group-title="Brasil",Tele Cine Cult 
 http://45.185.15.154:9080/stream/64/index.m3u8
