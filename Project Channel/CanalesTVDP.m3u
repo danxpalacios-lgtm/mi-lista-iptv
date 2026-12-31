@@ -78,6 +78,9 @@ http://170.83.16.50/LIFETIME/index.m3u8
 #EXTINF:-1 tvg-name="GNT" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/115.png" tvg-id="GNT.br" group-title="Brasil",GNT 
 http://79.127.238.228:14402
 
+#EXTINF:-1 tvg-name="Multishow" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/200.png" tvg-id="Multishow.br" group-title="Brasil",Multishow 
+http://dns.explouddev.com/live/292330036/5179425/377241.m3u8
+
 #EXTINF:-1 tvg-name="Turbo" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/109.png" tvg-id="Turbo.br" group-title="Brasil",Turbo 
 https://cdn-1.netplaygo.com.br/DISCOVERY_TURBO/tracks-v1a1/mono.m3u8
 
