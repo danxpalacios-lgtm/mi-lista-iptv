@@ -570,6 +570,12 @@ https://streaming.onnethn.com/EL_GOURMET/playlist.m3u8
 #EXTINF:-1 tvg-name="Pasiones" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/140.png" tvg-id="Pasiones.us" group-title="LATAM",Pasiones 
 http://190.93.224.42/PASIONES/index.m3u8
 
+#EXTINF:-1 tvg-name="kanal D Drama" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/191.png" tvg-id="KanalDDrama.tr" group-title="LATAM",kanal D Drama 
+http://190.93.224.42/KANAL-D-DRAMA/index.m3u8
+
+#EXTINF:-1 tvg-name="Todo Novelas" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/192.png" tvg-id="TodoNovelas.es" group-title="LATAM",Todo Novelas 
+https://dtsszjrztq9ti.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yshah5p4v45g1/ToDoNovelas_ES.m3u8
+
 #EXTINF:-1 tvg-name="Telemundo" tvg-logo="https://www.pngmart.com/files/23/Telemundo-Logo-PNG-HD.png" tvg-id="Telemundo.us" group-title="LATAM",Telemundo 
 https://streaming.onnethn.com/TELEMUNDO/index.m3u8
 
@@ -675,8 +681,11 @@ https://directes3-tv-int.3catdirectes.cat/live-content/tvi-hls/master.m3u8
 #EXTINF:-1 tvg-name="3CAT Info" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/075.png" tvg-id="3CATInfo.es" group-title="España",3CAT Info 
 https://directes-tv-int.3catdirectes.cat/live-content/canal324-hls/master.m3u8
 
-#EXTINF:-1 tvg-name="Galicia TV" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/014.png" tvg-id="GaliciaTVEuropa.es" group-title="España",Galicia TV 
+#EXTINF:-1 tvg-name="TV Galicia" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/014.png" tvg-id="GaliciaTVEuropa.es" group-title="España",TV Galicia 
 https://crtvg-europa.flumotion.cloud/playlist.m3u8
+
+#EXTINF:-1 tvg-name="TV Galicia 2" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/014.png" tvg-id="GaliciaTVEuropa2.es" group-title="España",TV Galicia 2 
+https://crtvg-tvg2.flumotion.cloud/playlist.m3u8
 
 #EXTINF:-1 tvg-name="NBC" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/015.png" tvg-id="NBC.us" group-title="USA",NBC 
 http://170.254.17.2:80/NBC/index.m3u8
@@ -980,6 +989,12 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon/live.livx/playlist.
 
 #EXTINF:-1 tvg-name="Gulli" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Logo_Gulli_2023.svg/1280px-Logo_Gulli_2023.svg.png?utm_source=es.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Gulli.fr" group-title="France",Gulli 
 http://99.27.51.147:8080/Gulli/index.m3u8
+
+#EXTINF:-1 tvg-name="Super!" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/144.png" tvg-id="Super.it" group-title="Italia",Super! 
+https://495c5a85d9074f29acffeaea9e0215eb.msvdn.net/super/super_main/super_main_hbbtv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Sportitalia" tvg-logo="https://raw.githubusercontent.com/danxpalacios-lgtm/mi-lista-iptv/refs/heads/main/Project%20Channel/Logos/193.png" tvg-id="Sportitalia.it" group-title="Italia",Sportitalia 
+https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8
 
 #EXTINF:-1 tvg-name="Rai 1" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Rai_1_-_Logo_2016.svg/1280px-Rai_1_-_Logo_2016.svg.png?utm_source=ast.wikipedia.org&utm_campaign=index&utm_content=thumbnail" tvg-id="Rai1.it" group-title="Italia",Rai 1 
 http://team-tv.co:81/rai1/index.m3u8
